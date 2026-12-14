@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bv4d4jh7te8t"
+
+[deps]
+
+files=["res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.category.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.character.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.action.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.direction.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.frames.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.ms.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.fps.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.loop.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.first.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.strip.translation"]
+
+source_file="res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.csv"
+dest_files=["res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.category.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.character.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.action.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.direction.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.frames.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.ms.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.fps.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.loop.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.first.translation", "res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/animation_index.strip.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

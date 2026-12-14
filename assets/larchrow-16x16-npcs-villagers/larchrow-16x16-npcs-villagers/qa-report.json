@@ -1,0 +1,243 @@
+{
+ "palette_only_larchrow32": {
+  "passed": true,
+  "files_checked": 833,
+  "off_palette_colours": []
+ },
+ "no_semi_transparent_pixels": {
+  "passed": true,
+  "semi_pixels": 0
+ },
+ "all_files_on_16px_grid_and_sizes": {
+  "passed": true,
+  "off_grid": [],
+  "sheet_1x": [
+   384,
+   496
+  ],
+  "two_x_exact": true,
+  "three_x_exact": true,
+  "portrait_sheets_exact": true,
+  "non_exact_3x": [],
+  "nine_slice_3x_exact": true,
+  "single_tiles_16x16": true,
+  "godot_sheets_identical": true
+ },
+ "tile_count_and_index_consistency": {
+  "passed": true,
+  "tiles": 708,
+  "categories": {
+   "npc": 624,
+   "emote": 36,
+   "dialog": 48
+  },
+  "mismatches": [],
+  "unused_cells_transparent": true
+ },
+ "no_empty_tiles": {
+  "passed": true,
+  "min_opaque_pixels": 12,
+  "smallest": 28,
+  "too_small": []
+ },
+ "no_duplicate_tiles": {
+  "passed": true,
+  "unique_images": 500,
+  "cross_duplicates": [],
+  "in_cycle_reuse": 208,
+  "note": "within one NPC the walk passing pose may equal the idle frame (standard 4-frame walk cycle); nothing is shared between NPCs or with emotes/UI"
+ },
+ "closed_1px_outline": {
+  "passed": true,
+  "checked": 666,
+  "outline_colour": [
+   18,
+   14,
+   26
+  ],
+  "exempt": "dialogue box / portrait frame / name plate / choice bar slices",
+  "missing_outline": []
+ },
+ "required_content": {
+  "passed": true,
+  "npcs": 26,
+  "minimum_npcs": 24,
+  "animations_per_npc": [
+   "idle_down",
+   "walk_down",
+   "idle_left",
+   "walk_left",
+   "idle_right",
+   "walk_right",
+   "idle_up",
+   "walk_up"
+  ],
+  "missing_animations": [],
+  "emotes": 16,
+  "minimum_emotes": 12,
+  "portrait_npcs": 26,
+  "minimum_portrait_npcs": 12,
+  "dialog_nine_slices": [
+   "dialog_light_48x48.png",
+   "dialog_dark_48x48.png",
+   "dialog_wood_48x48.png",
+   "portrait_frame_48x48.png",
+   "nameplate_48x16.png",
+   "choice_bar_48x16.png"
+  ]
+ },
+ "nine_slice_seamless": {
+  "passed": true,
+  "stretched_shapes_tested": 55,
+  "failures": [],
+  "nine_slice_textures": 6,
+  "textures_match_tiles": true,
+  "examples_match": true
+ },
+ "animation_frame_counts": {
+  "passed": true,
+  "animations": 227,
+  "npc_animations": 208,
+  "npc_frames": 624,
+  "frames_total": 666,
+  "timing_ms": {
+   "idle": 500,
+   "walk": 150,
+   "emote": "250-300",
+   "bubble_pop": 80
+  },
+  "problems": [],
+  "gifs": {
+   "animated_preview.gif": {
+    "frames": 48,
+    "size": [
+     640,
+     352
+    ],
+    "ms": 100
+   },
+   "all_animations.gif": {
+    "frames": 48,
+    "size": [
+     720,
+     448
+    ],
+    "ms": 100
+   }
+  }
+ },
+ "portraits": {
+  "passed": true,
+  "portraits": 104,
+  "npcs": 26,
+  "expressions": [
+   "neutral",
+   "talk",
+   "happy",
+   "sad"
+  ],
+  "size": [
+   32,
+   32
+  ],
+  "problems": []
+ },
+ "json_references_exist": {
+  "passed": true,
+  "references_checked": 980,
+  "unique": 724,
+  "missing": []
+ },
+ "tiled_tsx_animations_load": {
+  "passed": true,
+  "tsx_animations": 227,
+  "tiles_with_props": 708,
+  "tmxrasterizer_size": [
+   112,
+   224
+  ],
+  "tmxrasterizer_vs_reference_pixel_diff": 0,
+  "tiled_export_tilecount": 744,
+  "tiled_animated_tiles": 227,
+  "pytmx_layers": 1,
+  "pytmx_width": 14
+ },
+ "godot4_spriteframes_demo_load": {
+  "passed": true,
+  "spriteframes": 28,
+  "no_machine_uids": true,
+  "check": "CHECK resources_ok=true animations=357 frames=822 scene_nodes=27 npcs=14 portrait_anim=farmer_talking",
+  "errors": [],
+  "demo_run_exit": 0,
+  "godot": "4.3-stable",
+  "expected": {
+   "anims": 357,
+   "frames": 822,
+   "resources": 28,
+   "demo_npcs": 14
+  }
+ },
+ "package_files_covers_screenshots_page": {
+  "passed": true,
+  "missing": [],
+  "screenshots": [
+   "01_shop_smithy_1280x720.png",
+   "02_tavern_dialogue_1280x720.png",
+   "03_castle_hall_1280x720.png",
+   "04_all_npcs_4_directions_1280x720.png",
+   "05_portraits_1280x720.png",
+   "06_emotes_dialogue_ui_1280x720.png"
+  ],
+  "title": "16x16 NPCs & Villagers: Pixel-Art Townsfolk with Walk Cycles, Portraits, Emotes & Dialogue Boxes",
+  "tagline": "26 16x16 pixel-art NPCs with 4-direction idle + walk, 104 portraits, 16 emote bubbles and nine-slice dialogue boxes.",
+  "tagline_chars": 116,
+  "page_tags": [
+   "pixel-art",
+   "16x16",
+   "npc",
+   "characters",
+   "rpg",
+   "top-down",
+   "sprites",
+   "portraits",
+   "godot",
+   "game-assets"
+  ],
+  "long_description_chars": 3963,
+  "cross_links_ok": true,
+  "license_text_ok": true,
+  "upload_notes_ok": true,
+  "devlog15": true,
+  "licenses_md_entry": true,
+  "brand_name_hits": []
+ },
+ "zip_integrity": {
+  "passed": true,
+  "zip": "larchrow-16x16-npcs-villagers.zip",
+  "excluded_store_files": [
+   "page.md",
+   "upload-checklist.md",
+   "upload-notes.md",
+   "cover_630x500.png",
+   "cover_1280x720.png",
+   "screenshots/"
+  ],
+  "members": 886,
+  "crc_errors": null,
+  "size_bytes": 1823916,
+  "missing": [],
+  "extra": [],
+  "note": "zip rebuilt with this report inside and re-tested with unzip -t"
+ },
+ "summary": {
+  "all_passed": true,
+  "checks": 16,
+  "passed": 16,
+  "npcs": 26,
+  "animations": 227,
+  "frames": 666,
+  "tiles": 708,
+  "portraits": 104,
+  "emotes": 16
+ }
+}

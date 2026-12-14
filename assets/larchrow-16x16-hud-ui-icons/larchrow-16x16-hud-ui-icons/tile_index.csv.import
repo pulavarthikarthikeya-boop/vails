@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://smffvm6yqr81"
+
+[deps]
+
+files=["res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.name.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.column.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.row.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.x.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.y.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.category.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.group.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.animation.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.anim.translation"]
+
+source_file="res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.csv"
+dest_files=["res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.name.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.column.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.row.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.x.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.y.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.category.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.group.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.animation.translation", "res://assets/larchrow-16x16-hud-ui-icons/larchrow-16x16-hud-ui-icons/tile_index.anim.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

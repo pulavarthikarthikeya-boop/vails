@@ -1,0 +1,591 @@
+{
+ "panel_dark_48x48.png": {
+  "size": [
+   48,
+   48
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "panel_dark_00",
+    "panel_dark_01",
+    "panel_dark_02"
+   ],
+   [
+    "panel_dark_10",
+    "panel_dark_11",
+    "panel_dark_12"
+   ],
+   [
+    "panel_dark_20",
+    "panel_dark_21",
+    "panel_dark_22"
+   ]
+  ],
+  "scaled_3x": "panel_dark_144x144_3x.png"
+ },
+ "panel_parchment_48x48.png": {
+  "size": [
+   48,
+   48
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "panel_parchment_00",
+    "panel_parchment_01",
+    "panel_parchment_02"
+   ],
+   [
+    "panel_parchment_10",
+    "panel_parchment_11",
+    "panel_parchment_12"
+   ],
+   [
+    "panel_parchment_20",
+    "panel_parchment_21",
+    "panel_parchment_22"
+   ]
+  ],
+  "scaled_3x": "panel_parchment_144x144_3x.png"
+ },
+ "panel_wood_48x48.png": {
+  "size": [
+   48,
+   48
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "panel_wood_00",
+    "panel_wood_01",
+    "panel_wood_02"
+   ],
+   [
+    "panel_wood_10",
+    "panel_wood_11",
+    "panel_wood_12"
+   ],
+   [
+    "panel_wood_20",
+    "panel_wood_21",
+    "panel_wood_22"
+   ]
+  ],
+  "scaled_3x": "panel_wood_144x144_3x.png"
+ },
+ "panel_stone_48x48.png": {
+  "size": [
+   48,
+   48
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "panel_stone_00",
+    "panel_stone_01",
+    "panel_stone_02"
+   ],
+   [
+    "panel_stone_10",
+    "panel_stone_11",
+    "panel_stone_12"
+   ],
+   [
+    "panel_stone_20",
+    "panel_stone_21",
+    "panel_stone_22"
+   ]
+  ],
+  "scaled_3x": "panel_stone_144x144_3x.png"
+ },
+ "button_blue_normal_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_blue_normal_l",
+    "button_blue_normal_m",
+    "button_blue_normal_r"
+   ]
+  ],
+  "scaled_3x": "button_blue_normal_144x48_3x.png"
+ },
+ "button_blue_hover_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_blue_hover_l",
+    "button_blue_hover_m",
+    "button_blue_hover_r"
+   ]
+  ],
+  "scaled_3x": "button_blue_hover_144x48_3x.png"
+ },
+ "button_blue_pressed_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_blue_pressed_l",
+    "button_blue_pressed_m",
+    "button_blue_pressed_r"
+   ]
+  ],
+  "scaled_3x": "button_blue_pressed_144x48_3x.png"
+ },
+ "button_green_normal_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_green_normal_l",
+    "button_green_normal_m",
+    "button_green_normal_r"
+   ]
+  ],
+  "scaled_3x": "button_green_normal_144x48_3x.png"
+ },
+ "button_green_hover_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_green_hover_l",
+    "button_green_hover_m",
+    "button_green_hover_r"
+   ]
+  ],
+  "scaled_3x": "button_green_hover_144x48_3x.png"
+ },
+ "button_green_pressed_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_green_pressed_l",
+    "button_green_pressed_m",
+    "button_green_pressed_r"
+   ]
+  ],
+  "scaled_3x": "button_green_pressed_144x48_3x.png"
+ },
+ "button_red_normal_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_red_normal_l",
+    "button_red_normal_m",
+    "button_red_normal_r"
+   ]
+  ],
+  "scaled_3x": "button_red_normal_144x48_3x.png"
+ },
+ "button_red_hover_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_red_hover_l",
+    "button_red_hover_m",
+    "button_red_hover_r"
+   ]
+  ],
+  "scaled_3x": "button_red_hover_144x48_3x.png"
+ },
+ "button_red_pressed_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_red_pressed_l",
+    "button_red_pressed_m",
+    "button_red_pressed_r"
+   ]
+  ],
+  "scaled_3x": "button_red_pressed_144x48_3x.png"
+ },
+ "button_disabled_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4
+  },
+  "tiles": [
+   [
+    "button_disabled_l",
+    "button_disabled_m",
+    "button_disabled_r"
+   ]
+  ],
+  "scaled_3x": "button_disabled_144x48_3x.png"
+ },
+ "slider_track_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 0,
+   "right": 4,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "slider_track_l",
+    "slider_track_m",
+    "slider_track_r"
+   ]
+  ],
+  "scaled_3x": "slider_track_144x48_3x.png"
+ },
+ "bar_frame_stone_64x16.png": {
+  "size": [
+   64,
+   16
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 0,
+   "right": 6,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "bar_frame_stone_l",
+    "bar_frame_stone_m",
+    "bar_frame_stone_m",
+    "bar_frame_stone_r"
+   ]
+  ],
+  "scaled_3x": "bar_frame_stone_192x48_3x.png"
+ },
+ "bar_frame_gold_64x16.png": {
+  "size": [
+   64,
+   16
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 0,
+   "right": 6,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "bar_frame_gold_l",
+    "bar_frame_gold_m",
+    "bar_frame_gold_m",
+    "bar_frame_gold_r"
+   ]
+  ],
+  "scaled_3x": "bar_frame_gold_192x48_3x.png"
+ },
+ "bar_frame_wood_64x16.png": {
+  "size": [
+   64,
+   16
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 0,
+   "right": 6,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "bar_frame_wood_l",
+    "bar_frame_wood_m",
+    "bar_frame_wood_m",
+    "bar_frame_wood_r"
+   ]
+  ],
+  "scaled_3x": "bar_frame_wood_192x48_3x.png"
+ },
+ "bar_fill_red_64x16.png": {
+  "size": [
+   64,
+   16
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 0,
+   "right": 6,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "bar_fill_red_l",
+    "bar_fill_red_m",
+    "bar_fill_red_m",
+    "bar_fill_red_r"
+   ]
+  ],
+  "scaled_3x": "bar_fill_red_192x48_3x.png"
+ },
+ "bar_fill_blue_64x16.png": {
+  "size": [
+   64,
+   16
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 0,
+   "right": 6,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "bar_fill_blue_l",
+    "bar_fill_blue_m",
+    "bar_fill_blue_m",
+    "bar_fill_blue_r"
+   ]
+  ],
+  "scaled_3x": "bar_fill_blue_192x48_3x.png"
+ },
+ "bar_fill_green_64x16.png": {
+  "size": [
+   64,
+   16
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 0,
+   "right": 6,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "bar_fill_green_l",
+    "bar_fill_green_m",
+    "bar_fill_green_m",
+    "bar_fill_green_r"
+   ]
+  ],
+  "scaled_3x": "bar_fill_green_192x48_3x.png"
+ },
+ "bar_fill_gold_64x16.png": {
+  "size": [
+   64,
+   16
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 0,
+   "right": 6,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "bar_fill_gold_l",
+    "bar_fill_gold_m",
+    "bar_fill_gold_m",
+    "bar_fill_gold_r"
+   ]
+  ],
+  "scaled_3x": "bar_fill_gold_192x48_3x.png"
+ },
+ "bar_fill_purple_64x16.png": {
+  "size": [
+   64,
+   16
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 0,
+   "right": 6,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "bar_fill_purple_l",
+    "bar_fill_purple_m",
+    "bar_fill_purple_m",
+    "bar_fill_purple_r"
+   ]
+  ],
+  "scaled_3x": "bar_fill_purple_192x48_3x.png"
+ },
+ "vbar_frame_stone_16x64.png": {
+  "size": [
+   16,
+   64
+  ],
+  "margins_px": {
+   "left": 0,
+   "top": 6,
+   "right": 0,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "vbar_frame_stone_t"
+   ],
+   [
+    "vbar_frame_stone_m"
+   ],
+   [
+    "vbar_frame_stone_m"
+   ],
+   [
+    "vbar_frame_stone_b"
+   ]
+  ],
+  "scaled_3x": "vbar_frame_stone_48x192_3x.png"
+ },
+ "vbar_fill_red_16x64.png": {
+  "size": [
+   16,
+   64
+  ],
+  "margins_px": {
+   "left": 0,
+   "top": 6,
+   "right": 0,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "vbar_fill_red_t"
+   ],
+   [
+    "vbar_fill_red_m"
+   ],
+   [
+    "vbar_fill_red_m"
+   ],
+   [
+    "vbar_fill_red_b"
+   ]
+  ],
+  "scaled_3x": "vbar_fill_red_48x192_3x.png"
+ },
+ "vbar_fill_blue_16x64.png": {
+  "size": [
+   16,
+   64
+  ],
+  "margins_px": {
+   "left": 0,
+   "top": 6,
+   "right": 0,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "vbar_fill_blue_t"
+   ],
+   [
+    "vbar_fill_blue_m"
+   ],
+   [
+    "vbar_fill_blue_m"
+   ],
+   [
+    "vbar_fill_blue_b"
+   ]
+  ],
+  "scaled_3x": "vbar_fill_blue_48x192_3x.png"
+ }
+}

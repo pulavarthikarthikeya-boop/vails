@@ -1,0 +1,210 @@
+[gd_scene load_steps=20 format=3]
+
+[ext_resource type="Script" path="res://larchrow_npcs/npc_wander.gd" id="1_wander"]
+[ext_resource type="Script" path="res://larchrow_npcs/dialogue_demo.gd" id="2_dlg"]
+[ext_resource type="Texture2D" path="res://larchrow_npcs/sheets/larchrow_npcs_16x16.png" id="3_sheet"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/emotes_ui.tres" id="4_emotes"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/portraits.tres" id="5_portraits"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/farmer.tres" id="6_farmer"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/milkmaid.tres" id="7_milkmaid"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/blacksmith.tres" id="8_blacksmith"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/baker.tres" id="9_baker"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/healer.tres" id="10_healer"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/boy.tres" id="11_boy"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/girl.tres" id="12_girl"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/grandma.tres" id="13_grandma"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/fisher.tres" id="14_fisher"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/bard.tres" id="15_bard"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/mayor.tres" id="16_mayor"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/watchman.tres" id="17_watchman"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/shopkeeper.tres" id="18_shopkeeper"]
+[ext_resource type="SpriteFrames" path="res://larchrow_npcs/spriteframes/traveler.tres" id="19_traveler"]
+
+[node name="VillageDemo" type="Node2D"]
+texture_filter = 1
+scale = Vector2(3, 3)
+script = ExtResource("2_dlg")
+
+[node name="Grass" type="ColorRect" parent="."]
+offset_right = 320.0
+offset_bottom = 180.0
+color = Color(0.36, 0.55, 0.29, 1)
+
+[node name="Path" type="ColorRect" parent="."]
+offset_top = 52.0
+offset_right = 320.0
+offset_bottom = 72.0
+color = Color(0.69, 0.53, 0.33, 1)
+
+[node name="NPCs" type="Node2D" parent="."]
+
+[node name="Farmer" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(20, 30)
+sprite_frames = ExtResource("6_farmer")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Milkmaid" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(64, 30)
+sprite_frames = ExtResource("7_milkmaid")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Blacksmith" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(108, 30)
+sprite_frames = ExtResource("8_blacksmith")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Baker" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(152, 30)
+sprite_frames = ExtResource("9_baker")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Healer" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(196, 30)
+sprite_frames = ExtResource("10_healer")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Boy" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(240, 30)
+sprite_frames = ExtResource("11_boy")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Girl" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(284, 30)
+sprite_frames = ExtResource("12_girl")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Grandma" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(20, 74)
+sprite_frames = ExtResource("13_grandma")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Fisher" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(64, 74)
+sprite_frames = ExtResource("14_fisher")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Bard" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(108, 74)
+sprite_frames = ExtResource("15_bard")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Mayor" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(152, 74)
+sprite_frames = ExtResource("16_mayor")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Watchman" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(196, 74)
+sprite_frames = ExtResource("17_watchman")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Shopkeeper" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(240, 74)
+sprite_frames = ExtResource("18_shopkeeper")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Traveler" type="AnimatedSprite2D" parent="NPCs"]
+position = Vector2(284, 74)
+sprite_frames = ExtResource("19_traveler")
+animation = &"idle_down"
+autoplay = "idle_down"
+script = ExtResource("1_wander")
+
+[node name="Emote" type="AnimatedSprite2D" parent="."]
+position = Vector2(20, 16)
+sprite_frames = ExtResource("4_emotes")
+animation = &"emote_heart"
+autoplay = "emote_heart"
+
+[node name="Dialogue" type="Node2D" parent="."]
+position = Vector2(8, 116)
+
+[node name="Box" type="NinePatchRect" parent="Dialogue"]
+offset_right = 304.0
+offset_bottom = 56.0
+texture = ExtResource("3_sheet")
+region_rect = Rect2(0, 448, 48, 48)
+patch_margin_left = 6
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 6
+
+[node name="Frame" type="NinePatchRect" parent="Dialogue"]
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 52.0
+offset_bottom = 52.0
+texture = ExtResource("3_sheet")
+region_rect = Rect2(144, 448, 48, 48)
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="Portrait" type="AnimatedSprite2D" parent="Dialogue"]
+position = Vector2(28, 28)
+sprite_frames = ExtResource("5_portraits")
+animation = &"farmer_talking"
+autoplay = "farmer_talking"
+
+[node name="Plate" type="NinePatchRect" parent="Dialogue"]
+offset_left = 58.0
+offset_top = -8.0
+offset_right = 138.0
+offset_bottom = 8.0
+texture = ExtResource("3_sheet")
+region_rect = Rect2(192, 448, 48, 16)
+patch_margin_left = 4
+patch_margin_right = 4
+
+[node name="Name" type="Label" parent="Dialogue"]
+offset_left = 62.0
+offset_top = -7.0
+offset_right = 134.0
+offset_bottom = 7.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 8
+text = "Farmer"
+horizontal_alignment = 1
+
+[node name="Text" type="Label" parent="Dialogue"]
+offset_left = 60.0
+offset_top = 12.0
+offset_right = 296.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0.13, 0.09, 0.12, 1)
+theme_override_font_sizes/font_size = 8
+text = "..."
+autowrap_mode = 3
+
+[node name="Next" type="AnimatedSprite2D" parent="Dialogue"]
+position = Vector2(290, 46)
+sprite_frames = ExtResource("4_emotes")
+animation = &"dialog_next"
+autoplay = "dialog_next"

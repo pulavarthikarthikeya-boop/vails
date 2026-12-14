@@ -1,20 +1,23 @@
 [gd_scene format=3 uid="uid://vtb3l2fgqptp"]
 
-[ext_resource type="Texture2D" uid="uid://bhijuvbfi7lve" path="res://icon.svg" id="1_4ccvh"]
 [ext_resource type="Script" uid="uid://cfox072lqjc34" path="res://player_(_mathew_).gd" id="1_puaq5"]
+[ext_resource type="Texture2D" uid="uid://c32ovn76bh24i" path="res://assets/larchrow-16x16-characters-monsters/larchrow-16x16-characters-monsters/PNG/heroes/knight/knight_idle_down.png" id="2_puaq5"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
-size = Vector2(130, 130)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dsnr4"]
+size = Vector2(12, 12)
 
 [node name="Player ( mathew )" type="CharacterBody2D" unique_id=1458443291]
 script = ExtResource("1_puaq5")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=435236590]
-texture = ExtResource("1_4ccvh")
+z_index = 2
+scale = Vector2(0.755, 0.755)
+texture = ExtResource("2_puaq5")
+hframes = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=712175307]
-position = Vector2(1, 0)
-shape = SubResource("RectangleShape2D_7uslw")
+shape = SubResource("RectangleShape2D_dsnr4")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1689092452]
-position_smoothing_enabled = true
+scale = Vector2(2, 2)
+position_smoothing_speed = 12.0

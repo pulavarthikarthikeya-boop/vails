@@ -4,17 +4,22 @@ extends StaticBody2D
 @onready var prompt_label: Label = $"prompt lable"
 
 var _player_in_range:bool=false
+@export var clue_id: String = ""
+@export var clue_title: String="Clue"
+@export_multiline var clue_text: String = "A strange marking."
+@export var dialogue_ui_path : NodePath = NodePath("../dialogueUI")
 
+@onready var dialogue_ui = get_node_or_null(dialogue_ui_path)
 
-func _ready() -> void:
-	prompt_label.visible=false
-	interact_range.body_entered.connect(_on_interact_range_body_entered)
-	interact_range.body_exited.connect(_on_interact_range_body_exited)
-	
 func _unhandled_input(event: InputEvent) -> void:
-		if _player_in_range and event.is_action_pressed("ui_accept"):
-			print("mathew interacted with:",name)
-			prompt_label.text="[interacted!]"
+	if _player_in_range and event.is_action_pressed("ui_accept"):
+		print("mathew interacted with:",name)
+		if dialogue_ui and dialogue_ui.has_method("show_clue"):
+			var id := clue_id if clue_id !=""else String(name)
+			dialogue_ui.show_clue(id, clue_title,clue_text)
+			get_viewport().set_input_as_handled()
+			
+
 
 				
 			

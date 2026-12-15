@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cclwdw8j4a4cu" path="res://interactable_prop.tscn" id="2_1lwx6"]
 [ext_resource type="Texture2D" uid="uid://b2vf5o60c03m5" path="res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/Tilesheets/larchrow_ow_16x16.png" id="3_1lwx6"]
 [ext_resource type="Texture2D" uid="uid://cfqf7defd5iu" path="res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/NineSlice/dialog_dark_48x48.png" id="4_dsnr4"]
+[ext_resource type="Script" uid="uid://cp1q4pdl741r2" path="res://dialogue_ui.gd" id="4_lf0gk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dsnr4"]
 texture = ExtResource("3_1lwx6")
@@ -577,9 +578,11 @@ sources/0 = SubResource("TileSetAtlasSource_dsnr4")
 
 [node name="interactable prop2" parent="." unique_id=437186907 instance=ExtResource("2_1lwx6")]
 position = Vector2(-96, -64)
+clue_id = "clue_2"
 
 [node name="interactable prop" parent="." unique_id=1349702373 instance=ExtResource("2_1lwx6")]
 position = Vector2(-32, -64)
+clue_id = "clue_1"
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1451513506]
 visible = false
@@ -598,6 +601,7 @@ position = Vector2(-64, -64)
 motion_mode = 1
 
 [node name="dialogueUI" type="CanvasLayer" parent="." unique_id=336793440]
+script = ExtResource("4_lf0gk")
 
 [node name="box" type="NinePatchRect" parent="dialogueUI" unique_id=719808764]
 offset_left = 40.0
@@ -610,6 +614,15 @@ patch_margin_top = 12
 patch_margin_right = 12
 patch_margin_bottom = 12
 
+[node name="body label" type="Label" parent="dialogueUI/box" unique_id=1098481940]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 40.0
+offset_right = 560.0
+offset_bottom = 88.0
+theme_override_font_sizes/font_size = 10
+autowrap_mode = 2
+
 [node name="title label" type="Label" parent="dialogueUI/box" unique_id=1088762089]
 layout_mode = 0
 offset_left = 16.0
@@ -617,12 +630,3 @@ offset_top = 10.0
 offset_right = 56.0
 offset_bottom = 33.0
 theme_override_font_sizes/font_size = 12
-
-[node name="body label" type="Label" parent="dialogueUI/box/title label" unique_id=1098481940]
-layout_mode = 0
-offset_left = 16.0
-offset_top = 30.0
-offset_right = 544.0
-offset_bottom = 78.0
-theme_override_font_sizes/font_size = 10
-autowrap_mode = 2

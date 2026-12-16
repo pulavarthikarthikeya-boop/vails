@@ -9,6 +9,12 @@
 [ext_resource type="Script" uid="uid://b2kqi48t5a8c0" path="res://cluecheckzone.gd" id="7_kt6p6"]
 [ext_resource type="Script" uid="uid://bk60ur0kug1nm" path="res://clue_pickup.gd" id="8_uu1iw"]
 [ext_resource type="Script" uid="uid://c425ah87l32tb" path="res://cluedoor_2d.gd" id="9_4tg7h"]
+[ext_resource type="Script" uid="uid://bhj1xsj1lpde2" path="res://exit_zone.gd" id="10_ud3vi"]
+[ext_resource type="Script" uid="uid://dxla8t80jt0b" path="res://clue_hud.gd" id="11_5457m"]
+[ext_resource type="Script" uid="uid://bl1gi7sc4ipvg" path="res://puzzle_switch.gd" id="12_ivea3"]
+[ext_resource type="Script" uid="uid://b8a6kxywki7kj" path="res://switch_gate.gd" id="13_07jwy"]
+[ext_resource type="Script" uid="uid://c3ixpa6foe268" path="res://clue_note.gd" id="14_urhrq"]
+[ext_resource type="Script" uid="uid://bpwq642k1ptmu" path="res://multi_clue_lock.gd" id="15_urhrq"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dsnr4"]
 texture = ExtResource("3_1lwx6")
@@ -583,6 +589,14 @@ size = Vector2(33, 30)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l0kf5"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c26xh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jvck6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_026kk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_flnml"]
+
 [node name="test world" type="Node2D" unique_id=1569736655]
 script = ExtResource("1_cnaw2")
 
@@ -664,5 +678,51 @@ script = ExtResource("9_4tg7h")
 [node name="cluedoor2d2" type="StaticBody2D" parent="clue pickup" unique_id=862813677]
 script = ExtResource("9_4tg7h")
 required_clue_id = "note_02"
+
+[node name="exit zone" type="Area2D" parent="." unique_id=1232852924]
+script = ExtResource("10_ud3vi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exit zone" unique_id=1380232132]
+shape = SubResource("RectangleShape2D_c26xh")
+
+[node name="clue hud" type="CanvasLayer" parent="." unique_id=1961744088]
+script = ExtResource("11_5457m")
+
+[node name="clue label" type="Label" parent="clue hud" unique_id=2081184929]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="puzzle switch" type="Area2D" parent="." unique_id=1533606319]
+script = ExtResource("12_ivea3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="puzzle switch" unique_id=1690225363]
+shape = SubResource("RectangleShape2D_jvck6")
+
+[node name="switch gate" type="StaticBody2D" parent="puzzle switch/CollisionShape2D" unique_id=1544875827]
+script = ExtResource("13_07jwy")
+
+[node name="ColorRect" type="ColorRect" parent="puzzle switch/CollisionShape2D/switch gate" unique_id=1205383877]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="clue note" type="Area2D" parent="." unique_id=814359620]
+script = ExtResource("14_urhrq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="clue note" unique_id=367101303]
+shape = SubResource("RectangleShape2D_026kk")
+
+[node name="ColorRect" type="ColorRect" parent="clue note/CollisionShape2D" unique_id=344479190]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="multi clue lock" type="StaticBody2D" parent="." unique_id=2099243426]
+script = ExtResource("15_urhrq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="multi clue lock" unique_id=733961418]
+shape = SubResource("RectangleShape2D_flnml")
+
+[node name="ColorRect" type="ColorRect" parent="multi clue lock" unique_id=353471436]
+offset_right = 40.0
+offset_bottom = 40.0
 
 [connection signal="body_entered" from="cluecheckzone" to="cluecheckzone" method="_on_body_entered"]

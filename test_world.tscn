@@ -15,6 +15,13 @@
 [ext_resource type="Script" uid="uid://b8a6kxywki7kj" path="res://switch_gate.gd" id="13_07jwy"]
 [ext_resource type="Script" uid="uid://c3ixpa6foe268" path="res://clue_note.gd" id="14_urhrq"]
 [ext_resource type="Script" uid="uid://bpwq642k1ptmu" path="res://multi_clue_lock.gd" id="15_urhrq"]
+[ext_resource type="Script" uid="uid://cq7gxq41g4kms" path="res://room_wrap.gd" id="16_kfu6g"]
+[ext_resource type="Script" uid="uid://nawjf7jpoqgb" path="res://sequence_controller.gd" id="17_6mf5r"]
+[ext_resource type="Script" uid="uid://dts73kqqxwblw" path="res://sequence_gate.gd" id="18_blr6d"]
+[ext_resource type="Script" uid="uid://bppepbxr6q30j" path="res://hazard_zone.gd" id="19_ofhn6"]
+[ext_resource type="Script" uid="uid://c2tjnsngalifx" path="res://hint_zone.gd" id="20_8wsjh"]
+[ext_resource type="Script" uid="uid://ybynmwxpfap0" path="res://lore_sign.gd" id="21_42nsl"]
+[ext_resource type="Script" uid="uid://b3m7cr1m6o8hx" path="res://hidden_clue.gd" id="22_8oxbk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dsnr4"]
 texture = ExtResource("3_1lwx6")
@@ -597,6 +604,16 @@ size = Vector2(33, 30)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_flnml"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hfigh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y7eye"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ekfps"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o67lu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mmj7p"]
+
 [node name="test world" type="Node2D" unique_id=1569736655]
 script = ExtResource("1_cnaw2")
 
@@ -722,6 +739,68 @@ script = ExtResource("15_urhrq")
 shape = SubResource("RectangleShape2D_flnml")
 
 [node name="ColorRect" type="ColorRect" parent="multi clue lock" unique_id=353471436]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="room wrap" type="Area2D" parent="." unique_id=655867525]
+script = ExtResource("16_kfu6g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="room wrap" unique_id=1350448135]
+shape = SubResource("RectangleShape2D_hfigh")
+
+[node name="ColorRect" type="ColorRect" parent="room wrap/CollisionShape2D" unique_id=1233869353]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="sequence controller" type="Node" parent="." unique_id=2135447868]
+script = ExtResource("17_6mf5r")
+
+[node name="sequence gate" type="StaticBody2D" parent="." unique_id=1069832432]
+script = ExtResource("18_blr6d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="sequence gate" unique_id=993960852]
+shape = SubResource("RectangleShape2D_y7eye")
+
+[node name="ColorRect" type="ColorRect" parent="sequence gate/CollisionShape2D" unique_id=1950721441]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="hazard zone" type="Area2D" parent="." unique_id=1194504852]
+script = ExtResource("19_ofhn6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hazard zone" unique_id=163376872]
+shape = SubResource("RectangleShape2D_ekfps")
+
+[node name="ColorRect" type="ColorRect" parent="hazard zone/CollisionShape2D" unique_id=1986715477]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="hint zone" type="Area2D" parent="." unique_id=608470582]
+script = ExtResource("20_8wsjh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hint zone" unique_id=1321704682]
+shape = SubResource("RectangleShape2D_o67lu")
+
+[node name="ColorRect" type="ColorRect" parent="hint zone/CollisionShape2D" unique_id=1467381110]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="lore sign" type="Area2D" parent="." unique_id=1646063907]
+script = ExtResource("21_42nsl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="lore sign" unique_id=1904301347]
+shape = SubResource("RectangleShape2D_mmj7p")
+
+[node name="ColorRect" type="ColorRect" parent="lore sign/CollisionShape2D" unique_id=1410641456]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="hidden clue" type="Area2D" parent="." unique_id=568472787]
+script = ExtResource("22_8oxbk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hidden clue" unique_id=1011009487]
+
+[node name="ColorRect" type="ColorRect" parent="hidden clue/CollisionShape2D" unique_id=847407844]
 offset_right = 40.0
 offset_bottom = 40.0
 

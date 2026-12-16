@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://cwwoxgctnsrk2"]
 
+[ext_resource type="Script" uid="uid://bkx31m8up5n3h" path="res://test_world.gd" id="1_cnaw2"]
 [ext_resource type="PackedScene" uid="uid://vtb3l2fgqptp" path="res://player_(_mathew_).tscn" id="1_gy3sr"]
 [ext_resource type="PackedScene" uid="uid://cclwdw8j4a4cu" path="res://interactable_prop.tscn" id="2_1lwx6"]
 [ext_resource type="Texture2D" uid="uid://b2vf5o60c03m5" path="res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/Tilesheets/larchrow_ow_16x16.png" id="3_1lwx6"]
@@ -575,6 +576,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_dsnr4")
 
 [node name="test world" type="Node2D" unique_id=1569736655]
+script = ExtResource("1_cnaw2")
 
 [node name="interactable prop2" parent="." unique_id=437186907 instance=ExtResource("2_1lwx6")]
 position = Vector2(-96, -64)
@@ -615,6 +617,7 @@ patch_margin_right = 12
 patch_margin_bottom = 12
 
 [node name="body label" type="Label" parent="dialogueUI/box" unique_id=1098481940]
+custom_minimum_size = Vector2(520, 0)
 layout_mode = 0
 offset_left = 32.0
 offset_top = 40.0

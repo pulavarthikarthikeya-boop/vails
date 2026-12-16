@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://b2vf5o60c03m5" path="res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/Tilesheets/larchrow_ow_16x16.png" id="3_1lwx6"]
 [ext_resource type="Texture2D" uid="uid://cfqf7defd5iu" path="res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/NineSlice/dialog_dark_48x48.png" id="4_dsnr4"]
 [ext_resource type="Script" uid="uid://cp1q4pdl741r2" path="res://dialogue_ui.gd" id="4_lf0gk"]
+[ext_resource type="Script" uid="uid://b2kqi48t5a8c0" path="res://cluecheckzone.gd" id="7_kt6p6"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dsnr4"]
 texture = ExtResource("3_1lwx6")
@@ -575,16 +576,17 @@ texture = ExtResource("3_1lwx6")
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_dsnr4")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pjvoj"]
+size = Vector2(33, 30)
+
 [node name="test world" type="Node2D" unique_id=1569736655]
 script = ExtResource("1_cnaw2")
 
 [node name="interactable prop2" parent="." unique_id=437186907 instance=ExtResource("2_1lwx6")]
 position = Vector2(-96, -64)
-clue_id = "clue_2"
 
 [node name="interactable prop" parent="." unique_id=1349702373 instance=ExtResource("2_1lwx6")]
 position = Vector2(-32, -64)
-clue_id = "clue_1"
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1451513506]
 visible = false
@@ -633,3 +635,12 @@ offset_top = 10.0
 offset_right = 56.0
 offset_bottom = 33.0
 theme_override_font_sizes/font_size = 12
+
+[node name="cluecheckzone" type="Area2D" parent="." unique_id=1226170201]
+script = ExtResource("7_kt6p6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="cluecheckzone" unique_id=1471735102]
+position = Vector2(11.5, -128)
+shape = SubResource("RectangleShape2D_pjvoj")
+
+[connection signal="body_entered" from="cluecheckzone" to="cluecheckzone" method="_on_body_entered"]

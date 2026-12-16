@@ -5,7 +5,7 @@ extends Node2D
 @export var limit_right:int=640
 @export var limit_bottom:int=360
 
-@onready var player:CharacterBody2D=$"Player(mathew)"
+@onready var player:CharacterBody2D=$"Player ( mathew )"
 func _ready() -> void:
 	if player == null:
 		return

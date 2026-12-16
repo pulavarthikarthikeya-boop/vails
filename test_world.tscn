@@ -7,6 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://cfqf7defd5iu" path="res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/NineSlice/dialog_dark_48x48.png" id="4_dsnr4"]
 [ext_resource type="Script" uid="uid://cp1q4pdl741r2" path="res://dialogue_ui.gd" id="4_lf0gk"]
 [ext_resource type="Script" uid="uid://b2kqi48t5a8c0" path="res://cluecheckzone.gd" id="7_kt6p6"]
+[ext_resource type="Script" uid="uid://bk60ur0kug1nm" path="res://clue_pickup.gd" id="8_uu1iw"]
+[ext_resource type="Script" uid="uid://c425ah87l32tb" path="res://cluedoor_2d.gd" id="9_4tg7h"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dsnr4"]
 texture = ExtResource("3_1lwx6")
@@ -579,6 +581,8 @@ sources/0 = SubResource("TileSetAtlasSource_dsnr4")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjvoj"]
 size = Vector2(33, 30)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l0kf5"]
+
 [node name="test world" type="Node2D" unique_id=1569736655]
 script = ExtResource("1_cnaw2")
 
@@ -638,9 +642,27 @@ theme_override_font_sizes/font_size = 12
 
 [node name="cluecheckzone" type="Area2D" parent="." unique_id=1226170201]
 script = ExtResource("7_kt6p6")
+required_clue_id = "note_01"
+locked_title = "Sealed Passage"
+locked_text = "The stone mechanism won't budge. Mathew still needs a clue before this path opens."
+unlocked_title = "Passage Unlocked"
+unlocked_text = "The note's markings match the lock. The way forward is open."
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="cluecheckzone" unique_id=1471735102]
 position = Vector2(11.5, -128)
 shape = SubResource("RectangleShape2D_pjvoj")
+
+[node name="clue pickup" type="Area2D" parent="." unique_id=867137820]
+script = ExtResource("8_uu1iw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="clue pickup" unique_id=385248331]
+shape = SubResource("RectangleShape2D_l0kf5")
+
+[node name="cluedoor2d" type="StaticBody2D" parent="clue pickup" unique_id=1544687158]
+script = ExtResource("9_4tg7h")
+
+[node name="cluedoor2d2" type="StaticBody2D" parent="clue pickup" unique_id=862813677]
+script = ExtResource("9_4tg7h")
+required_clue_id = "note_02"
 
 [connection signal="body_entered" from="cluecheckzone" to="cluecheckzone" method="_on_body_entered"]

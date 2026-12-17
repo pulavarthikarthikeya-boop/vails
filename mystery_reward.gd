@@ -1,20 +1,13 @@
 extends Area2D
-
-@export var clue_id="note_03"
-@export var gate:StaticBody2D
-
-var done=false
-
-func _ready():
+@export var clue_id:StringName=&"mystery_clue"
+var claimed:bool=false
+func _ready()->void:
 	body_entered.connect(_on_body_entered)
-	
-func _on_body_entered(body):
-	if done or not body.name.contains("mathew"):
+func _on_body_entered(body:Node)->void:
+	if claimed or body.name!="player":
 		return
-	if not GameState.has.clue(clue_id):
-		print("need",clue_id)
-		return
-		done=true
-		if gate:
-			gate.open_gate()
-			print("reward unlocked")
+		claimed=true
+		if clue_id not in GameState.collected_clues:
+			GameState.collected_clues.append(clue_id)
+			queue_free()
+			

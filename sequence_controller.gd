@@ -1,17 +1,31 @@
+class_name SequenceController
 extends Node
 
-@export var correct_order:Array[String]=["s1","s2","s3"]
-var current_input:Array[String]=[]
-var solved=false
+signal sequence_completed
+signal sequence_failed
+signal sequence_reset
 
-func press_switch(id: String):
-	if solved:
+@export var required_sequence:Array[StringName]=[]
+@export var reset_on_wrong_input:bool=true
+@export var target_gate:Node2D
+
+var current_step:int=0
+var completed:bool=false
+
+func register_input(id:StringName)->void:
+	if completed or required_sequence.is_empty():
 		return
-		current_input.append(id)
-		if current_input==correct_order:
-			solved=true
-			print("sequence solved ! ")
-		elif current_input.size() >=correct_order.size():
-				current_input.clear()
-				print("wrong order reset ! ")
-				
+		
+		if id==required_sequence[current_step]:
+			current_step+=1
+			if current_step >=required_sequence.size():
+				completed=true
+				sequence_completed.emit()
+				if target_gate!=null and target_gate.has_method("open_gate"):
+					target_gate.open_gate()
+			else:
+				sequence_failed.emit()
+				if reset_on_wrong_input:
+					current_step=0
+					completed=false
+					sequence_reset.emit()

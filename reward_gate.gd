@@ -4,6 +4,7 @@ extends StaticBody2D
 @export var collision_shape:CollisionShape2D
 @export var visual_node:CanvasItem
 
+
 var is_open:bool=false
 
 func _ready() ->void:
@@ -16,18 +17,18 @@ func _ready() ->void:
 func open_gate()->void:
 	if is_open:
 		return
-		is_open=true
-		_apply_state()
+	is_open=true
+	_apply_state()
 		
 func close_gate()->void:
 	if not is_open:
 		return
-		is_open=false
-		_apply_state()
+	is_open=false
+	_apply_state()
 		
 func _apply_state()->void:
 	if collision_shape!=null:
-		collision_shape.set_deffered("disabled",is_open)
+		collision_shape.set_deferred("disabled",is_open)
 	if visual_node!=null:
 		visual_node.visible=not is_open
 		

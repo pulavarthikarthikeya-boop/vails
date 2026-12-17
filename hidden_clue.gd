@@ -18,3 +18,4 @@ func _on_body_entered(body):
 				hide()
 			else:
 				print("something feels missing here.....")
+				

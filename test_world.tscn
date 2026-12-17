@@ -25,6 +25,11 @@
 [ext_resource type="Script" uid="uid://0e3fca2wubva" path="res://clue_status.gd" id="23_8wsjh"]
 [ext_resource type="Script" uid="uid://b5guuh4bjm1sr" path="res://reset_switches.gd" id="24_42nsl"]
 [ext_resource type="Script" uid="uid://8r1nucql3x53" path="res://mystery_spot.gd" id="25_8oxbk"]
+[ext_resource type="Script" uid="uid://cjmdb5klojmg6" path="res://mystery_reward.gd" id="26_v0shv"]
+[ext_resource type="Script" uid="uid://bx8xadmh2uuwl" path="res://reward_gate.gd" id="27_ect4c"]
+[ext_resource type="Script" uid="uid://nkwptsfpu6t1" path="res://hub_arival.gd" id="28_psixc"]
+[ext_resource type="Script" uid="uid://cnoj8a4ot6bg8" path="res://completion_shrine.gd" id="29_psixc"]
+[ext_resource type="Script" uid="uid://b48qwqj8vdw5e" path="res://loop_reset.gd" id="30_hypyu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dsnr4"]
 texture = ExtResource("3_1lwx6")
@@ -617,11 +622,23 @@ size = Vector2(33, 30)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mmj7p"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xq6h6"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_iftym"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t3nxy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ur6cl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gvr2i"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ohly"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pmsl2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ixw5"]
 
 [node name="test world" type="Node2D" unique_id=1569736655]
 script = ExtResource("1_cnaw2")
@@ -727,7 +744,7 @@ shape = SubResource("RectangleShape2D_jvck6")
 [node name="switch gate" type="StaticBody2D" parent="puzzle switch/CollisionShape2D" unique_id=1544875827]
 script = ExtResource("13_07jwy")
 
-[node name="ColorRect" type="ColorRect" parent="puzzle switch/CollisionShape2D/switch gate" unique_id=1205383877]
+[node name="ColorRect" type="ColorRect" parent="puzzle switch/CollisionShape2D" unique_id=1205383877]
 offset_right = 40.0
 offset_bottom = 40.0
 
@@ -737,7 +754,7 @@ script = ExtResource("14_urhrq")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="clue note" unique_id=367101303]
 shape = SubResource("RectangleShape2D_026kk")
 
-[node name="ColorRect" type="ColorRect" parent="clue note/CollisionShape2D" unique_id=344479190]
+[node name="ColorRect" type="ColorRect" parent="clue note" unique_id=344479190]
 offset_right = 40.0
 offset_bottom = 40.0
 
@@ -757,7 +774,7 @@ script = ExtResource("16_kfu6g")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="room wrap" unique_id=1350448135]
 shape = SubResource("RectangleShape2D_hfigh")
 
-[node name="ColorRect" type="ColorRect" parent="room wrap/CollisionShape2D" unique_id=1233869353]
+[node name="ColorRect" type="ColorRect" parent="room wrap" unique_id=1233869353]
 offset_right = 40.0
 offset_bottom = 40.0
 
@@ -770,7 +787,7 @@ script = ExtResource("18_blr6d")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="sequence gate" unique_id=993960852]
 shape = SubResource("RectangleShape2D_y7eye")
 
-[node name="ColorRect" type="ColorRect" parent="sequence gate/CollisionShape2D" unique_id=1950721441]
+[node name="ColorRect" type="ColorRect" parent="sequence gate" unique_id=1950721441]
 offset_right = 40.0
 offset_bottom = 40.0
 
@@ -780,7 +797,7 @@ script = ExtResource("19_ofhn6")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hazard zone" unique_id=163376872]
 shape = SubResource("RectangleShape2D_ekfps")
 
-[node name="ColorRect" type="ColorRect" parent="hazard zone/CollisionShape2D" unique_id=1986715477]
+[node name="ColorRect" type="ColorRect" parent="hazard zone" unique_id=1986715477]
 offset_right = 40.0
 offset_bottom = 40.0
 
@@ -790,7 +807,7 @@ script = ExtResource("20_8wsjh")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hint zone" unique_id=1321704682]
 shape = SubResource("RectangleShape2D_o67lu")
 
-[node name="ColorRect" type="ColorRect" parent="hint zone/CollisionShape2D" unique_id=1467381110]
+[node name="ColorRect" type="ColorRect" parent="hint zone" unique_id=1467381110]
 offset_right = 40.0
 offset_bottom = 40.0
 
@@ -808,6 +825,7 @@ offset_bottom = 40.0
 script = ExtResource("22_8oxbk")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hidden clue" unique_id=1011009487]
+shape = SubResource("RectangleShape2D_xq6h6")
 
 [node name="ColorRect" type="ColorRect" parent="hidden clue/CollisionShape2D" unique_id=847407844]
 offset_right = 40.0
@@ -819,7 +837,7 @@ script = ExtResource("23_8wsjh")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="clue status" unique_id=441001547]
 shape = SubResource("RectangleShape2D_iftym")
 
-[node name="ColorRect" type="ColorRect" parent="clue status/CollisionShape2D" unique_id=653199193]
+[node name="ColorRect" type="ColorRect" parent="clue status" unique_id=653199193]
 offset_right = 40.0
 offset_bottom = 40.0
 
@@ -839,7 +857,57 @@ script = ExtResource("25_8oxbk")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="mystery spot" unique_id=1958553938]
 shape = SubResource("RectangleShape2D_ur6cl")
 
-[node name="ColorRect" type="ColorRect" parent="mystery spot/CollisionShape2D" unique_id=266485933]
+[node name="ColorRect" type="ColorRect" parent="mystery spot" unique_id=266485933]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="mystery reward" type="Area2D" parent="." unique_id=939419533]
+script = ExtResource("26_v0shv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="mystery reward" unique_id=501891122]
+shape = SubResource("RectangleShape2D_gvr2i")
+
+[node name="ColorRect" type="ColorRect" parent="mystery reward" unique_id=248478996]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="reward gate" type="StaticBody2D" parent="." unique_id=1745778996]
+script = ExtResource("27_ect4c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="reward gate" unique_id=71555657]
+shape = SubResource("RectangleShape2D_7uslw")
+
+[node name="ColorRect" type="ColorRect" parent="reward gate/CollisionShape2D" unique_id=222862904]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="hub arrival" type="Area2D" parent="." unique_id=416491287]
+script = ExtResource("28_psixc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hub arrival" unique_id=59221461]
+shape = SubResource("RectangleShape2D_7ohly")
+
+[node name="ColorRect" type="ColorRect" parent="hub arrival" unique_id=1323371744]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="completion shrine" type="Area2D" parent="." unique_id=2013770198]
+script = ExtResource("29_psixc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="completion shrine" unique_id=1385358731]
+shape = SubResource("RectangleShape2D_pmsl2")
+
+[node name="ColorRect" type="ColorRect" parent="completion shrine" unique_id=1013059098]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="loop reset" type="Area2D" parent="." unique_id=568492777]
+script = ExtResource("30_hypyu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="loop reset" unique_id=1935924872]
+shape = SubResource("RectangleShape2D_4ixw5")
+
+[node name="ColorRect" type="ColorRect" parent="loop reset" unique_id=53960465]
 offset_right = 40.0
 offset_bottom = 40.0
 

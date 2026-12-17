@@ -901,8 +901,12 @@ shape = SubResource("RectangleShape2D_pmsl2")
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="loop reset" type="Area2D" parent="." unique_id=568492777]
+[node name="loop reset" type="Area2D" parent="." unique_id=568492777 node_paths=PackedStringArray("shrine", "hub", "reward", "gate")]
 script = ExtResource("30_hypyu")
+shrine = NodePath("../completion shrine")
+hub = NodePath("../hub arrival")
+reward = NodePath("../mystery reward")
+gate = NodePath("../reward gate")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="loop reset" unique_id=1935924872]
 shape = SubResource("RectangleShape2D_4ixw5")

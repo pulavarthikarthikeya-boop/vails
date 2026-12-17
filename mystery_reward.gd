@@ -1,25 +1,20 @@
 extends Area2D
 
-@export var required_clue="note_03"
-@export var target_gate_path:NodePath
-var unlocked=false
+@export var clue_id="note_03"
+@export var gate:StaticBody2D
+
+var done=false
 
 func _ready():
 	body_entered.connect(_on_body_entered)
 	
 func _on_body_entered(body):
-	if unlocked:
+	if done or not body.name.contains("mathew"):
 		return
-		if body.name.contains("mathew"):
-			if GameState.has_clue(required_clue):
-				unlocked = true
-				if  target_gate_path!=NodePath(""):
-					var gate=get_node_or_null(target_gate_path)
-					if gate!=null:
-						gate.hide()
-						if gate.has_node("CollisionShape2D"):
-							gate.get_node("CollisionShape2D").disabled=true
-						print("mystery REWARD unlocked")
-					else:
-						print("locked until the mystery clue is found")
-						
+	if not GameState.has.clue(clue_id):
+		print("need",clue_id)
+		return
+		done=true
+		if gate:
+			gate.open_gate()
+			print("reward unlocked")

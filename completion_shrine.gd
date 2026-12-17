@@ -1,20 +1,26 @@
+class_name CompletionShrine
 extends Area2D
 
-@export var required_clue="note_03"
-@export var clear_line="vails demo loop complete.allclues verified."
-@export var locked_line="missing final clueto find the run."
-var completed=false
+signal shrine_completed
 
-func _ready():
-	body_entered.connect(_on_body_entered)
+var completed:bool=false
+
+func _ready()->void:
+	if not body_entered.is_connected(_on_body_entered):
+		body_entered.connect(_on_body_entered)
+		
+func _on_body_entered(body:Node2D)->void:
+	if completed or not _is_player(body):
+		return
+		
+		completed=true
+		shrine_completed.emit()
+		print("shrine completed")
+		
+func reset_state()->void:
+	completed=false
 	
-func _on_body_entered(body):
-	if completed:
-		return 
-		if body.name.contains("mathew"):
-			if GameState.has_clue(required_clue):
-				completed=true
-				print(clear_line)
-			else:
-				print(locked_line)
-				
+func _is_player(body:Node2D)->bool:
+	if body==null:
+		return false
+	return body.is_in_group("player") or body.name.contains("mathew")

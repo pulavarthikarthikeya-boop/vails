@@ -644,6 +644,7 @@ size = Vector2(30, 20)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ixw5"]
 
 [node name="test world" type="Node2D" unique_id=1569736655]
+position = Vector2(13, 0)
 script = ExtResource("1_cnaw2")
 
 [node name="interactable prop2" parent="." unique_id=437186907 instance=ExtResource("2_1lwx6")]
@@ -708,14 +709,17 @@ locked_text = "The stone mechanism won't budge. Mathew still needs a clue before
 unlocked_title = "Passage Unlocked"
 unlocked_text = "The note's markings match the lock. The way forward is open."
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="cluecheckzone" unique_id=1471735102]
+[node name="cluecheck_shape" type="CollisionShape2D" parent="cluecheckzone" unique_id=1471735102]
 position = Vector2(14, -123)
 shape = SubResource("RectangleShape2D_pjvoj")
 
 [node name="clue pickup" type="Area2D" parent="." unique_id=867137820]
 script = ExtResource("8_uu1iw")
+clue_id = null
+clue_title = null
+clue_text = null
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="clue pickup" unique_id=385248331]
+[node name="clue_pickup_shape" type="CollisionShape2D" parent="clue pickup" unique_id=385248331]
 position = Vector2(9, -75)
 shape = SubResource("RectangleShape2D_l0kf5")
 
@@ -729,7 +733,7 @@ required_clue_id = "note_02"
 [node name="exit zone" type="Area2D" parent="." unique_id=1232852924]
 script = ExtResource("10_ud3vi")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="exit zone" unique_id=1380232132]
+[node name="exit_zone_shape" type="CollisionShape2D" parent="exit zone" unique_id=1380232132]
 position = Vector2(-563, -70)
 shape = SubResource("RectangleShape2D_c26xh")
 
@@ -743,53 +747,59 @@ offset_bottom = 23.0
 [node name="puzzle switch" type="Area2D" parent="." unique_id=1533606319]
 script = ExtResource("12_ivea3")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="puzzle switch" unique_id=1690225363]
+[node name="puzzel_switch_shape" type="CollisionShape2D" parent="puzzle switch" unique_id=1690225363]
 position = Vector2(-495, -71)
 shape = SubResource("RectangleShape2D_jvck6")
 
-[node name="switch gate" type="StaticBody2D" parent="puzzle switch/CollisionShape2D" unique_id=1544875827]
+[node name="switch gate" type="StaticBody2D" parent="puzzle switch/puzzel_switch_shape" unique_id=1544875827]
 script = ExtResource("13_07jwy")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="puzzle switch/CollisionShape2D/switch gate" unique_id=1243501339]
+[node name="switch_gate_shape" type="CollisionShape2D" parent="puzzle switch/puzzel_switch_shape/switch gate" unique_id=1243501339]
 position = Vector2(-435, -111)
 shape = SubResource("RectangleShape2D_xujnp")
 
-[node name="ColorRect" type="ColorRect" parent="puzzle switch/CollisionShape2D" unique_id=1205383877]
+[node name="switch game react" type="ColorRect" parent="puzzle switch/puzzel_switch_shape" unique_id=1205383877]
 offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="clue note" type="Area2D" parent="." unique_id=814359620]
 script = ExtResource("14_urhrq")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="clue note" unique_id=367101303]
+[node name="clue_note_shape" type="CollisionShape2D" parent="clue note" unique_id=367101303]
 position = Vector2(-436, -74)
 shape = SubResource("RectangleShape2D_026kk")
 
-[node name="ColorRect" type="ColorRect" parent="clue note" unique_id=344479190]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="clue__note_react" type="ColorRect" parent="clue note" unique_id=344479190]
+offset_left = -700.0
+offset_top = -289.0
+offset_right = -660.0
+offset_bottom = -249.0
 
 [node name="multi clue lock" type="StaticBody2D" parent="." unique_id=2099243426]
 script = ExtResource("15_urhrq")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="multi clue lock" unique_id=733961418]
+[node name="multi_clue_lock_shape" type="CollisionShape2D" parent="multi clue lock" unique_id=733961418]
 position = Vector2(-379, -73)
 shape = SubResource("RectangleShape2D_flnml")
 
-[node name="ColorRect" type="ColorRect" parent="multi clue lock" unique_id=353471436]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="multi_clue_lock_rect" type="ColorRect" parent="multi clue lock" unique_id=353471436]
+offset_left = -637.0
+offset_top = -231.0
+offset_right = -597.0
+offset_bottom = -191.0
 
 [node name="room wrap" type="Area2D" parent="." unique_id=655867525]
 script = ExtResource("16_kfu6g")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="room wrap" unique_id=1350448135]
+[node name="room_wrap_shape" type="CollisionShape2D" parent="room wrap" unique_id=1350448135]
 position = Vector2(-324, -71)
 shape = SubResource("RectangleShape2D_hfigh")
 
-[node name="ColorRect" type="ColorRect" parent="room wrap" unique_id=1233869353]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="room_wrap_rect" type="ColorRect" parent="room wrap" unique_id=1233869353]
+offset_left = -587.0
+offset_top = -299.0
+offset_right = -547.0
+offset_bottom = -259.0
 
 [node name="sequence controller" type="Node" parent="." unique_id=2135447868]
 script = ExtResource("17_6mf5r")
@@ -797,88 +807,100 @@ script = ExtResource("17_6mf5r")
 [node name="sequence gate" type="StaticBody2D" parent="." unique_id=1069832432]
 script = ExtResource("18_blr6d")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="sequence gate" unique_id=993960852]
+[node name="sequence_gate_shape" type="CollisionShape2D" parent="sequence gate" unique_id=993960852]
 position = Vector2(-271, -69)
 shape = SubResource("RectangleShape2D_y7eye")
 
-[node name="ColorRect" type="ColorRect" parent="sequence gate" unique_id=1950721441]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="sequence_gate_react" type="ColorRect" parent="sequence gate" unique_id=1950721441]
+offset_left = -376.0
+offset_top = -334.0
+offset_right = -336.0
+offset_bottom = -294.0
 
 [node name="hazard zone" type="Area2D" parent="." unique_id=1194504852]
 script = ExtResource("19_ofhn6")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="hazard zone" unique_id=163376872]
+[node name="hazard_zone_shape" type="CollisionShape2D" parent="hazard zone" unique_id=163376872]
 position = Vector2(-218, -67)
 shape = SubResource("RectangleShape2D_ekfps")
 
-[node name="ColorRect" type="ColorRect" parent="hazard zone" unique_id=1986715477]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="harzard_zone_rect" type="ColorRect" parent="hazard zone" unique_id=1986715477]
+offset_left = -378.0
+offset_top = -251.0
+offset_right = -338.0
+offset_bottom = -211.0
 
 [node name="hint zone" type="Area2D" parent="." unique_id=608470582]
 script = ExtResource("20_8wsjh")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="hint zone" unique_id=1321704682]
+[node name="hint_zone_shape" type="CollisionShape2D" parent="hint zone" unique_id=1321704682]
 position = Vector2(-172, -64)
 shape = SubResource("RectangleShape2D_o67lu")
 
-[node name="ColorRect" type="ColorRect" parent="hint zone" unique_id=1467381110]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="hint_zone_rect" type="ColorRect" parent="hint zone" unique_id=1467381110]
+offset_left = -13.0
+offset_top = -314.0
+offset_right = 27.0
+offset_bottom = -274.0
 
 [node name="lore sign" type="Area2D" parent="." unique_id=1646063907]
 script = ExtResource("21_42nsl")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="lore sign" unique_id=1904301347]
+[node name="lore_sign_shape" type="CollisionShape2D" parent="lore sign" unique_id=1904301347]
 position = Vector2(-136, -61)
 shape = SubResource("RectangleShape2D_mmj7p")
 
-[node name="ColorRect" type="ColorRect" parent="lore sign/CollisionShape2D" unique_id=1410641456]
+[node name="lore_sign_rect" type="ColorRect" parent="lore sign/lore_sign_shape" unique_id=1410641456]
 offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="hidden clue" type="Area2D" parent="." unique_id=568472787]
 script = ExtResource("22_8oxbk")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="hidden clue" unique_id=1011009487]
-position = Vector2(-67, -42)
+[node name="hidden_clue_shape" type="CollisionShape2D" parent="hidden clue" unique_id=1011009487]
+position = Vector2(-55, -43)
 shape = SubResource("RectangleShape2D_xq6h6")
 
-[node name="ColorRect" type="ColorRect" parent="hidden clue/CollisionShape2D" unique_id=847407844]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="hidden_clue_rect" type="ColorRect" parent="hidden clue/hidden_clue_shape" unique_id=847407844]
+offset_left = 20.0
+offset_top = 33.0
+offset_right = 60.0
+offset_bottom = 73.0
 
 [node name="clue status" type="Area2D" parent="." unique_id=1759783359]
 script = ExtResource("23_8wsjh")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="clue status" unique_id=441001547]
+[node name="clue_status_shape" type="CollisionShape2D" parent="clue status" unique_id=441001547]
 position = Vector2(326, -46)
 shape = SubResource("RectangleShape2D_iftym")
 
-[node name="ColorRect" type="ColorRect" parent="clue status" unique_id=653199193]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="clue_status_rect" type="ColorRect" parent="clue status" unique_id=653199193]
+offset_left = -10.0
+offset_top = -247.0
+offset_right = 30.0
+offset_bottom = -207.0
 
 [node name="reset switches" type="Area2D" parent="." unique_id=636536454]
 script = ExtResource("24_42nsl")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="reset switches" unique_id=1545428300]
+[node name="reset_switches_shape" type="CollisionShape2D" parent="reset switches" unique_id=1545428300]
 position = Vector2(289, -48)
 shape = SubResource("RectangleShape2D_t3nxy")
 
-[node name="ColorRect" type="ColorRect" parent="reset switches" unique_id=1051374241]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="reset_swtiches_rect" type="ColorRect" parent="reset switches" unique_id=1051374241]
+offset_left = -14.0
+offset_top = -187.0
+offset_right = 26.0
+offset_bottom = -147.0
 
 [node name="mystery spot" type="Area2D" parent="." unique_id=1164875861]
 script = ExtResource("25_8oxbk")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="mystery spot" unique_id=1958553938]
+[node name="mystery_spot_shape" type="CollisionShape2D" parent="mystery spot" unique_id=1958553938]
 position = Vector2(247, -50)
 shape = SubResource("RectangleShape2D_ur6cl")
 
-[node name="ColorRect" type="ColorRect" parent="mystery spot" unique_id=266485933]
+[node name="mystery_spot_rect" type="ColorRect" parent="mystery spot" unique_id=266485933]
 offset_left = -309.0
 offset_top = -197.0
 offset_right = -269.0
@@ -887,11 +909,11 @@ offset_bottom = -157.0
 [node name="mystery reward" type="Area2D" parent="." unique_id=939419533]
 script = ExtResource("26_v0shv")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="mystery reward" unique_id=501891122]
+[node name="mystery_reward_shape" type="CollisionShape2D" parent="mystery reward" unique_id=501891122]
 position = Vector2(175, -50)
 shape = SubResource("RectangleShape2D_gvr2i")
 
-[node name="ColorRect" type="ColorRect" parent="mystery reward" unique_id=248478996]
+[node name="mystery_reward_rect" type="ColorRect" parent="mystery reward" unique_id=248478996]
 offset_left = -164.0
 offset_top = -4.0
 offset_right = -124.0
@@ -900,22 +922,22 @@ offset_bottom = 36.0
 [node name="reward gate" type="StaticBody2D" parent="." unique_id=1745778996]
 script = ExtResource("27_ect4c")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="reward gate" unique_id=71555657]
+[node name="hub_arrival_shape" type="CollisionShape2D" parent="reward gate" unique_id=71555657]
 position = Vector2(110, -54)
 shape = SubResource("RectangleShape2D_7uslw")
 
-[node name="ColorRect" type="ColorRect" parent="reward gate/CollisionShape2D" unique_id=222862904]
+[node name="reward_gate_rect" type="ColorRect" parent="reward gate/hub_arrival_shape" unique_id=222862904]
 offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="hub arrival" type="Area2D" parent="." unique_id=416491287]
 script = ExtResource("28_psixc")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="hub arrival" unique_id=59221461]
+[node name="hub_arrival_shape" type="CollisionShape2D" parent="hub arrival" unique_id=59221461]
 position = Vector2(69, -50)
 shape = SubResource("RectangleShape2D_7ohly")
 
-[node name="ColorRect" type="ColorRect" parent="hub arrival" unique_id=1323371744]
+[node name="hub_arrival_rect" type="ColorRect" parent="hub arrival" unique_id=1323371744]
 offset_left = -402.0
 offset_top = -147.0
 offset_right = -362.0
@@ -924,11 +946,11 @@ offset_bottom = -107.0
 [node name="completion shrine" type="Area2D" parent="." unique_id=2013770198]
 script = ExtResource("29_psixc")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="completion shrine" unique_id=1385358731]
+[node name="completion_shrine_shape" type="CollisionShape2D" parent="completion shrine" unique_id=1385358731]
 position = Vector2(34, -50)
 shape = SubResource("RectangleShape2D_pmsl2")
 
-[node name="ColorRect" type="ColorRect" parent="completion shrine" unique_id=1013059098]
+[node name="completion_shrine_rect" type="ColorRect" parent="completion shrine" unique_id=1013059098]
 offset_left = -345.0
 offset_top = -143.0
 offset_right = -305.0
@@ -939,11 +961,11 @@ position = Vector2(-16, 1)
 script = ExtResource("30_hypyu")
 shrine = NodePath("../completion shrine")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="loop reset" unique_id=1935924872]
-position = Vector2(0, -46)
+[node name="loop_reset_shape" type="CollisionShape2D" parent="loop reset" unique_id=1935924872]
+position = Vector2(11, -49)
 shape = SubResource("RectangleShape2D_4ixw5")
 
-[node name="ColorRect" type="ColorRect" parent="loop reset" unique_id=53960465]
+[node name="loop_reset_rect" type="ColorRect" parent="loop reset" unique_id=53960465]
 offset_left = -559.0
 offset_top = -151.0
 offset_right = -519.0

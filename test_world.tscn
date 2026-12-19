@@ -763,7 +763,7 @@ offset_bottom = 40.0
 script = ExtResource("14_urhrq")
 
 [node name="clue_note_shape" type="CollisionShape2D" parent="clue note" unique_id=367101303]
-position = Vector2(-436, -74)
+position = Vector2(-421, -200)
 shape = SubResource("RectangleShape2D_026kk")
 
 [node name="clue__note_react" type="ColorRect" parent="clue note" unique_id=344479190]
@@ -855,7 +855,7 @@ offset_bottom = 40.0
 script = ExtResource("22_8oxbk")
 
 [node name="hidden_clue_shape" type="CollisionShape2D" parent="hidden clue" unique_id=1011009487]
-position = Vector2(-55, -43)
+position = Vector2(-424, -234)
 shape = SubResource("RectangleShape2D_xq6h6")
 
 [node name="hidden_clue_rect" type="ColorRect" parent="hidden clue/hidden_clue_shape" unique_id=847407844]

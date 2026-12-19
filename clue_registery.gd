@@ -1,5 +1,5 @@
 extends Node
-class_name clueregisterservice
+class_name ClueRegistryService
 
 signal clue_added(clue_id:String,total_count:int)
 signal clues_reset
@@ -35,10 +35,10 @@ func import_state(state:Dictionary)->void:
 	_clues.clear()
 	if raw_clues is Array:
 		for entry in raw_clues:
-			var normalized:=str(entry).strip_edges()
-			_clues[normalized]=true
-		clues_reset.emit()
-			
+			var normalized:String=str(entry).strip_edges()
+			if not normalized.is_empty():
+				_clues[normalized]=true
+				clues_reset.emit()
 func reset_clues()->void:
 	if _clues.is_empty():
 		return

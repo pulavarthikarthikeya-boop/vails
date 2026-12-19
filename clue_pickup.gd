@@ -20,7 +20,7 @@ func _on_body_entered(body:Node)->void:
 	var id:String=clue_id.strip_edges()
 	if id.is_empty():
 		push_warning("clue_pickup:empty clue_id on %s"% name)
-	return
+		return
 	_collected=true
 	if not ClueRegistery.has_clue(id):
 		if not ClueRegistery.add_clue(id):

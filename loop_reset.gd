@@ -36,7 +36,7 @@ func _is_player(body:Node2D)->bool:
 func _reset_loop() -> void:
 	if shrine!=null:
 		if shrine.has_method("reset_state"):
-			hub.reset_state()
+			shrine.reset_state()
 		elif "arrived"in hub:
 			hub.arrived=false
 			

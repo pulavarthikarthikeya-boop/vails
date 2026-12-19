@@ -673,10 +673,10 @@ motion_mode = 1
 script = ExtResource("4_lf0gk")
 
 [node name="box" type="NinePatchRect" parent="dialogueUI" unique_id=719808764]
-offset_left = 40.0
-offset_top = 256.0
-offset_right = 600.0
-offset_bottom = 344.0
+offset_left = 42.0
+offset_top = 166.0
+offset_right = 602.0
+offset_bottom = 254.0
 texture = ExtResource("4_dsnr4")
 patch_margin_left = 12
 patch_margin_top = 12
@@ -715,12 +715,9 @@ shape = SubResource("RectangleShape2D_pjvoj")
 
 [node name="clue pickup" type="Area2D" parent="." unique_id=867137820]
 script = ExtResource("8_uu1iw")
-clue_id = null
-clue_title = null
-clue_text = null
 
 [node name="clue_pickup_shape" type="CollisionShape2D" parent="clue pickup" unique_id=385248331]
-position = Vector2(9, -75)
+position = Vector2(-422, -268)
 shape = SubResource("RectangleShape2D_l0kf5")
 
 [node name="cluedoor2d" type="StaticBody2D" parent="clue pickup" unique_id=1544687158]

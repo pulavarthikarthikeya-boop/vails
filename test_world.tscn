@@ -679,11 +679,8 @@ tile_set = SubResource("TileSet_l0kf5")
 position = Vector2(-64, -64)
 motion_mode = 1
 
-[node name="dialogueUI" type="CanvasLayer" parent="." unique_id=336793440 node_paths=PackedStringArray("panel", "speaker_label", "text_label")]
+[node name="dialogueUI" type="CanvasLayer" parent="." unique_id=336793440]
 script = ExtResource("5_hypyu")
-panel = NodePath("box")
-speaker_label = NodePath("box/title label")
-text_label = NodePath("box/body label")
 
 [node name="box" type="NinePatchRect" parent="dialogueUI" unique_id=719808764]
 offset_left = 20.0
@@ -695,6 +692,24 @@ patch_margin_left = 12
 patch_margin_top = 12
 patch_margin_right = 12
 patch_margin_bottom = 12
+
+[node name="choices" type="HBoxContainer" parent="dialogueUI/box" unique_id=1386555819]
+visible = false
+layout_mode = 0
+offset_left = 350.0
+offset_top = 45.0
+offset_right = 586.0
+offset_bottom = 76.0
+
+[node name="leave_btn" type="Button" parent="dialogueUI/box/choices" unique_id=477710152]
+layout_mode = 2
+text = "leave the seal
+"
+
+[node name="break_btn" type="Button" parent="dialogueUI/box/choices" unique_id=725001014]
+layout_mode = 2
+text = "break the seal
+"
 
 [node name="body label" type="Label" parent="dialogueUI/box" unique_id=1098481940]
 custom_minimum_size = Vector2(520, 0)

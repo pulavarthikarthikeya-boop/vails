@@ -603,6 +603,7 @@ sources/0 = SubResource("TileSetAtlasSource_dsnr4")
 size = Vector2(33, 30)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l0kf5"]
+size = Vector2(36, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c26xh"]
 size = Vector2(30, 20)
@@ -612,6 +613,7 @@ size = Vector2(30, 20)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xujnp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_026kk"]
+size = Vector2(38, 24)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_flnml"]
 
@@ -626,6 +628,7 @@ size = Vector2(30, 20)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mmj7p"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xq6h6"]
+size = Vector2(33, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_iftym"]
 
@@ -640,9 +643,15 @@ size = Vector2(30, 20)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7ohly"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pmsl2"]
-size = Vector2(22, 25)
+size = Vector2(39, 41.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ixw5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xh7ko"]
+size = Vector2(46, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xpcft"]
+size = Vector2(44, 9)
 
 [node name="test world" type="Node2D" unique_id=1569736655]
 position = Vector2(13, 0)
@@ -674,10 +683,10 @@ motion_mode = 1
 script = ExtResource("4_lf0gk")
 
 [node name="box" type="NinePatchRect" parent="dialogueUI" unique_id=719808764]
-offset_left = 42.0
-offset_top = 166.0
-offset_right = 602.0
-offset_bottom = 254.0
+offset_left = -278.0
+offset_top = 36.0
+offset_right = 282.0
+offset_bottom = 124.0
 texture = ExtResource("4_dsnr4")
 patch_margin_left = 12
 patch_margin_top = 12
@@ -718,7 +727,7 @@ shape = SubResource("RectangleShape2D_pjvoj")
 script = ExtResource("8_uu1iw")
 
 [node name="clue_pickup_shape" type="CollisionShape2D" parent="clue pickup" unique_id=385248331]
-position = Vector2(-422, -268)
+position = Vector2(-416, -268)
 shape = SubResource("RectangleShape2D_l0kf5")
 
 [node name="cluedoor2d" type="StaticBody2D" parent="clue pickup" unique_id=1544687158]
@@ -753,7 +762,7 @@ shape = SubResource("RectangleShape2D_jvck6")
 script = ExtResource("13_07jwy")
 
 [node name="switch_gate_shape" type="CollisionShape2D" parent="puzzle switch/puzzel_switch_shape/switch gate" unique_id=1243501339]
-position = Vector2(-435, -111)
+position = Vector2(-130, 154)
 shape = SubResource("RectangleShape2D_xujnp")
 
 [node name="switch game react" type="ColorRect" parent="puzzle switch/puzzel_switch_shape" unique_id=1205383877]
@@ -766,7 +775,7 @@ offset_bottom = -7.0
 script = ExtResource("14_urhrq")
 
 [node name="clue_note_shape" type="CollisionShape2D" parent="clue note" unique_id=367101303]
-position = Vector2(-421, -200)
+position = Vector2(-426, -199)
 shape = SubResource("RectangleShape2D_026kk")
 
 [node name="clue__note_react" type="ColorRect" parent="clue note" unique_id=344479190]
@@ -859,7 +868,7 @@ offset_bottom = 86.0
 script = ExtResource("22_8oxbk")
 
 [node name="hidden_clue_shape" type="CollisionShape2D" parent="hidden clue" unique_id=1011009487]
-position = Vector2(-424, -234)
+position = Vector2(-417, -233)
 shape = SubResource("RectangleShape2D_xq6h6")
 
 [node name="hidden_clue_rect" type="ColorRect" parent="hidden clue/hidden_clue_shape" unique_id=847407844]
@@ -949,7 +958,7 @@ script = ExtResource("29_psixc")
 win_ui = NodePath("../winUI")
 
 [node name="completion_shrine_shape" type="CollisionShape2D" parent="completion shrine" unique_id=1385358731]
-position = Vector2(-416, -339)
+position = Vector2(-412, -317)
 shape = SubResource("RectangleShape2D_pmsl2")
 
 [node name="completion_shrine_rect" type="ColorRect" parent="completion shrine" unique_id=1013059098]
@@ -958,10 +967,14 @@ offset_top = -143.0
 offset_right = -305.0
 offset_bottom = -103.0
 
-[node name="loop reset" type="Area2D" parent="." unique_id=568492777 node_paths=PackedStringArray("shrine")]
+[node name="loop reset" type="Area2D" parent="." unique_id=568492777 node_paths=PackedStringArray("shrine", "hub", "reward", "gate")]
 position = Vector2(-16, 1)
 script = ExtResource("30_hypyu")
 shrine = NodePath("../completion shrine")
+hub = NodePath("../hub arrival")
+reward = NodePath("../mystery reward")
+gate = NodePath("../clue pickup/cluedoor2d")
+cooldown = 1.0
 
 [node name="loop_reset_shape" type="CollisionShape2D" parent="loop reset" unique_id=1935924872]
 position = Vector2(11, -49)
@@ -985,6 +998,52 @@ color = Color(0.11871656, 0.12913434, 0.11524398, 1)
 offset_right = 40.0
 offset_bottom = 23.0
 text = "SHRINE IS COMPLETE! YOU WON !!!"
+
+[node name="warden" type="Area2D" parent="." unique_id=140701977]
+script = ExtResource("19_ofhn6")
+patrol_offset = Vector2(200, 0)
+
+[node name="warden _shape" type="CollisionShape2D" parent="warden" unique_id=759317599]
+position = Vector2(-387, -382)
+shape = SubResource("RectangleShape2D_xh7ko")
+
+[node name="warden_rect" type="ColorRect" parent="warden" unique_id=1641257152]
+offset_left = -361.0
+offset_top = -433.0
+offset_right = -329.0
+offset_bottom = -401.0
+color = Color(0.7753114, 0.032007333, 0.13633496, 1)
+
+[node name="statichazard" type="Area2D" parent="." unique_id=618524825]
+script = ExtResource("19_ofhn6")
+
+[node name="static harzard shape" type="CollisionShape2D" parent="statichazard" unique_id=1656324207]
+shape = SubResource("RectangleShape2D_xpcft")
+
+[node name="static hazard rect" type="ColorRect" parent="statichazard" unique_id=1148385578]
+offset_left = -424.0
+offset_top = -455.0
+offset_right = -384.0
+offset_bottom = -415.0
+
+[node name="ELIAS" parent="." unique_id=234355692 instance=ExtResource("2_1lwx6")]
+position = Vector2(-293, -421)
+is_npc = true
+npc_name = "ELIAS"
+line_0 = "Mathew..the greatest warrior you shoudnt have come here...
+"
+line_mid = "the records all scattered.find the all...three...before you approach the sealed door..protect the world the greatest of all warrior"
+line_all = "so you have discovered what happend huh. the shrine awaits only you 
+and that decision is only for you...."
+
+[node name="MIRA" parent="." unique_id=1560068010 instance=ExtResource("2_1lwx6")]
+position = Vector2(-295, -368)
+is_npc = true
+npc_name = "MIRA"
+line_0 = "I remember the night the doors closed.nobody ever came back ever...
+"
+line_mid = "look carefully....mathew some records were hidden where nobody would ever search"
+line_all = "now you know why the archive was sealed dont let curiosity become a mistake let it a part of you...."
 
 [connection signal="body_entered" from="cluecheckzone" to="cluecheckzone" method="_on_body_entered"]
 [connection signal="shrine_completed" from="completion shrine" to="dialogueUI" method="_on_completion_shrine_shrine_completed"]

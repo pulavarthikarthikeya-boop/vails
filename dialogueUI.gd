@@ -15,25 +15,25 @@ func show_line(speaker:String,text:String)->void:
 func show_lines(speaker:String,lines:Array)->void:
 	if lines.is_empty():
 		return
-		_lines=lines
-		_index=0
-		_is_open=true
+	_lines=lines
+	_index=0
+	_is_open=true
 	if speaker_label!=null:
 		speaker_label.text=speaker
 		speaker_label.visible=not speaker.is_empty()
 	if panel!=null:
 		panel.visible=true
-		visible=true
-		_update_text()
-		dialogue_opened.emit()
+	visible=true
+	_update_text()
+	dialogue_opened.emit()
 func advance_dialogue()->void:
 	if not _is_open:
 		return
-		_index+=1
-		if _index<_lines.size():
-			_update_text()
-		else:
-				close_dialogue()
+	_index+=1
+	if _index<_lines.size():
+		_update_text()
+	else:
+			close_dialogue()
 func close_dialogue()->void:
 	_is_open=false
 	_lines.clear()

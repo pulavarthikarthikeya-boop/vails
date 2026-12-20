@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cclwdw8j4a4cu" path="res://interactable_prop.tscn" id="2_1lwx6"]
 [ext_resource type="Texture2D" uid="uid://b2vf5o60c03m5" path="res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/Tilesheets/larchrow_ow_16x16.png" id="3_1lwx6"]
 [ext_resource type="Texture2D" uid="uid://cfqf7defd5iu" path="res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/NineSlice/dialog_dark_48x48.png" id="4_dsnr4"]
-[ext_resource type="Script" uid="uid://cp1q4pdl741r2" path="res://dialogue_ui.gd" id="4_lf0gk"]
+[ext_resource type="Script" uid="uid://bgtq3cjebf1sq" path="res://dialogueUI.gd" id="5_hypyu"]
 [ext_resource type="Script" uid="uid://b2kqi48t5a8c0" path="res://cluecheckzone.gd" id="7_kt6p6"]
 [ext_resource type="Script" uid="uid://bk60ur0kug1nm" path="res://clue_pickup.gd" id="8_uu1iw"]
 [ext_resource type="Script" uid="uid://c425ah87l32tb" path="res://cluedoor_2d.gd" id="9_4tg7h"]
@@ -648,7 +648,7 @@ size = Vector2(39, 41.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ixw5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xh7ko"]
-size = Vector2(46, 50)
+size = Vector2(30, 31)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xpcft"]
 size = Vector2(44, 9)
@@ -679,14 +679,17 @@ tile_set = SubResource("TileSet_l0kf5")
 position = Vector2(-64, -64)
 motion_mode = 1
 
-[node name="dialogueUI" type="CanvasLayer" parent="." unique_id=336793440]
-script = ExtResource("4_lf0gk")
+[node name="dialogueUI" type="CanvasLayer" parent="." unique_id=336793440 node_paths=PackedStringArray("panel", "speaker_label", "text_label")]
+script = ExtResource("5_hypyu")
+panel = NodePath("box")
+speaker_label = NodePath("box/title label")
+text_label = NodePath("box/body label")
 
 [node name="box" type="NinePatchRect" parent="dialogueUI" unique_id=719808764]
-offset_left = -278.0
-offset_top = 36.0
-offset_right = 282.0
-offset_bottom = 124.0
+offset_left = 20.0
+offset_top = 260.0
+offset_right = 580.0
+offset_bottom = 348.0
 texture = ExtResource("4_dsnr4")
 patch_margin_left = 12
 patch_margin_top = 12
@@ -702,6 +705,7 @@ offset_right = 560.0
 offset_bottom = 88.0
 theme_override_font_sizes/font_size = 10
 autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="title label" type="Label" parent="dialogueUI/box" unique_id=1088762089]
 layout_mode = 0
@@ -1004,14 +1008,14 @@ script = ExtResource("19_ofhn6")
 patrol_offset = Vector2(200, 0)
 
 [node name="warden _shape" type="CollisionShape2D" parent="warden" unique_id=759317599]
-position = Vector2(-387, -382)
+position = Vector2(-391, -388.5)
 shape = SubResource("RectangleShape2D_xh7ko")
 
 [node name="warden_rect" type="ColorRect" parent="warden" unique_id=1641257152]
-offset_left = -361.0
-offset_top = -433.0
-offset_right = -329.0
-offset_bottom = -401.0
+offset_left = -406.0
+offset_top = -405.0
+offset_right = -374.0
+offset_bottom = -373.0
 color = Color(0.7753114, 0.032007333, 0.13633496, 1)
 
 [node name="statichazard" type="Area2D" parent="." unique_id=618524825]

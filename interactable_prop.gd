@@ -16,7 +16,11 @@ var _player_in_range:bool=false
 @export_multiline var line_mid:String=""
 @export_multiline var line_all:String=""
 @onready var dialogue_ui=get_node_or_null(dialogue_ui_path)
-
+func _ready()->void:
+	if prompt_label:
+		prompt_label.visible=false
+		interact_range.body_entered.connect(_on_interact_range_body_entered)
+		interact_range.body_exited.connect(_on_interact_range_body_exited)
 func _input(event:InputEvent) -> void:
 	if event.is_action_pressed("ui_accept"):
 		print("enter pressed",name,_player_in_range,dialogue_ui)

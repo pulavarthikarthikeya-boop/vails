@@ -1009,13 +1009,18 @@ offset_bottom = -111.0
 visible = false
 
 [node name="ColorRect" type="ColorRect" parent="winUI" unique_id=1137022368]
+visible = false
 offset_right = 40.0
 offset_bottom = 40.0
 color = Color(0.11871656, 0.12913434, 0.11524398, 1)
 
 [node name="Label" type="Label" parent="winUI" unique_id=608616452]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 200.0
+offset_top = 10.0
+offset_right = 467.0
+offset_bottom = 33.0
+size_flags_horizontal = 4
+size_flags_vertical = 0
 text = "SHRINE IS COMPLETE! YOU WON !!!"
 
 [node name="warden" type="Area2D" parent="." unique_id=140701977]

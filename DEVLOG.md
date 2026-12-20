@@ -1,5 +1,0 @@
-﻿Vails devlog - pulavarthi karthikeya first day 
-hour 1 - dec 13, 2026 (1 hour 41 minutes )
-Setted  up the interactable prop scene (StaticBody2D, Sprite2D, CollisionShape2D, interact rang Area2D, and prompt lable Label) and wrote interactable_prop.gd in godot 4.7.2. made a test_world.tscn with Player (mathew) and the prop so i could test walking up and pressing enter.
-ran into a bunch of small godot/gdscript snags along the way—messed up indentation on a function, had a typo in body_exited and unhandled_input, accidentally duplicated a block/return type, and had a capital L in "prompt Lable" that gave a null error when running. also ended up launching the prop scene by itself at first instead of test_world.tscn .
-once i fixed the node path and set test_world.tscn as the main scene, walking over and hitting enter switched the label to [interacted!]. movement with arrow keys still isn't wired up yet in player_(mathew).gd so i will continue tomorrow with the movement with arrow keys properly

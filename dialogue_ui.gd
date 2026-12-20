@@ -55,3 +55,7 @@ func _input(event:InputEvent)->void:
 				
 	
 		
+
+
+func _on_completion_shrine_shrine_completed() -> void:
+	pass # Replace with function body.

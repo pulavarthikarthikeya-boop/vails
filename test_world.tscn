@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://vtb3l2fgqptp" path="res://player_(_mathew_).tscn" id="1_gy3sr"]
 [ext_resource type="PackedScene" uid="uid://cclwdw8j4a4cu" path="res://interactable_prop.tscn" id="2_1lwx6"]
 [ext_resource type="Texture2D" uid="uid://b2vf5o60c03m5" path="res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/Tilesheets/larchrow_ow_16x16.png" id="3_1lwx6"]
+[ext_resource type="Texture2D" uid="uid://dy8u3woo4ejbj" path="res://assets/frozen-crypt-free/frozen-crypt-free/props/sarcophagus.png" id="3_ilno5"]
+[ext_resource type="Texture2D" uid="uid://ng4o63xsao0t" path="res://assets/frozen-crypt-free/frozen-crypt-free/animations/frames/crypt_door_opening_00.png" id="4_2xy1v"]
 [ext_resource type="Texture2D" uid="uid://cfqf7defd5iu" path="res://assets/larchrow-16x16-npcs-villagers/larchrow-16x16-npcs-villagers/NineSlice/dialog_dark_48x48.png" id="4_dsnr4"]
 [ext_resource type="Script" uid="uid://bgtq3cjebf1sq" path="res://dialogueUI.gd" id="5_hypyu"]
 [ext_resource type="Script" uid="uid://b2kqi48t5a8c0" path="res://cluecheckzone.gd" id="7_kt6p6"]
@@ -12,6 +14,7 @@
 [ext_resource type="Script" uid="uid://bhj1xsj1lpde2" path="res://exit_zone.gd" id="10_ud3vi"]
 [ext_resource type="Script" uid="uid://dxla8t80jt0b" path="res://clue_hud.gd" id="11_5457m"]
 [ext_resource type="Script" uid="uid://bl1gi7sc4ipvg" path="res://puzzle_switch.gd" id="12_ivea3"]
+[ext_resource type="Texture2D" uid="uid://dd6whgtp5ur3h" path="res://assets/frozen-crypt-free/frozen-crypt-free/props/skeleton_remains.png" id="12_ju81b"]
 [ext_resource type="Script" uid="uid://b8a6kxywki7kj" path="res://switch_gate.gd" id="13_07jwy"]
 [ext_resource type="Script" uid="uid://c3ixpa6foe268" path="res://clue_note.gd" id="14_urhrq"]
 [ext_resource type="Script" uid="uid://bpwq642k1ptmu" path="res://multi_clue_lock.gd" id="15_urhrq"]
@@ -30,6 +33,12 @@
 [ext_resource type="Script" uid="uid://nkwptsfpu6t1" path="res://hub_arival.gd" id="28_psixc"]
 [ext_resource type="Script" uid="uid://cnoj8a4ot6bg8" path="res://completion_shrine.gd" id="29_psixc"]
 [ext_resource type="Script" uid="uid://b48qwqj8vdw5e" path="res://loop_reset.gd" id="30_hypyu"]
+[ext_resource type="Texture2D" uid="uid://663l814wdggf" path="res://assets/frozen-crypt-free/frozen-crypt-free/props/rune_altar.png" id="33_i5tdv"]
+[ext_resource type="Script" uid="uid://cdyou61gcv2t2" path="res://win_ui.gd" id="35_2xy1v"]
+[ext_resource type="Texture2D" uid="uid://dfaoftv2t1ilw" path="res://assets/larchrow-16x16-characters-monsters/larchrow-16x16-characters-monsters/PNG/heroes/guard/guard_idle_down.png" id="35_n8ocs"]
+[ext_resource type="Texture2D" uid="uid://cttiy8e0d71rm" path="res://assets/frozen-crypt-free/frozen-crypt-free/props/tombstone.png" id="36_2d77h"]
+[ext_resource type="Texture2D" uid="uid://bww60xvccn6jm" path="res://assets/larchrow-16x16-characters-monsters/larchrow-16x16-characters-monsters/PNG/heroes/elder/elder_idle_down.png" id="37_rjevo"]
+[ext_resource type="Texture2D" uid="uid://c1btwnsxpow7q" path="res://assets/larchrow-16x16-characters-monsters/larchrow-16x16-characters-monsters/PNG/heroes/archer/archer_idle_down.png" id="38_gpfg1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dsnr4"]
 texture = ExtResource("3_1lwx6")
@@ -660,8 +669,14 @@ script = ExtResource("1_cnaw2")
 [node name="interactable prop2" parent="." unique_id=437186907 instance=ExtResource("2_1lwx6")]
 position = Vector2(-96, -64)
 
+[node name="Sprite2D2" type="Sprite2D" parent="interactable prop2" unique_id=1294082501]
+texture = ExtResource("3_ilno5")
+
 [node name="interactable prop" parent="." unique_id=1349702373 instance=ExtResource("2_1lwx6")]
 position = Vector2(-32, -64)
+
+[node name="Sprite2D2" type="Sprite2D" parent="interactable prop" unique_id=399210708]
+texture = ExtResource("4_2xy1v")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1451513506]
 visible = false
@@ -756,6 +771,9 @@ script = ExtResource("9_4tg7h")
 script = ExtResource("9_4tg7h")
 required_clue_id = "note_02"
 
+[node name="Sprite2D" type="Sprite2D" parent="clue pickup" unique_id=335987700]
+texture = ExtResource("12_ju81b")
+
 [node name="exit zone" type="Area2D" parent="." unique_id=1232852924]
 script = ExtResource("10_ud3vi")
 
@@ -785,6 +803,7 @@ position = Vector2(-130, 154)
 shape = SubResource("RectangleShape2D_xujnp")
 
 [node name="switch game react" type="ColorRect" parent="puzzle switch/puzzel_switch_shape" unique_id=1205383877]
+visible = false
 offset_left = 24.0
 offset_top = -47.0
 offset_right = 64.0
@@ -798,6 +817,7 @@ position = Vector2(-426, -199)
 shape = SubResource("RectangleShape2D_026kk")
 
 [node name="clue__note_react" type="ColorRect" parent="clue note" unique_id=344479190]
+visible = false
 offset_left = -700.0
 offset_top = -289.0
 offset_right = -660.0
@@ -811,6 +831,7 @@ position = Vector2(-379, -73)
 shape = SubResource("RectangleShape2D_flnml")
 
 [node name="multi_clue_lock_rect" type="ColorRect" parent="multi clue lock" unique_id=353471436]
+visible = false
 offset_left = -637.0
 offset_top = -231.0
 offset_right = -597.0
@@ -824,6 +845,7 @@ position = Vector2(-324, -71)
 shape = SubResource("RectangleShape2D_hfigh")
 
 [node name="room_wrap_rect" type="ColorRect" parent="room wrap" unique_id=1233869353]
+visible = false
 offset_left = -587.0
 offset_top = -299.0
 offset_right = -547.0
@@ -840,6 +862,7 @@ position = Vector2(-271, -69)
 shape = SubResource("RectangleShape2D_y7eye")
 
 [node name="sequence_gate_react" type="ColorRect" parent="sequence gate" unique_id=1950721441]
+visible = false
 offset_left = -376.0
 offset_top = -334.0
 offset_right = -336.0
@@ -853,6 +876,7 @@ position = Vector2(-218, -67)
 shape = SubResource("RectangleShape2D_ekfps")
 
 [node name="harzard_zone_rect" type="ColorRect" parent="hazard zone" unique_id=1986715477]
+visible = false
 offset_left = -378.0
 offset_top = -251.0
 offset_right = -338.0
@@ -866,6 +890,7 @@ position = Vector2(-172, -64)
 shape = SubResource("RectangleShape2D_o67lu")
 
 [node name="hint_zone_rect" type="ColorRect" parent="hint zone" unique_id=1467381110]
+visible = false
 offset_top = -310.0
 offset_right = 40.0
 offset_bottom = -270.0
@@ -878,6 +903,7 @@ position = Vector2(-136, -61)
 shape = SubResource("RectangleShape2D_mmj7p")
 
 [node name="lore_sign_rect" type="ColorRect" parent="lore sign/lore_sign_shape" unique_id=1410641456]
+visible = false
 offset_left = -477.0
 offset_top = 46.0
 offset_right = -437.0
@@ -891,6 +917,7 @@ position = Vector2(-417, -233)
 shape = SubResource("RectangleShape2D_xq6h6")
 
 [node name="hidden_clue_rect" type="ColorRect" parent="hidden clue/hidden_clue_shape" unique_id=847407844]
+visible = false
 offset_left = 20.0
 offset_top = 33.0
 offset_right = 60.0
@@ -904,6 +931,7 @@ position = Vector2(326, -46)
 shape = SubResource("RectangleShape2D_iftym")
 
 [node name="clue_status_rect" type="ColorRect" parent="clue status" unique_id=653199193]
+visible = false
 offset_left = -6.0
 offset_top = -260.0
 offset_right = 34.0
@@ -917,6 +945,7 @@ position = Vector2(289, -48)
 shape = SubResource("RectangleShape2D_t3nxy")
 
 [node name="reset_swtiches_rect" type="ColorRect" parent="reset switches" unique_id=1051374241]
+visible = false
 offset_left = -11.0
 offset_top = -190.0
 offset_right = 29.0
@@ -930,6 +959,7 @@ position = Vector2(247, -50)
 shape = SubResource("RectangleShape2D_ur6cl")
 
 [node name="mystery_spot_rect" type="ColorRect" parent="mystery spot" unique_id=266485933]
+visible = false
 offset_left = -309.0
 offset_top = -197.0
 offset_right = -269.0
@@ -943,6 +973,7 @@ position = Vector2(175, -50)
 shape = SubResource("RectangleShape2D_gvr2i")
 
 [node name="mystery_reward_rect" type="ColorRect" parent="mystery reward" unique_id=248478996]
+visible = false
 offset_left = -550.0
 offset_top = -209.0
 offset_right = -510.0
@@ -956,6 +987,7 @@ position = Vector2(110, -54)
 shape = SubResource("RectangleShape2D_7uslw")
 
 [node name="reward_gate_rect" type="ColorRect" parent="reward gate/hub_arrival_shape" unique_id=222862904]
+visible = false
 offset_right = 40.0
 offset_bottom = 40.0
 
@@ -967,6 +999,7 @@ position = Vector2(69, -50)
 shape = SubResource("RectangleShape2D_7ohly")
 
 [node name="hub_arrival_rect" type="ColorRect" parent="hub arrival" unique_id=1323371744]
+visible = false
 offset_left = -402.0
 offset_top = -147.0
 offset_right = -362.0
@@ -981,10 +1014,15 @@ position = Vector2(-412, -317)
 shape = SubResource("RectangleShape2D_pmsl2")
 
 [node name="completion_shrine_rect" type="ColorRect" parent="completion shrine" unique_id=1013059098]
+visible = false
 offset_left = -345.0
 offset_top = -143.0
 offset_right = -305.0
 offset_bottom = -103.0
+
+[node name="Sprite2D" type="Sprite2D" parent="completion shrine" unique_id=2096415298]
+position = Vector2(23, -72)
+texture = ExtResource("33_i5tdv")
 
 [node name="loop reset" type="Area2D" parent="." unique_id=568492777 node_paths=PackedStringArray("shrine", "hub", "reward", "gate")]
 position = Vector2(-16, 1)
@@ -1000,13 +1038,17 @@ position = Vector2(11, -49)
 shape = SubResource("RectangleShape2D_4ixw5")
 
 [node name="loop_reset_rect" type="ColorRect" parent="loop reset" unique_id=53960465]
+visible = false
 offset_left = -559.0
 offset_top = -151.0
 offset_right = -519.0
 offset_bottom = -111.0
 
 [node name="winUI" type="CanvasLayer" parent="." unique_id=660527415]
+process_mode = 3
+layer = 10
 visible = false
+script = ExtResource("35_2xy1v")
 
 [node name="ColorRect" type="ColorRect" parent="winUI" unique_id=1137022368]
 visible = false
@@ -1023,7 +1065,20 @@ size_flags_horizontal = 4
 size_flags_vertical = 0
 text = "SHRINE IS COMPLETE! YOU WON !!!"
 
+[node name="restart_btn" type="Button" parent="winUI" unique_id=2024881223]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "PLAY AGAIN
+"
+
+[node name="menu_btn" type="Button" parent="winUI" unique_id=1965115704]
+offset_top = 50.0
+offset_right = 104.0
+offset_bottom = 81.0
+text = "MAIN MENU"
+
 [node name="warden" type="Area2D" parent="." unique_id=140701977]
+visible = false
 script = ExtResource("19_ofhn6")
 patrol_offset = Vector2(200, 0)
 
@@ -1032,23 +1087,35 @@ position = Vector2(-391, -388.5)
 shape = SubResource("RectangleShape2D_xh7ko")
 
 [node name="warden_rect" type="ColorRect" parent="warden" unique_id=1641257152]
+visible = false
 offset_left = -406.0
 offset_top = -405.0
 offset_right = -374.0
 offset_bottom = -373.0
 color = Color(0.7753114, 0.032007333, 0.13633496, 1)
 
+[node name="Sprite2D" type="Sprite2D" parent="warden" unique_id=1240210196]
+position = Vector2(2, -1)
+texture = ExtResource("35_n8ocs")
+hframes = 2
+
 [node name="statichazard" type="Area2D" parent="." unique_id=618524825]
 script = ExtResource("19_ofhn6")
 
 [node name="static harzard shape" type="CollisionShape2D" parent="statichazard" unique_id=1656324207]
+position = Vector2(3, 12)
 shape = SubResource("RectangleShape2D_xpcft")
 
 [node name="static hazard rect" type="ColorRect" parent="statichazard" unique_id=1148385578]
+visible = false
 offset_left = -424.0
 offset_top = -455.0
 offset_right = -384.0
 offset_bottom = -415.0
+
+[node name="Sprite2D" type="Sprite2D" parent="statichazard" unique_id=1732664561]
+position = Vector2(-560, -334)
+texture = ExtResource("36_2d77h")
 
 [node name="ELIAS" parent="." unique_id=234355692 instance=ExtResource("2_1lwx6")]
 position = Vector2(-293, -421)
@@ -1060,6 +1127,10 @@ line_mid = "the records all scattered.find the all...three...before you approach
 line_all = "so you have discovered what happend huh. the shrine awaits only you 
 and that decision is only for you...."
 
+[node name="Sprite2D2" type="Sprite2D" parent="ELIAS" unique_id=735066206]
+texture = ExtResource("37_rjevo")
+hframes = 2
+
 [node name="MIRA" parent="." unique_id=1560068010 instance=ExtResource("2_1lwx6")]
 position = Vector2(-295, -368)
 is_npc = true
@@ -1068,6 +1139,10 @@ line_0 = "I remember the night the doors closed.nobody ever came back ever...
 "
 line_mid = "look carefully....mathew some records were hidden where nobody would ever search"
 line_all = "now you know why the archive was sealed dont let curiosity become a mistake let it a part of you...."
+
+[node name="Sprite2D2" type="Sprite2D" parent="MIRA" unique_id=456851123]
+texture = ExtResource("38_gpfg1")
+hframes = 2
 
 [connection signal="body_entered" from="cluecheckzone" to="cluecheckzone" method="_on_body_entered"]
 [connection signal="shrine_completed" from="completion shrine" to="dialogueUI" method="_on_completion_shrine_shrine_completed"]

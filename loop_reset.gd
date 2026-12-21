@@ -35,13 +35,13 @@ func _reset_loop()->void:
 			hub.reset_state()
 		elif "arrived"in hub:
 			hub.arrived=false
-	if reward!=null:
+	if is_instance_valid(reward):
 		if reward.has_method("reset_state"):
 			reward.reset_state()
-		elif "done"in reward:
-				reward.done=false
-		if gate!=null:
-			if gate.has_method("close_gate"):
+		elif  "done" in reward:
+			reward.done=false
+	if is_instance_valid(gate):
+		if gate.has_method("close_gate"):
 				gate.close_gate()
 		elif gate.has_node("CollisionShape2D"):
 			gate.get_node("CollisionShape2D").set_deferred("disabled",false)

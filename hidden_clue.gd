@@ -19,6 +19,7 @@ func _on_body_entered(body:Node)->void:
 		if not ClueRegistery.has_clue(clue_id):
 			ClueRegistery.add_clue(clue_id)
 		print("hidden clue found:"+clue_id)
+		GameState.add_clue("clue_03")
 		set_deferred("monitoring",false)
 		hide()
 	else:

@@ -6,6 +6,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dsnr4"]
 size = Vector2(12, 12)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
+size = Vector2(10, 14)
+
 [node name="Player ( mathew )" type="CharacterBody2D" unique_id=1458443291]
 script = ExtResource("1_puaq5")
 
@@ -21,3 +24,17 @@ shape = SubResource("RectangleShape2D_dsnr4")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1689092452]
 scale = Vector2(2, 2)
 position_smoothing_speed = 12.0
+
+[node name="AttackHitbox" type="Area2D" parent="." unique_id=1478126389]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox" unique_id=563258090]
+position = Vector2(11, 0)
+shape = SubResource("RectangleShape2D_7uslw")
+disabled = true
+
+[node name="SlashVisual" type="ColorRect" parent="AttackHitbox" unique_id=1860401696]
+offset_left = 9.0
+offset_top = -7.0
+offset_right = 14.0
+offset_bottom = 7.0
+color = Color(0.84705883, 0.9647059, 1, 1)

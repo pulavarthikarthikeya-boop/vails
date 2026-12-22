@@ -4,6 +4,8 @@ extends CharacterBody2D
 @export var attack_duration:float=0.12
 @export var attack_cooldown:float=0.25
 @export var attack_offset:float=14.0
+@export var max_hp:int=5
+@export var invincible_time:float=0.8
 @onready var sprite:Sprite2D=$Sprite2D
 @onready var base_sprite_y:float=sprite.position.y
 @onready var attack_hitbox:Area2D=$AttackHitbox
@@ -12,14 +14,20 @@ extends CharacterBody2D
 var walk_time:float=0.0
 var facing:Vector2=Vector2.RIGHT
 var can_attack:bool=true
+var hp:int
+var is_invincible:bool=false
+var knockback:Vector2=Vector2.ZERO
 func _ready()->void:
+	hp=max_hp
+	add_to_group("player")
 	attack_shape.disabled=true
 	slash_visual.visible=false
 	if not attack_hitbox.body_entered.is_connected(_on_attack_hitbox_body_entered):
 		attack_hitbox.body_entered.connect(_on_attack_hitbox_body_entered)
 func _physics_process(delta:float)->void:
 	var direction:=Input.get_vector("ui_left","ui_right","ui_up","ui_down")
-	velocity=direction*speed
+	knockback=knockback.move_toward(Vector2.ZERO,600.0*delta)
+	velocity=direction*speed+knockback
 	move_and_slide()
 	if direction!=Vector2.ZERO:
 		facing=direction.normalized()
@@ -60,4 +68,20 @@ func _on_attack_hitbox_body_entered(body:Node2D)->void:
 	if body.has_method("take_damage"):
 		body.take_damage(attack_damage,global_position)
 		print("Hit:",body.name)
-	
+func take_damage(amount:int,from_pos:Vector2=global_position)->void:
+	if is_invincible:
+		return
+		hp-=amount
+		print("Mathew HP:",hp)
+		is_invincible=true
+		knockback=(global_position-from_pos).normalized()*180.0
+		_hurt_flash()
+	if hp<=0:
+		await get_tree().create_timer(invincible_time).timeout
+	is_invincible=false
+func _hurt_flash()->void:
+	modulate=Color(1,0.3,0.3,1)
+	await get_tree().create_timer(0.12).timeout
+	if is_instance_valid(self):
+		modulate=Color.WHITE
+		

@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://biacgt15dgpf8" path="res://assets/frozen-crypt-free/frozen-crypt-free/sheets/tileset_16.png" id="1_0kq1m"]
 [ext_resource type="PackedScene" uid="uid://vtb3l2fgqptp" path="res://player_(_mathew_).tscn" id="2_wg51s"]
 [ext_resource type="PackedScene" uid="uid://d3m5mevfu1lpf" path="res://crypt_enemy.tscn" id="3_u7ysc"]
+[ext_resource type="PackedScene" uid="uid://bfhnh0rnjd6yg" path="res://crypt_boss.tscn" id="4_tfo5y"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0kq1m"]
 texture = ExtResource("1_0kq1m")
@@ -2406,3 +2407,6 @@ position = Vector2(153, -487)
 
 [node name="CryptEnemy2" parent="." unique_id=140728550 instance=ExtResource("3_u7ysc")]
 position = Vector2(155, -151)
+
+[node name="CryptBoss" parent="." unique_id=43511860 instance=ExtResource("4_tfo5y")]
+position = Vector2(172, -615)

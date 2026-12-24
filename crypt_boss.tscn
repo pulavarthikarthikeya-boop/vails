@@ -7,6 +7,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjvoj"]
 size = Vector2(24, 10)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7uslw"]
+bg_color = Color(0.26875386, 0.0049005076, 0.03967897, 1)
+
 [node name="CryptBoss" type="CharacterBody2D" unique_id=43511860]
 script = ExtResource("1_hohdf")
 
@@ -30,3 +33,20 @@ offset_left = 24.0
 offset_top = -5.0
 offset_right = 48.0
 offset_bottom = 5.0
+
+[node name="BossHUD" type="CanvasLayer" parent="." unique_id=895537934]
+
+[node name="BossName" type="Label" parent="BossHUD" unique_id=1528936332]
+custom_maximum_size = Vector2(260, 12)
+offset_left = 190.0
+offset_top = 302.0
+offset_right = 230.0
+offset_bottom = 314.0
+horizontal_alignment = 1
+
+[node name="BossHPBar" type="ProgressBar" parent="BossHUD" unique_id=1214004658]
+offset_left = 450.0
+offset_top = 314.0
+offset_right = 454.0
+offset_bottom = 341.0
+theme_override_styles/background = SubResource("StyleBoxFlat_7uslw")

@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 GameState="*uid://ca2e6yj8fmuda"
 ClueRegistery="*uid://ch3eudaohyb0w"
+SaveManager="*uid://c0i5ggc5hoxsi"
 
 [display]
 

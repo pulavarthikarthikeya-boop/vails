@@ -25,7 +25,7 @@ func _physics_process(delta: float) -> void:
 	for i in get_slide_collision_count():
 		var collider:=get_slide_collision(i).get_collider()
 		if player!=null and collider ==player and collider.has_method("take_damage"):
-			collider.take_damage(contact_damage,global_position)
+			collider.take_damage(contact_damage,global_position) 
 func take_damage(amount:int,from_pos:Vector2=global_position)->void:
 	hp-=amount
 	knockback=(global_position-from_pos).normalized()*knockback_force

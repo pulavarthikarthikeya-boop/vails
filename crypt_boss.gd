@@ -1,4 +1,5 @@
 extends CharacterBody2D
+signal  boss_defeated
 @export var speed:float=48.0
 @export var max_hp:int=12
 @export var attack_range:float=40.0
@@ -14,6 +15,7 @@ var can_attack:bool=true
 var is_attacking:bool=false
 var hit_this_swing:bool=false
 var knockback:Vector2=Vector2.ZERO
+var is_defeated:bool=false
 func _ready()->void:
 	hp=max_hp
 	if boss_bar:
@@ -67,6 +69,8 @@ func _on_slash_hit(body:Node2D)->void:
 		hit_this_swing=true
 		body.break_endurance(global_position)
 func take_damage(amount:int,from_pos:Vector2=global_position)->void:
+	if is_defeated:
+		return
 	hp-=amount
 	if boss_bar:
 		boss_bar.value=hp
@@ -74,10 +78,18 @@ func take_damage(amount:int,from_pos:Vector2=global_position)->void:
 	print("Boss HP:",hp)
 	_hit_flash()
 	if hp<=0:
-		print("Boss defeated!")
-		queue_free()
+		is_defeated=true
+		print("boss defeated!")
+		set_physics_process(false)
+		$CollisionShape2D.set_deferred("disabled",true)
+		$SlashHitbox.set_deferred("monitoring",false)
+		visible=false
+		var hud:CanvasLayer=get_node_or_null("BossHUD")
+		if hud:
+			hud.visible=false
+		boss_defeated.emit()
 func _hit_flash()->void:
-	modulate=Color(3,3,3,1)
+	modulate=Color(3,3,3,1)	
 	await get_tree().create_timer(0.08).timeout
 	if is_instance_valid(self):
 		modulate=Color.WHITE

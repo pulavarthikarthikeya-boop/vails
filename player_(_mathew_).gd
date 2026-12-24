@@ -11,14 +11,24 @@ extends CharacterBody2D
 @onready var attack_hitbox:Area2D=$AttackHitbox
 @onready var attack_shape:CollisionShape2D=$AttackHitbox/CollisionShape2D
 @onready var slash_visual:ColorRect=$AttackHitbox/SlashVisual
+@onready var hp_bar:ProgressBar=$HUD/HPBar
+@onready var status_label:Label=$HUD/StatusLabel
 var walk_time:float=0.0
 var facing:Vector2=Vector2.RIGHT
 var can_attack:bool=true
 var hp:int
 var is_invincible:bool=false
 var knockback:Vector2=Vector2.ZERO
+var endurance_broken:bool=false
+var base_max_hp:int=0
+var base_attack_damage:int=0
 func _ready()->void:
+	base_max_hp=max_hp
+	base_attack_damage=attack_damage
 	hp=max_hp
+	apply_upgrades()
+	status_label.text="ENDURANCE SHIELD :FULL"
+	status_label.modulate=Color.WHITE
 	add_to_group("player")
 	attack_shape.disabled=true
 	slash_visual.visible=false
@@ -71,17 +81,42 @@ func _on_attack_hitbox_body_entered(body:Node2D)->void:
 func take_damage(amount:int,from_pos:Vector2=global_position)->void:
 	if is_invincible:
 		return
-		hp-=amount
-		print("Mathew HP:",hp)
-		is_invincible=true
-		knockback=(global_position-from_pos).normalized()*180.0
-		_hurt_flash()
+	hp=maxi(hp-amount,0)
+	hp_bar.value=hp
+	print("Mathew HP:",hp)
+	is_invincible=true
+	knockback=(global_position-from_pos).normalized()*180.0
+	_hurt_flash()
 	if hp<=0:
-		await get_tree().create_timer(invincible_time).timeout
-	is_invincible=false
+		print("Mathew defeated!")
+		get_tree().call_deferred("reload_current_scene")
+		return
+	await get_tree().create_timer(invincible_time).timeout
+	if is_instance_valid(self):
+		is_invincible=false
 func _hurt_flash()->void:
 	modulate=Color(1,0.3,0.3,1)
 	await get_tree().create_timer(0.12).timeout
 	if is_instance_valid(self):
 		modulate=Color.WHITE
+func break_endurance(from_pos:Vector2=global_position)->void:
+	if is_invincible:
+		return
+	if not endurance_broken:
+		endurance_broken=true
+		status_label.text="ENDURANCE BROKEN"
+		status_label.modulate=Color(1,0.25,0.25,1)
+		take_damage(2,from_pos)
+	else:
+		take_damage(1,from_pos)
+func apply_upgrades()->void:
+	var bonus_hp:int=int(SaveManager.data.get("max_hp_bonus",0))
+	var bonus_attack:int=int(SaveManager.data.get("attack_bonus",0))
+	var previous_max_hp:int=max_hp
+	max_hp=base_max_hp+bonus_hp
+	attack_damage=base_attack_damage+bonus_attack
+	if max_hp>previous_max_hp:
+		hp+=max_hp-previous_max_hp
+	if hp>max_hp:
+		hp=max_hp
 		

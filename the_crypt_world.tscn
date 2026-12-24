@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://vtb3l2fgqptp" path="res://player_(_mathew_).tscn" id="2_wg51s"]
 [ext_resource type="PackedScene" uid="uid://d3m5mevfu1lpf" path="res://crypt_enemy.tscn" id="3_u7ysc"]
 [ext_resource type="PackedScene" uid="uid://bfhnh0rnjd6yg" path="res://crypt_boss.tscn" id="4_tfo5y"]
+[ext_resource type="Script" uid="uid://upw32od7bpv" path="res://coldhall_gate.gd" id="5_cja7w"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0kq1m"]
 texture = ExtResource("1_0kq1m")
@@ -2382,6 +2383,9 @@ texture = ExtResource("1_0kq1m")
 [sub_resource type="TileSet" id="TileSet_pjvoj"]
 sources/0 = SubResource("TileSetAtlasSource_wg51s")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pjvoj"]
+size = Vector2(32, 32)
+
 [node name="THE CRYPT WORLD" type="Node2D" unique_id=1356098126]
 metadata/_edit_horizontal_guides_ = [196.0, 108.0]
 
@@ -2410,3 +2414,16 @@ position = Vector2(155, -151)
 
 [node name="CryptBoss" parent="." unique_id=43511860 instance=ExtResource("4_tfo5y")]
 position = Vector2(172, -615)
+
+[node name="coldhall_gate" type="Area2D" parent="." unique_id=1672467150]
+script = ExtResource("5_cja7w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="coldhall_gate" unique_id=1157395321]
+shape = SubResource("RectangleShape2D_pjvoj")
+
+[node name="ColorRect" type="ColorRect" parent="coldhall_gate/CollisionShape2D" unique_id=342490390]
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 24.0
+offset_bottom = 24.0
+color = Color(0.65744674, 0.6576136, 0.2207711, 1)

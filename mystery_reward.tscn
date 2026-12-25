@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://tvihcfy1vyef"]
+
+[ext_resource type="Script" uid="uid://cjmdb5klojmg6" path="res://mystery_reward.gd" id="1_sbed3"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_7uslw"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
+size = Vector2(16, 16)
+
+[node name="MysteryReward" type="Area2D" unique_id=553625576]
+script = ExtResource("1_sbed3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1060424866]
+texture = SubResource("PlaceholderTexture2D_7uslw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=731931128]
+shape = SubResource("RectangleShape2D_7uslw")

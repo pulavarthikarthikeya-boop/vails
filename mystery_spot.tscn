@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cpcmr62022c7x"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_7uslw"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pjvoj"]
+size = Vector2(16, 16)
+
+[node name="MysterySpot" type="Area2D" unique_id=1031482980]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1766680658]
+modulate = Color(1.4439225e-06, 0.50770247, 0.7869446, 1)
+texture = SubResource("PlaceholderTexture2D_7uslw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1968236853]
+shape = SubResource("RectangleShape2D_pjvoj")

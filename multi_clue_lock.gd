@@ -4,4 +4,4 @@ func _process(_delta:float)->void:
 	for clue_id in required_clues:
 		if clue_id not in GameState.collected_clues:
 			return
-		queue_free()
+	queue_free()

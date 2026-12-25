@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dbmffrqi2jguv"]
+
+[ext_resource type="Script" uid="uid://bf0kj25a4cup" path="res://presssure_plate.gd" id="1_uot4y"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_7uslw"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c7niy"]
+size = Vector2(12, 12)
+
+[node name="PressurePlate" type="Area2D" unique_id=1862850114]
+script = ExtResource("1_uot4y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=531097168]
+modulate = Color(0.92941177, 0.34901962, 0.03529412, 1)
+texture = SubResource("PlaceholderTexture2D_7uslw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=390226683]
+shape = SubResource("RectangleShape2D_c7niy")

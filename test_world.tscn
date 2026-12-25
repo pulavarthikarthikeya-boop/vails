@@ -39,6 +39,9 @@
 [ext_resource type="Texture2D" uid="uid://cttiy8e0d71rm" path="res://assets/frozen-crypt-free/frozen-crypt-free/props/tombstone.png" id="36_2d77h"]
 [ext_resource type="Texture2D" uid="uid://bww60xvccn6jm" path="res://assets/larchrow-16x16-characters-monsters/larchrow-16x16-characters-monsters/PNG/heroes/elder/elder_idle_down.png" id="37_rjevo"]
 [ext_resource type="Texture2D" uid="uid://c1btwnsxpow7q" path="res://assets/larchrow-16x16-characters-monsters/larchrow-16x16-characters-monsters/PNG/heroes/archer/archer_idle_down.png" id="38_gpfg1"]
+[ext_resource type="PackedScene" uid="uid://csridjhgut17s" path="res://pause_menu.tscn" id="40_i5tdv"]
+[ext_resource type="Script" uid="uid://dgaec45wahw1a" path="res://scene_portal.gd" id="40_n8ocs"]
+[ext_resource type="PackedScene" uid="uid://bpamwrc7aechs" path="res://key_pickup.tscn" id="41_n8ocs"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dsnr4"]
 texture = ExtResource("3_1lwx6")
@@ -1149,10 +1152,19 @@ texture = ExtResource("38_gpfg1")
 hframes = 2
 
 [node name="cryptportal" type="Area2D" parent="." unique_id=1301692447]
+script = ExtResource("40_n8ocs")
+target_scene_path = "uid://d2sdrkal68t0j"
+required_flag = "crypt_key_taken"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="cryptportal" unique_id=945775589]
 position = Vector2(-66, -42)
 shape = SubResource("RectangleShape2D_ur5xf")
+
+[node name="PauseMenu" parent="." unique_id=1635254472 instance=ExtResource("40_i5tdv")]
+
+[node name="KeyPickup" parent="." unique_id=1834018103 instance=ExtResource("41_n8ocs")]
+flag_name = "crypt_key_taken"
+pickup_label = "Crypt Key"
 
 [connection signal="body_entered" from="cluecheckzone" to="cluecheckzone" method="_on_body_entered"]
 [connection signal="shrine_completed" from="completion shrine" to="dialogueUI" method="_on_completion_shrine_shrine_completed"]

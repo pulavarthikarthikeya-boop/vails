@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://d3m5mevfu1lpf" path="res://crypt_enemy.tscn" id="3_u7ysc"]
 [ext_resource type="PackedScene" uid="uid://bfhnh0rnjd6yg" path="res://crypt_boss.tscn" id="4_tfo5y"]
 [ext_resource type="Script" uid="uid://upw32od7bpv" path="res://coldhall_gate.gd" id="5_cja7w"]
+[ext_resource type="PackedScene" uid="uid://csridjhgut17s" path="res://pause_menu.tscn" id="6_70ki5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0kq1m"]
 texture = ExtResource("1_0kq1m")
@@ -2427,3 +2428,5 @@ offset_top = -16.0
 offset_right = 24.0
 offset_bottom = 24.0
 color = Color(0.65744674, 0.6576136, 0.2207711, 1)
+
+[node name="PauseMenu" parent="." unique_id=1635254472 instance=ExtResource("6_70ki5")]

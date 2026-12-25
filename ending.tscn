@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dilrt75ttxoc6"]
+
+[ext_resource type="Script" uid="uid://cnw51g1swm6eg" path="res://ending.gd" id="1_fsb5k"]
+
+[node name="Ending" type="Control" unique_id=959685165]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fsb5k")
+start_scene_path = "res://test_world.tscn"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1552716447]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1032944926]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=2035946782]
+layout_mode = 2
+
+[node name="SubLabel" type="Label" parent="VBoxContainer" unique_id=2106199180]
+layout_mode = 2
+
+[node name="MainMenu" type="Button" parent="VBoxContainer" unique_id=1826041757]
+layout_mode = 2
+
+[node name="ReplayButton" type="Button" parent="VBoxContainer" unique_id=213236934]
+layout_mode = 2
+text = "REPLAY"
+
+[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=274650462]
+layout_mode = 2
+text = "QUIT
+"
+
+[connection signal="pressed" from="VBoxContainer/MainMenu" to="." method="_on_main_menu_pressed"]
+[connection signal="pressed" from="VBoxContainer/ReplayButton" to="." method="_on_replay_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

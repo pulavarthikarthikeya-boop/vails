@@ -18,7 +18,7 @@ func _ready()->void:
 	if restart_button!=null:
 		restart_button.pressed.connect(_on_restart_pressed)
 	if main_menu_button!=null:
-		main_menu_button.pressed.connect(_on_quit_pressed)
+		main_menu_button.pressed.connect(_on_main_menu_pressed)
 		if quit_button!=null:
 			quit_button.presssed.connect(_on_quit_pressed)
 func _unhandled_input(event: InputEvent) -> void:

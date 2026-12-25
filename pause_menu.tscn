@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://csridjhgut17s"]
+
+[ext_resource type="Script" uid="uid://bj62u2hthf6qa" path="res://pause_menu.gd" id="1_hdmo1"]
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=1635254472]
+layer = 10
+script = ExtResource("1_hdmo1")
+
+[node name="MenuPanel" type="ColorRect" parent="." unique_id=671863878]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuPanel" unique_id=1668423365]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -110.0
+offset_top = -61.5
+offset_right = 110.0
+offset_bottom = 61.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="MenuPanel/VBoxContainer" unique_id=54784582]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+
+[node name="ResumeButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1332666082]
+layout_mode = 2
+
+[node name="SaveButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=747860059]
+layout_mode = 2
+
+[node name="RestartButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1237163015]
+layout_mode = 2
+
+[node name="MainMenuButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=517445602]
+layout_mode = 2
+
+[node name="QuitButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1293329747]
+layout_mode = 2

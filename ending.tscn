@@ -10,7 +10,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_fsb5k")
-start_scene_path = "res://test_world.tscn"
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1552716447]
 layout_mode = 1

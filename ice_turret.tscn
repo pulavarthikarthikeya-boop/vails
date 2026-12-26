@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bc23jsle6ospv"]
+
+[ext_resource type="Script" uid="uid://d1ouv2wj1xjb0" path="res://ice_turret.gd" id="1_m1yjs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_frk5i"]
+
+[node name="IceTurret" type="StaticBody2D" unique_id=71484503]
+script = ExtResource("1_m1yjs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=885424659]
+shape = SubResource("RectangleShape2D_frk5i")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1126585372]
+offset_right = 40.0
+offset_bottom = 40.0

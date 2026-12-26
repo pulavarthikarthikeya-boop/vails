@@ -8,8 +8,8 @@ func _ready():
 	body_entered.connect(_on_body_entered)
 	
 func _on_body_entered(body):
-	if body.name.contains("mathew"):
-		if GameState.has_clue(required_clue):
-			print(solved)
-		else:
-			print(locked_line)
+	ClueRegistery.has_clue(required_clue)
+	if GameState.has_clue(required_clue):
+		print(solved)
+	else:
+		print(locked_line)

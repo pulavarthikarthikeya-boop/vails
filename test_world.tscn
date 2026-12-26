@@ -799,6 +799,7 @@ offset_bottom = 23.0
 
 [node name="puzzle switch" type="Area2D" parent="." unique_id=1533606319]
 script = ExtResource("12_ivea3")
+controller_path = NodePath("../sequence controller")
 
 [node name="puzzel_switch_shape" type="CollisionShape2D" parent="puzzle switch" unique_id=1690225363]
 position = Vector2(-495, -71)
@@ -860,8 +861,10 @@ offset_top = -299.0
 offset_right = -547.0
 offset_bottom = -259.0
 
-[node name="sequence controller" type="Node" parent="." unique_id=2135447868]
+[node name="sequence controller" type="Node" parent="." unique_id=2135447868 node_paths=PackedStringArray("target_gate")]
 script = ExtResource("17_6mf5r")
+required_sequence = Array[StringName]([&"level_01"])
+target_gate = NodePath("../sequence gate")
 
 [node name="sequence gate" type="StaticBody2D" parent="." unique_id=1069832432]
 script = ExtResource("18_blr6d")

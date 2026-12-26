@@ -23,7 +23,7 @@ func _open(save:bool)->void:
 	visible=false
 	var c:=get_node_or_null("CollisionShape2D")
 	if c:
-		c.set_deferrred("disabled",true)
+		c.set_deferred("disabled",true)
 	if save:
 		SaveManager.set_flag(gate_id,true)
 		print("gate open")

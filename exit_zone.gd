@@ -12,13 +12,13 @@ func _on_body_entered(body:Node2D)->void:
 	print("touched:",body.name)
 	if _teleporting:
 		return
-	if body.is_in_group("player")or str(body.name).to_lower().contains("mathew"):
-		if GameState.has_clue(required_clue_id):
-			if not ResourceLoader.exists(target_scene):
+	GameState.has_clue(required_clue_id)
+	if GameState.has_clue(required_clue_id):
+		if not ResourceLoader.exists(target_scene):
 				push_error("scnene not found:"+target_scene)
 				return
-			_teleporting=true
-			print(unlocked_message)
-			get_tree().call_deferred("change_scene_to_file",target_scene)
-		else:
-			print(locked_message)
+		_teleporting=true
+		print(unlocked_message)
+		get_tree().call_deferred("change_scene_to_file",target_scene)
+	else:
+		print(locked_message)

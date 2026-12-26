@@ -6,8 +6,6 @@ func _ready()->void:
 func _on_body_entered(body:Node)->void:
 	if claimed or not body.is_in_group("player"):
 		return
-		claimed=true
-		if clue_id not in GameState.collected_clues:
-			GameState.collected_clues.append(clue_id)
-			queue_free()
-			
+	claimed=true
+	ClueRegistery.add_clue(str(clue_id))
+	queue_free()

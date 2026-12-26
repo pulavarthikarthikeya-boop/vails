@@ -12,7 +12,7 @@ func _ready() ->void:
 		collision_shape=get_node_or_null("CollisionShape2D") as CollisionShape2D
 	if visual_node==null:
 		visual_node=get_node_or_null("ColorRect") as CanvasItem
-		_apply_state()
+	_apply_state()
 		
 func open_gate()->void:
 	if is_open:

@@ -2435,7 +2435,8 @@ shape = SubResource("RectangleShape2D_l0kf5")
 
 [node name="ending portal" type="Area2D" parent="." unique_id=618328378]
 position = Vector2(180, -400)
+script = ExtResource("6_cgjir")
+target_scene_path = "uid://dgaec45wahw1a"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ending portal" unique_id=356780439]
 shape = SubResource("RectangleShape2D_7uslw")
-script = ExtResource("6_cgjir")

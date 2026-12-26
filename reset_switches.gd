@@ -10,6 +10,6 @@ func _on_body_entered(body):
 		if controller_path!=NodePath(""):
 			var ctrl=get_node_or_null(controller_path)
 			if ctrl!=null:
-				ctrl.current_order.clear()
-				ctrl.solved=false
+				ctrl.current_step=0
+				ctrl.completed=false
 				print("sequence reset")

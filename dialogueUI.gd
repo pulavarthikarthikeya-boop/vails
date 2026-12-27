@@ -74,3 +74,5 @@ func _on_leave_pressed()->void:
 func _on_break_pressed()->void:
 	_show_choices_at_end=false
 	show_lines("ENDING2-THE UNBOUND",["YOU SHATTER THE SEAL!!.Lights floods the forgoten halls for centuries the warrior has decided !.","whatever wakes up next the world must know whats hidding since then"])
+func _start_typewriter(text:String)->void:
+	if type_tween!=null and type_tween.is_valid

@@ -35,15 +35,23 @@ theme_override_font_sizes/font_size = 28
 
 [node name="ResumeButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1332666082]
 layout_mode = 2
+text = "RESUME
+"
 
 [node name="SaveButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=747860059]
 layout_mode = 2
+text = "SAVE
+"
 
 [node name="RestartButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1237163015]
 layout_mode = 2
+text = "RESTART
+"
 
 [node name="MainMenuButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=517445602]
 layout_mode = 2
+text = "MAIN MENU"
 
 [node name="QuitButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1293329747]
 layout_mode = 2
+text = "QUIT"

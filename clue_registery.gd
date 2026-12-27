@@ -38,7 +38,7 @@ func import_state(state:Dictionary)->void:
 			var normalized:String=str(entry).strip_edges()
 			if not normalized.is_empty():
 				_clues[normalized]=true
-				clues_reset.emit()
+	clues_reset.emit()
 func reset_clues()->void:
 	if _clues.is_empty():
 		return

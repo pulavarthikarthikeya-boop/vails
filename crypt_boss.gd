@@ -17,6 +17,17 @@ var hot_this_swing:bool=false
 var knockback:Vector2=Vector2.ZERO
 var is_defeated:bool=false
 var hit_this_swing:bool=false
+@export var attack_damage:int=1
+@export var phase2_speed_mult:float=1.35
+@export var phase2_damage_bonus:int=1
+@export var telegraph_time:float=0.45
+@export var lunge_speed:float=240.0
+@export var lunge_time:float=0.22
+var phase:int=1
+var is_telegraphing:bool=false
+var is_lunging:bool=false
+var can_boss_attack:bool=true
+var base_modulate:Color=Color(1,1,1,1)
 func _ready()->void:
 	hp=max_hp
 	add_to_group("enemies")
@@ -96,3 +107,43 @@ func _find_player()->Node2D:
 		if node is Node2D:
 			return node
 	return get_tree().current_scene.find_child("*mathew*",true,false)as Node2D
+func _check_phase2()->void:
+	if phase>=2 or hp<=0:
+		return
+	if hp*2<=max_hp:
+		phase=2
+		speed*=phase2_speed_mult
+		attack_damage+=phase2_damage_bonus
+		attack_cooldown=maxf(attack_cooldown*0.7,0.65)
+		base_modulate=Color(1.0,0.55,0.55,1.0)
+		modulate=Color(1,1,1,1)
+		var tw=create_tween()
+		tw.tween_property(self,"modulate",base_modulate,0.35)
+func _telegraph_attack(target_pos:Vector2)->void:
+	if is_telegraphing or is_lunging or not can_boss_attack or hp<=0:
+		return
+	is_telegraphing=true
+	can_boss_attack=false
+	var dir:Vector2=global_position.direction_to(target_pos)
+	if dir==Vector2.ZERO:
+		dir=Vector2.RIGHT
+	velocity=Vector2.ZERO
+	var windup_t:float=telegraph_time*(0.8 if phase>=2 else 1.0)
+	var tw=create_tween()
+	tw.tween_property(self,"modulate",Color(1.0,0.95,0.25,1.0),windup_t*0.5)
+	tw.tweem_property(self,"modulate",Color(1.0,0.25,0.2,1.0),windup_t*0.5)
+	await get_tree().create_timer(windup_t).timeout
+	if not is_instance_valid(self)or hp<=0:
+		return
+	is_telegraphing=false
+	is_lunging=true
+	velocity=dir*lunge_speed*(1.2 if phase>=2 else 1.0)
+	await get_tree().create_timer(lunge_time).timeout
+	if not is_instance_valid(self) or hp<=0:
+		return
+	is_lunging=false
+	velocity=Vector2.ZERO
+	modulate=base_modulate
+	await get_tree().create_timer(attack_cooldown).timeout
+	if is_instance_valid(self):
+		can_boss_attack=true

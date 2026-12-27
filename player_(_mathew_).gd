@@ -22,6 +22,21 @@ var knockback:Vector2=Vector2.ZERO
 var endurance_broken:bool=false
 var base_max_hp:int=0
 var base_attack_damage:int=0
+var is_dead:bool=false
+@export var dash_speed:float=280.0
+@export var dash_duration:float=0.16
+@export var dash_cooldown:float=0.9
+@export var push_force:float=60.0
+var is_dashing:bool=false
+var can_dash:bool=true
+var dash_dir:Vector2=Vector2.RIGHT
+var last_move_dir:Vector2=Vector2.RIGHT
+var dash_fill:ColorRect=null
+var flash_tween:Tween=null
+var shake_time:float=0.0
+var shake_power:float=0.0
+var shake_cam:Camera2D=null
+var shake_base_offset=Vector2.ZERO
 func _ready()->void:
 	base_max_hp=max_hp
 	base_attack_damage=attack_damage
@@ -92,6 +107,7 @@ func take_damage(amount:int,from_pos:Vector2=global_position)->void:
 		get_tree().call_deferred("reload_current_scene")
 		return
 	await get_tree().create_timer(invincible_time).timeout
+	_trigger_hit_fx(4.0,0.14,true)
 	if is_instance_valid(self):
 		is_invincible=false
 func _hurt_flash()->void:
@@ -120,3 +136,56 @@ func apply_upgrades()->void:
 	if hp>max_hp:
 		hp=max_hp
 		
+func _setup_dash_bar()->void:
+	var bg=ColorRect.new()
+	bg.color=Color(0,0,0,0.6)
+	bg.size=Vector2(24,3)
+	bg.position=Vector2(-12,14)
+	add_child(bg)
+	dash_fill=ColorRect.new()
+	dash_fill.color=Color(0.35,0.85,1.0,1)
+	dash_fill.size=Vector2(24,3)
+	bg.add_child(dash_fill)
+func _unhandled_input(event: InputEvent) -> void:
+	if is_dead:
+		return
+	if InputMap.has_action("dash")and event.is_action_pressed("dash"):
+		_start_dash()
+		return
+	if event is InputEventKey and event.pressed and not event.echo and event.keyboard==KEY_SHIFT:
+		_start_dash()
+func _start_dash()->void:
+	if is_dashing or not can_dash or is_dead:
+		return
+	is_dashing=true
+	can_dash=false
+	dash_dir=last_move_dir.normalized()
+	if dash_dir==Vector2.ZERO:
+		dash_dir=Vector2.RIGHT
+	modulate=Color(0.7,0.95,1.0,0.75)
+	if dash_fill!=null:
+		dash_fill.size.x=0.0
+		var cd_tween=create_tween()
+		cd_tween.tween_property(dash_fill,"size:x",24.0,dash_cooldown)
+	await get_tree().create_timer(dash_duration).timeout
+	if not is_instance_valid(self)or is_dead:
+		return
+	is_dashing=false
+	modulate=Color(1,1,1,1)
+	await get_tree().create_timer(maxf(dash_cooldown-dash_duration,0.05)).timeout
+	if is_instance_valid(self):
+		can_dash=true
+func _trigger_hit_fx(strength:float=3.5,dur:float=0.12,flash:bool=true)->void:
+	if flash and sprite!=null:
+		if flash_tween!=null and flash_tween.is_valid():
+			flash_tween.kill()
+		sprite.modulate=Color(1.0,0.35,0.35,1.0)
+		flash_tween=create_tween()
+		flash_tween.tween_property(sprite,"modulate",Color(1,1,1,1),0.14)
+	var cam:Camera2D=get_viewport().get_camera_2d()
+	if cam!=null:
+		if shake_time<=0.0 or cam!=shake_cam:
+			shake_cam=cam
+			shake_base_offset=cam.offset
+			shake_power=maxf(shake_power,strength)
+			shake_time=maxf(shake_time,dur)

@@ -7,17 +7,8 @@ func _ready()->void:
 	if continue_btn!=null:
 		continue_btn.pressed.connect(_on_continue)
 		continue_btn.disabled=not FileAccess.file_exists(SaveManager.Path)
-		
 func _on_play()->void:
-	ClueRegistery.reset_clues()
-	SaveManager.data={
-		"scene":"res://test_world.tsnc",
-		"max_hp_bonus":0,
-		"attack_bonus":0,
-		"flags":{},
-		"clues":[]
-	}
-	SaveManager.save_game("res://test_world.tscn")
+	SaveManager.reset_save("res://test_world.tscn")
 	get_tree().change_scene_to_file("res://test_world.tscn")
 
 func _on_quit()->void:
@@ -28,8 +19,8 @@ func _on_continue()->void:
 		print("No save file found")
 		return
 		
-		var saved_scene_path:String=str(SaveManager.data.get("scene",""))
-		if saved_scene_path=="" or not ResourceLoader.exists(saved_scene_path):
-			print("saved scene not found:", saved_scene_path)
-			return
-			get_tree().change_scene_to_file(saved_scene_path)
+	var saved_scene_path:String=str(SaveManager.data.get("scene",""))
+	if saved_scene_path=="" or not ResourceLoader.exists(saved_scene_path):
+		print("saved scene not found:", saved_scene_path)
+		return
+	get_tree().change_scene_to_file(saved_scene_path)

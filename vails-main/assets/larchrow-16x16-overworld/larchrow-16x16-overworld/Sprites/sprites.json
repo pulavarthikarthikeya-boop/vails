@@ -1,0 +1,56 @@
+{
+ "cursor_strip_2f.png": {
+  "frames": 2,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 380,
+  "loop": true
+ },
+ "arrow_marker_strip_2f.png": {
+  "frames": 2,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 300,
+  "loop": true
+ },
+ "flag_marker_strip_3f.png": {
+  "frames": 3,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 180,
+  "loop": true
+ },
+ "quest_marker_strip_2f.png": {
+  "frames": 2,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 320,
+  "loop": true
+ },
+ "ship_east_strip_2f.png": {
+  "frames": 2,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 400,
+  "loop": true
+ },
+ "ship_west_strip_2f.png": {
+  "frames": 2,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 400,
+  "loop": true
+ }
+}

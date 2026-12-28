@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d3m5mevfu1lpf"]
+
+[ext_resource type="Script" uid="uid://bauwel6yfg1gd" path="res://crypt_enemy.gd" id="1_woo1p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
+size = Vector2(14, 14)
+
+[node name="CryptEnemy" type="CharacterBody2D" unique_id=1636243622]
+script = ExtResource("1_woo1p")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=168922337]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1243053431]
+shape = SubResource("RectangleShape2D_7uslw")

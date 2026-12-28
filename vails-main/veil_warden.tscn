@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://ccled1m4hi6t1"]
+
+[ext_resource type="Script" uid="uid://dd43opm3oxl6g" path="res://veil_warden.gd" id="1_r1v76"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pjvoj"]
+size = Vector2(24, 10)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7uslw"]
+bg_color = Color(0.26875386, 0.0049005076, 0.03967897, 1)
+
+[node name="VeilWarden" type="CharacterBody2D" unique_id=43511860]
+script = ExtResource("1_r1v76")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1782932067]
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+color = Color(0.3529412, 0.1764706, 0.50980395, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1011841067]
+shape = SubResource("RectangleShape2D_7uslw")
+
+[node name="SlashHitbox" type="Area2D" parent="." unique_id=557163598]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SlashHitbox" unique_id=679806037]
+shape = SubResource("RectangleShape2D_pjvoj")
+
+[node name="SlashVisual" type="ColorRect" parent="SlashHitbox" unique_id=144508088]
+offset_left = 24.0
+offset_top = -5.0
+offset_right = 48.0
+offset_bottom = 5.0
+
+[node name="THE VEIL WARDEN" type="CanvasLayer" parent="." unique_id=895537934]
+
+[node name="BossName" type="Label" parent="THE VEIL WARDEN" unique_id=1528936332]
+custom_maximum_size = Vector2(260, 12)
+offset_left = 190.0
+offset_top = 302.0
+offset_right = 230.0
+offset_bottom = 314.0
+horizontal_alignment = 1
+
+[node name="BossHPBar" type="ProgressBar" parent="THE VEIL WARDEN" unique_id=1214004658]
+offset_left = 450.0
+offset_top = 314.0
+offset_right = 454.0
+offset_bottom = 341.0
+theme_override_styles/background = SubResource("StyleBoxFlat_7uslw")

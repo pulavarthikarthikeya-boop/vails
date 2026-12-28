@@ -1,0 +1,44 @@
+GIMP Palette
+Name: Frozen Crypt Tileset (Free)
+Columns: 8
+# 40 colours, exactly the colours used in this pack
+ 14  11  25	outline
+ 30  26  49	navy 1
+ 48  43  73	navy 2
+ 71  67  99	navy 3
+ 99  95 128	slate 1
+138 136 166	slate 2
+183 182 204	slate 3
+253 252 245	white
+ 59  33  36	brown 1
+ 94  52  41	brown 2
+139  84  50	brown 3
+185 126  69	brown 4
+224 176 116	tan
+243 220 174	cream
+ 76  14  34	red 1
+140  26  47	red 2
+205  52  52	red 3
+199 128  31	gold 1
+242 189  63	gold 2
+253 235 140	glow
+141 230 207	teal 4
+ 53  25  79	purple 1
+ 94  44 138	purple 2
+146  84 196	purple 3
+205 151 239	purple 4
+ 34  52  86	rime 1
+ 68  98 136	rime 2
+104 142 180	rime 3
+150 186 216	rime 4
+184 202 224	snow 1
+224 234 246	snow 2
+ 20  44  82	ice 1
+ 34  82 128	ice 2
+ 56 128 178	ice 3
+104 184 224	ice 4
+182 232 248	ice 5
+ 10  26  40	abyss 1
+ 18  54  74	abyss 2
+ 84 106 154	shade
+126 164 200	sheen

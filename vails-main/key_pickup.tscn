@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bpamwrc7aechs"]
+
+[ext_resource type="Script" uid="uid://bpf7nt3l27w05" path="res://key_pickup.gd" id="1_ljgls"]
+
+[node name="KeyPickup" type="Area2D" unique_id=1834018103]
+script = ExtResource("1_ljgls")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=561586283]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=778718307]

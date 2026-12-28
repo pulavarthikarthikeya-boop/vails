@@ -1,0 +1,14 @@
+; Frozen Crypt (free) - Godot 4 sample project; the package folder is the project root.
+config_version=5
+
+[application]
+config/name="Frozen Crypt Tileset (Free)"
+run/main_scene="res://Godot/example.tscn"
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=720
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0

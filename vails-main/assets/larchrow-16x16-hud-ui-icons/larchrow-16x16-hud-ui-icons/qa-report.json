@@ -1,0 +1,218 @@
+{
+ "palette_only_larchrow32": {
+  "passed": true,
+  "files_checked": 581,
+  "off_palette_colours": []
+ },
+ "no_semi_transparent_pixels": {
+  "passed": true,
+  "semi_pixels": 0
+ },
+ "all_files_on_16px_grid_and_sizes": {
+  "passed": true,
+  "off_grid": [],
+  "sheet_1x": [
+   256,
+   656
+  ],
+  "two_x_exact": true,
+  "three_x_exact": true,
+  "strips_3x_exact": true,
+  "nine_slice_3x_exact": true,
+  "single_tiles_16x16": true,
+  "godot_sheet_identical": true
+ },
+ "tile_count_and_index_consistency": {
+  "passed": true,
+  "tiles": 500,
+  "minimum": 300,
+  "categories": {
+   "heart": 36,
+   "orb": 28,
+   "bar_frame": 12,
+   "bar_fill": 21,
+   "bar_icon": 4,
+   "status": 38,
+   "currency": 35,
+   "key": 12,
+   "slot": 20,
+   "panel": 36,
+   "button": 37,
+   "checkbox": 8,
+   "radio": 5,
+   "toggle": 6,
+   "slider": 8,
+   "cursor": 19,
+   "arrow": 26,
+   "quest": 23,
+   "minimap": 33,
+   "digit": 46,
+   "icon": 47
+  },
+  "mismatches": [],
+  "unused_cells_transparent": true
+ },
+ "no_empty_tiles": {
+  "passed": true,
+  "min_opaque_pixels": 12,
+  "smallest": 24,
+  "too_small": []
+ },
+ "no_duplicate_tiles": {
+  "passed": true,
+  "unique": 500,
+  "duplicates": []
+ },
+ "closed_1px_outline": {
+  "passed": true,
+  "checked": 459,
+  "exempt_categories": [
+   "bar_fill"
+  ],
+  "note": "bar fills are overlays that sit inside the outlined bar frame",
+  "fully_opaque": 20,
+  "missing_outline": []
+ },
+ "required_content": {
+  "passed": true,
+  "required_icons": 112,
+  "missing": [],
+  "required_animations": {
+   "heart_blink": 2,
+   "coin_spin": 6,
+   "marker_pulse": 4
+  },
+  "missing_animations": []
+ },
+ "nine_slice_seamless": {
+  "passed": true,
+  "stretched_shapes_tested": 165,
+  "widths_tiles": [
+   3,
+   4,
+   5,
+   7,
+   10
+  ],
+  "failures": [],
+  "nine_slice_textures": 26,
+  "textures_match_tiles": true
+ },
+ "animation_frame_counts": {
+  "passed": true,
+  "animations": 12,
+  "frames": 43,
+  "per_animation": {
+   "heart_beat": 3,
+   "heart_blink": 2,
+   "orb_mana_bubble": 4,
+   "orb_health_pulse": 3,
+   "status_burn_flicker": 3,
+   "coin_spin": 6,
+   "gem_sparkle": 4,
+   "cursor_wait_anim": 4,
+   "cursor_click": 2,
+   "arrow_bounce": 4,
+   "marker_pulse": 4,
+   "quest_bounce": 4
+  },
+  "problems": [],
+  "gifs": {
+   "animated_preview.gif": {
+    "frames": 24,
+    "size": [
+     640,
+     352
+    ],
+    "ms": 100
+   },
+   "all_animations.gif": {
+    "frames": 24,
+    "size": [
+     640,
+     304
+    ],
+    "ms": 100
+   }
+  }
+ },
+ "cursor_hotspots": {
+  "passed": true,
+  "cursors": 19,
+  "with_hotspot": 19,
+  "bad": []
+ },
+ "godot4_theme_spriteframes_demo_load": {
+  "passed": true,
+  "files": [
+   "demo_hud.tscn",
+   "larchrow_hud_16x16.png",
+   "larchrow_hud_anims.tres",
+   "larchrow_hud_icons.gd",
+   "larchrow_hud_theme.tres"
+  ],
+  "no_machine_uids": true,
+  "check": "CHECK animations=12 frames=43 frames_match=true theme_ok=true scene_nodes=53 bars=6 coin_anim=true helper_icons=500 coin_gold_region=[P: (0, 192), S: (16, 16)] pointer_hotspot=(1, 1) tex=(256, 656)",
+  "errors": [],
+  "godot": "4.3-stable",
+  "expected": {
+   "anims": 12,
+   "frames": 43,
+   "icons": 500
+  }
+ },
+ "package_files_covers_screenshots_page": {
+  "passed": true,
+  "missing": [],
+  "screenshots": [
+   "01_adventure_hud_1280x720.png",
+   "02_inventory_1280x720.png",
+   "03_settings_menu_1280x720.png",
+   "04_hearts_orbs_status_1280x720.png",
+   "05_currency_markers_icons_1280x720.png",
+   "06_tilesheet_1280x720.png"
+  ],
+  "page_tags": [
+   "pixel-art",
+   "16x16",
+   "gui",
+   "hud",
+   "icons",
+   "user-interface",
+   "rpg",
+   "inventory",
+   "godot",
+   "game-assets"
+  ],
+  "long_description_chars": 4475,
+  "tagline_chars": 112,
+  "cross_links_ok": true,
+  "license_text_ok": true,
+  "devlog14": true
+ },
+ "zip_integrity": {
+  "passed": true,
+  "zip": "larchrow-16x16-hud-ui-icons.zip",
+  "excluded_store_files": [
+   "page.md",
+   "upload-checklist.md",
+   "upload-notes.md",
+   "cover_630x500.png",
+   "cover_1280x720.png",
+   "screenshots/"
+  ],
+  "members": 599,
+  "crc_errors": null,
+  "size_bytes": 747200,
+  "missing": [],
+  "extra": [],
+  "note": "zip rebuilt with this report inside and re-tested with unzip -t"
+ },
+ "summary": {
+  "all_passed": true,
+  "checks": 14,
+  "passed": 14,
+  "tiles": 500,
+  "animations": 12
+ }
+}

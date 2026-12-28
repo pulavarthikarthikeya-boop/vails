@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://g447mjd80p07"
+
+[deps]
+
+files=["res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.name.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.column.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.row.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.category.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.group.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.solid.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.animation.translation"]
+
+source_file="res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.csv"
+dest_files=["res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.name.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.column.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.row.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.category.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.group.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.solid.translation", "res://assets/larchrow-16x16-overworld/larchrow-16x16-overworld/tile_index.animation.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

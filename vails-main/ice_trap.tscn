@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b4xhoqikxfahk"]
+
+[ext_resource type="Script" uid="uid://bgymj1x2xgdpn" path="res://ice_trap.gd" id="1_7koyg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
+size = Vector2(24, 24)
+
+[node name="IceTrap" type="Area2D" unique_id=1728313924]
+script = ExtResource("1_7koyg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=510903285]
+shape = SubResource("RectangleShape2D_7uslw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=981249588]
+custom_maximum_size = Vector2(24, 24)
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.16862746, 0.29803923, 0.49411765, 1)

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="14" height="7" tilewidth="16" tileheight="16" infinite="0" nextlayerid="2" nextobjectid="1">
+  <tileset firstgid="1" source="larchrow_npcs.tsx" />
+  <layer id="1" name="npcs" width="14" height="7">
+    <data encoding="csv">
+1,25,49,73,97,121,145,169,193,217,241,265,289,0,
+3,27,51,75,99,123,147,171,195,219,243,267,291,0,
+313,337,361,385,409,433,457,481,505,529,553,577,601,0,
+315,339,363,387,411,435,459,483,507,531,555,579,603,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+625,627,629,631,633,635,637,639,641,644,646,649,651,653,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+  </layer>
+</map>

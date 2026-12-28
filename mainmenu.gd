@@ -24,3 +24,13 @@ func _on_continue()->void:
 		print("saved scene not found:", saved_scene_path)
 		return
 	get_tree().change_scene_to_file(saved_scene_path)
+func _add_controls_hint()->void:
+	var hint:=Label.new()
+	hint.text="WASD:Move| Shift:Dash|Space/Click:Attack|E:Interact|Esc:Pause"
+	hint.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
+	hint.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+	hint.offset_top=-36
+	hint.offset_bottom=-10
+	hint.modulate=Color(1,1,1,0.75)
+	hint.add_theme_font_size_override("font_size",14)
+	add_child(hint)

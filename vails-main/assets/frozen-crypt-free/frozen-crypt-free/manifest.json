@@ -1,0 +1,4312 @@
+{
+ "assets": [
+  {
+   "atlas": [
+    0,
+    0
+   ],
+   "category": "floor",
+   "detail": "clean",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "frost_stone",
+   "name": "floor_frost_00",
+   "path": "tiles/floor_frost_00.png",
+   "tile_id": 0,
+   "variant": 0,
+   "width": 16
+  },
+  {
+   "atlas": [
+    1,
+    0
+   ],
+   "category": "floor",
+   "detail": "clean",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "frost_stone",
+   "name": "floor_frost_01",
+   "path": "tiles/floor_frost_01.png",
+   "tile_id": 1,
+   "variant": 1,
+   "width": 16
+  },
+  {
+   "atlas": [
+    2,
+    0
+   ],
+   "category": "floor",
+   "detail": "clean",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "frost_stone",
+   "name": "floor_frost_02",
+   "path": "tiles/floor_frost_02.png",
+   "tile_id": 2,
+   "variant": 2,
+   "width": 16
+  },
+  {
+   "atlas": [
+    3,
+    0
+   ],
+   "category": "floor",
+   "detail": "clean",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "frost_stone",
+   "name": "floor_frost_03",
+   "path": "tiles/floor_frost_03.png",
+   "tile_id": 3,
+   "variant": 3,
+   "width": 16
+  },
+  {
+   "atlas": [
+    4,
+    0
+   ],
+   "category": "floor",
+   "detail": "snow patch",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "frost_stone",
+   "name": "floor_frost_04",
+   "path": "tiles/floor_frost_04.png",
+   "tile_id": 4,
+   "variant": 4,
+   "width": 16
+  },
+  {
+   "atlas": [
+    5,
+    0
+   ],
+   "category": "floor",
+   "detail": "cracked",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "frost_stone",
+   "name": "floor_frost_05",
+   "path": "tiles/floor_frost_05.png",
+   "tile_id": 5,
+   "variant": 5,
+   "width": 16
+  },
+  {
+   "atlas": [
+    6,
+    0
+   ],
+   "category": "floor",
+   "detail": "ice puddle",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "frost_stone",
+   "name": "floor_frost_06",
+   "path": "tiles/floor_frost_06.png",
+   "tile_id": 6,
+   "variant": 6,
+   "width": 16
+  },
+  {
+   "atlas": [
+    7,
+    0
+   ],
+   "category": "floor",
+   "detail": "hoarfrost",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "frost_stone",
+   "name": "floor_frost_07",
+   "path": "tiles/floor_frost_07.png",
+   "tile_id": 7,
+   "variant": 7,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 0,
+   "material": "ice_wall",
+   "name": "wall_ice_000",
+   "path": "tiles/wall_ice_000.png",
+   "tile_id": 8,
+   "width": 16
+  },
+  {
+   "atlas": [
+    9,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 1,
+   "material": "ice_wall",
+   "name": "wall_ice_001",
+   "path": "tiles/wall_ice_001.png",
+   "tile_id": 9,
+   "width": 16
+  },
+  {
+   "atlas": [
+    10,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 2,
+   "material": "ice_wall",
+   "name": "wall_ice_002",
+   "path": "tiles/wall_ice_002.png",
+   "tile_id": 10,
+   "width": 16
+  },
+  {
+   "atlas": [
+    11,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 3,
+   "material": "ice_wall",
+   "name": "wall_ice_003",
+   "path": "tiles/wall_ice_003.png",
+   "tile_id": 11,
+   "width": 16
+  },
+  {
+   "atlas": [
+    12,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 4,
+   "material": "ice_wall",
+   "name": "wall_ice_004",
+   "path": "tiles/wall_ice_004.png",
+   "tile_id": 12,
+   "width": 16
+  },
+  {
+   "atlas": [
+    13,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 5,
+   "material": "ice_wall",
+   "name": "wall_ice_005",
+   "path": "tiles/wall_ice_005.png",
+   "tile_id": 13,
+   "width": 16
+  },
+  {
+   "atlas": [
+    14,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 6,
+   "material": "ice_wall",
+   "name": "wall_ice_006",
+   "path": "tiles/wall_ice_006.png",
+   "tile_id": 14,
+   "width": 16
+  },
+  {
+   "atlas": [
+    15,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 7,
+   "material": "ice_wall",
+   "name": "wall_ice_007",
+   "path": "tiles/wall_ice_007.png",
+   "tile_id": 15,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 8,
+   "material": "ice_wall",
+   "name": "wall_ice_008",
+   "path": "tiles/wall_ice_008.png",
+   "tile_id": 16,
+   "width": 16
+  },
+  {
+   "atlas": [
+    17,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 9,
+   "material": "ice_wall",
+   "name": "wall_ice_009",
+   "path": "tiles/wall_ice_009.png",
+   "tile_id": 17,
+   "width": 16
+  },
+  {
+   "atlas": [
+    18,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 10,
+   "material": "ice_wall",
+   "name": "wall_ice_010",
+   "path": "tiles/wall_ice_010.png",
+   "tile_id": 18,
+   "width": 16
+  },
+  {
+   "atlas": [
+    19,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 11,
+   "material": "ice_wall",
+   "name": "wall_ice_011",
+   "path": "tiles/wall_ice_011.png",
+   "tile_id": 19,
+   "width": 16
+  },
+  {
+   "atlas": [
+    20,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 12,
+   "material": "ice_wall",
+   "name": "wall_ice_012",
+   "path": "tiles/wall_ice_012.png",
+   "tile_id": 20,
+   "width": 16
+  },
+  {
+   "atlas": [
+    21,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 13,
+   "material": "ice_wall",
+   "name": "wall_ice_013",
+   "path": "tiles/wall_ice_013.png",
+   "tile_id": 21,
+   "width": 16
+  },
+  {
+   "atlas": [
+    22,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 14,
+   "material": "ice_wall",
+   "name": "wall_ice_014",
+   "path": "tiles/wall_ice_014.png",
+   "tile_id": 22,
+   "width": 16
+  },
+  {
+   "atlas": [
+    23,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 15,
+   "material": "ice_wall",
+   "name": "wall_ice_015",
+   "path": "tiles/wall_ice_015.png",
+   "tile_id": 23,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 19,
+   "material": "ice_wall",
+   "name": "wall_ice_019",
+   "path": "tiles/wall_ice_019.png",
+   "tile_id": 24,
+   "width": 16
+  },
+  {
+   "atlas": [
+    25,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 23,
+   "material": "ice_wall",
+   "name": "wall_ice_023",
+   "path": "tiles/wall_ice_023.png",
+   "tile_id": 25,
+   "width": 16
+  },
+  {
+   "atlas": [
+    26,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 27,
+   "material": "ice_wall",
+   "name": "wall_ice_027",
+   "path": "tiles/wall_ice_027.png",
+   "tile_id": 26,
+   "width": 16
+  },
+  {
+   "atlas": [
+    27,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 31,
+   "material": "ice_wall",
+   "name": "wall_ice_031",
+   "path": "tiles/wall_ice_031.png",
+   "tile_id": 27,
+   "width": 16
+  },
+  {
+   "atlas": [
+    28,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 38,
+   "material": "ice_wall",
+   "name": "wall_ice_038",
+   "path": "tiles/wall_ice_038.png",
+   "tile_id": 28,
+   "width": 16
+  },
+  {
+   "atlas": [
+    29,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 39,
+   "material": "ice_wall",
+   "name": "wall_ice_039",
+   "path": "tiles/wall_ice_039.png",
+   "tile_id": 29,
+   "width": 16
+  },
+  {
+   "atlas": [
+    30,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 46,
+   "material": "ice_wall",
+   "name": "wall_ice_046",
+   "path": "tiles/wall_ice_046.png",
+   "tile_id": 30,
+   "width": 16
+  },
+  {
+   "atlas": [
+    31,
+    0
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 47,
+   "material": "ice_wall",
+   "name": "wall_ice_047",
+   "path": "tiles/wall_ice_047.png",
+   "tile_id": 31,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 55,
+   "material": "ice_wall",
+   "name": "wall_ice_055",
+   "path": "tiles/wall_ice_055.png",
+   "tile_id": 32,
+   "width": 16
+  },
+  {
+   "atlas": [
+    1,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 63,
+   "material": "ice_wall",
+   "name": "wall_ice_063",
+   "path": "tiles/wall_ice_063.png",
+   "tile_id": 33,
+   "width": 16
+  },
+  {
+   "atlas": [
+    2,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 76,
+   "material": "ice_wall",
+   "name": "wall_ice_076",
+   "path": "tiles/wall_ice_076.png",
+   "tile_id": 34,
+   "width": 16
+  },
+  {
+   "atlas": [
+    3,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 77,
+   "material": "ice_wall",
+   "name": "wall_ice_077",
+   "path": "tiles/wall_ice_077.png",
+   "tile_id": 35,
+   "width": 16
+  },
+  {
+   "atlas": [
+    4,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 78,
+   "material": "ice_wall",
+   "name": "wall_ice_078",
+   "path": "tiles/wall_ice_078.png",
+   "tile_id": 36,
+   "width": 16
+  },
+  {
+   "atlas": [
+    5,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 79,
+   "material": "ice_wall",
+   "name": "wall_ice_079",
+   "path": "tiles/wall_ice_079.png",
+   "tile_id": 37,
+   "width": 16
+  },
+  {
+   "atlas": [
+    6,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 95,
+   "material": "ice_wall",
+   "name": "wall_ice_095",
+   "path": "tiles/wall_ice_095.png",
+   "tile_id": 38,
+   "width": 16
+  },
+  {
+   "atlas": [
+    7,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 110,
+   "material": "ice_wall",
+   "name": "wall_ice_110",
+   "path": "tiles/wall_ice_110.png",
+   "tile_id": 39,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 111,
+   "material": "ice_wall",
+   "name": "wall_ice_111",
+   "path": "tiles/wall_ice_111.png",
+   "tile_id": 40,
+   "width": 16
+  },
+  {
+   "atlas": [
+    9,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 127,
+   "material": "ice_wall",
+   "name": "wall_ice_127",
+   "path": "tiles/wall_ice_127.png",
+   "tile_id": 41,
+   "width": 16
+  },
+  {
+   "atlas": [
+    10,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 137,
+   "material": "ice_wall",
+   "name": "wall_ice_137",
+   "path": "tiles/wall_ice_137.png",
+   "tile_id": 42,
+   "width": 16
+  },
+  {
+   "atlas": [
+    11,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 139,
+   "material": "ice_wall",
+   "name": "wall_ice_139",
+   "path": "tiles/wall_ice_139.png",
+   "tile_id": 43,
+   "width": 16
+  },
+  {
+   "atlas": [
+    12,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 141,
+   "material": "ice_wall",
+   "name": "wall_ice_141",
+   "path": "tiles/wall_ice_141.png",
+   "tile_id": 44,
+   "width": 16
+  },
+  {
+   "atlas": [
+    13,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 143,
+   "material": "ice_wall",
+   "name": "wall_ice_143",
+   "path": "tiles/wall_ice_143.png",
+   "tile_id": 45,
+   "width": 16
+  },
+  {
+   "atlas": [
+    14,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 155,
+   "material": "ice_wall",
+   "name": "wall_ice_155",
+   "path": "tiles/wall_ice_155.png",
+   "tile_id": 46,
+   "width": 16
+  },
+  {
+   "atlas": [
+    15,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 159,
+   "material": "ice_wall",
+   "name": "wall_ice_159",
+   "path": "tiles/wall_ice_159.png",
+   "tile_id": 47,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 175,
+   "material": "ice_wall",
+   "name": "wall_ice_175",
+   "path": "tiles/wall_ice_175.png",
+   "tile_id": 48,
+   "width": 16
+  },
+  {
+   "atlas": [
+    17,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 191,
+   "material": "ice_wall",
+   "name": "wall_ice_191",
+   "path": "tiles/wall_ice_191.png",
+   "tile_id": 49,
+   "width": 16
+  },
+  {
+   "atlas": [
+    18,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 205,
+   "material": "ice_wall",
+   "name": "wall_ice_205",
+   "path": "tiles/wall_ice_205.png",
+   "tile_id": 50,
+   "width": 16
+  },
+  {
+   "atlas": [
+    19,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 207,
+   "material": "ice_wall",
+   "name": "wall_ice_207",
+   "path": "tiles/wall_ice_207.png",
+   "tile_id": 51,
+   "width": 16
+  },
+  {
+   "atlas": [
+    20,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 223,
+   "material": "ice_wall",
+   "name": "wall_ice_223",
+   "path": "tiles/wall_ice_223.png",
+   "tile_id": 52,
+   "width": 16
+  },
+  {
+   "atlas": [
+    21,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 239,
+   "material": "ice_wall",
+   "name": "wall_ice_239",
+   "path": "tiles/wall_ice_239.png",
+   "tile_id": 53,
+   "width": 16
+  },
+  {
+   "atlas": [
+    22,
+    1
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 255,
+   "material": "ice_wall",
+   "name": "wall_ice_255",
+   "path": "tiles/wall_ice_255.png",
+   "tile_id": 54,
+   "width": 16
+  },
+  {
+   "atlas": [
+    23,
+    1
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_cc",
+   "path": "tiles/wall_front_upper_cc.png",
+   "right": "c",
+   "row": "upper",
+   "tile_id": 55,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    1
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_ci",
+   "path": "tiles/wall_front_upper_ci.png",
+   "right": "i",
+   "row": "upper",
+   "tile_id": 56,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    25,
+    1
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_co",
+   "path": "tiles/wall_front_upper_co.png",
+   "right": "o",
+   "row": "upper",
+   "tile_id": 57,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    26,
+    1
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "i",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_ic",
+   "path": "tiles/wall_front_upper_ic.png",
+   "right": "c",
+   "row": "upper",
+   "tile_id": 58,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    27,
+    1
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "i",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_ii",
+   "path": "tiles/wall_front_upper_ii.png",
+   "right": "i",
+   "row": "upper",
+   "tile_id": 59,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    28,
+    1
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "i",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_io",
+   "path": "tiles/wall_front_upper_io.png",
+   "right": "o",
+   "row": "upper",
+   "tile_id": 60,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    29,
+    1
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "o",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_oc",
+   "path": "tiles/wall_front_upper_oc.png",
+   "right": "c",
+   "row": "upper",
+   "tile_id": 61,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    30,
+    1
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "o",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_oi",
+   "path": "tiles/wall_front_upper_oi.png",
+   "right": "i",
+   "row": "upper",
+   "tile_id": 62,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    31,
+    1
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "o",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_oo",
+   "path": "tiles/wall_front_upper_oo.png",
+   "right": "o",
+   "row": "upper",
+   "tile_id": 63,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_cc2",
+   "path": "tiles/wall_front_upper_cc2.png",
+   "right": "c",
+   "row": "upper",
+   "tile_id": 64,
+   "variant": "2",
+   "width": 16
+  },
+  {
+   "atlas": [
+    1,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_upper_cc3",
+   "path": "tiles/wall_front_upper_cc3.png",
+   "right": "c",
+   "row": "upper",
+   "tile_id": 65,
+   "variant": "3",
+   "width": 16
+  },
+  {
+   "atlas": [
+    2,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_cc",
+   "path": "tiles/wall_front_lower_cc.png",
+   "right": "c",
+   "row": "lower",
+   "tile_id": 66,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    3,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_ci",
+   "path": "tiles/wall_front_lower_ci.png",
+   "right": "i",
+   "row": "lower",
+   "tile_id": 67,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    4,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_co",
+   "path": "tiles/wall_front_lower_co.png",
+   "right": "o",
+   "row": "lower",
+   "tile_id": 68,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    5,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "i",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_ic",
+   "path": "tiles/wall_front_lower_ic.png",
+   "right": "c",
+   "row": "lower",
+   "tile_id": 69,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    6,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "i",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_ii",
+   "path": "tiles/wall_front_lower_ii.png",
+   "right": "i",
+   "row": "lower",
+   "tile_id": 70,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    7,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "i",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_io",
+   "path": "tiles/wall_front_lower_io.png",
+   "right": "o",
+   "row": "lower",
+   "tile_id": 71,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "o",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_oc",
+   "path": "tiles/wall_front_lower_oc.png",
+   "right": "c",
+   "row": "lower",
+   "tile_id": 72,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    9,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "o",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_oi",
+   "path": "tiles/wall_front_lower_oi.png",
+   "right": "i",
+   "row": "lower",
+   "tile_id": 73,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    10,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "o",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_oo",
+   "path": "tiles/wall_front_lower_oo.png",
+   "right": "o",
+   "row": "lower",
+   "tile_id": 74,
+   "variant": "",
+   "width": 16
+  },
+  {
+   "atlas": [
+    11,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_cc2",
+   "path": "tiles/wall_front_lower_cc2.png",
+   "right": "c",
+   "row": "lower",
+   "tile_id": 75,
+   "variant": "2",
+   "width": 16
+  },
+  {
+   "atlas": [
+    12,
+    2
+   ],
+   "category": "wall_front",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "left": "c",
+   "material": "ice_wall_front",
+   "name": "wall_front_lower_cc3",
+   "path": "tiles/wall_front_lower_cc3.png",
+   "right": "c",
+   "row": "lower",
+   "tile_id": 76,
+   "variant": "3",
+   "width": 16
+  },
+  {
+   "atlas": [
+    13,
+    2
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 0,
+   "material": "icewater",
+   "name": "icewater_000",
+   "path": "animations/liquid/icewater_000.png",
+   "tile_id": 77,
+   "width": 16
+  },
+  {
+   "atlas": [
+    21,
+    2
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 1,
+   "material": "icewater",
+   "name": "icewater_001",
+   "path": "animations/liquid/icewater_001.png",
+   "tile_id": 85,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    3
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 2,
+   "material": "icewater",
+   "name": "icewater_002",
+   "path": "animations/liquid/icewater_002.png",
+   "tile_id": 96,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    3
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 3,
+   "material": "icewater",
+   "name": "icewater_003",
+   "path": "animations/liquid/icewater_003.png",
+   "tile_id": 104,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    3
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 4,
+   "material": "icewater",
+   "name": "icewater_004",
+   "path": "animations/liquid/icewater_004.png",
+   "tile_id": 112,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    3
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 5,
+   "material": "icewater",
+   "name": "icewater_005",
+   "path": "animations/liquid/icewater_005.png",
+   "tile_id": 120,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    4
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 6,
+   "material": "icewater",
+   "name": "icewater_006",
+   "path": "animations/liquid/icewater_006.png",
+   "tile_id": 128,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    4
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 7,
+   "material": "icewater",
+   "name": "icewater_007",
+   "path": "animations/liquid/icewater_007.png",
+   "tile_id": 136,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    4
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 8,
+   "material": "icewater",
+   "name": "icewater_008",
+   "path": "animations/liquid/icewater_008.png",
+   "tile_id": 144,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    4
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 9,
+   "material": "icewater",
+   "name": "icewater_009",
+   "path": "animations/liquid/icewater_009.png",
+   "tile_id": 152,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    5
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 10,
+   "material": "icewater",
+   "name": "icewater_010",
+   "path": "animations/liquid/icewater_010.png",
+   "tile_id": 160,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    5
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 11,
+   "material": "icewater",
+   "name": "icewater_011",
+   "path": "animations/liquid/icewater_011.png",
+   "tile_id": 168,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    5
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 12,
+   "material": "icewater",
+   "name": "icewater_012",
+   "path": "animations/liquid/icewater_012.png",
+   "tile_id": 176,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    5
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 13,
+   "material": "icewater",
+   "name": "icewater_013",
+   "path": "animations/liquid/icewater_013.png",
+   "tile_id": 184,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    6
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 14,
+   "material": "icewater",
+   "name": "icewater_014",
+   "path": "animations/liquid/icewater_014.png",
+   "tile_id": 192,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    6
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 15,
+   "material": "icewater",
+   "name": "icewater_015",
+   "path": "animations/liquid/icewater_015.png",
+   "tile_id": 200,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    6
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 19,
+   "material": "icewater",
+   "name": "icewater_019",
+   "path": "animations/liquid/icewater_019.png",
+   "tile_id": 208,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    6
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 23,
+   "material": "icewater",
+   "name": "icewater_023",
+   "path": "animations/liquid/icewater_023.png",
+   "tile_id": 216,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    7
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 27,
+   "material": "icewater",
+   "name": "icewater_027",
+   "path": "animations/liquid/icewater_027.png",
+   "tile_id": 224,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    7
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 31,
+   "material": "icewater",
+   "name": "icewater_031",
+   "path": "animations/liquid/icewater_031.png",
+   "tile_id": 232,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    7
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 38,
+   "material": "icewater",
+   "name": "icewater_038",
+   "path": "animations/liquid/icewater_038.png",
+   "tile_id": 240,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    7
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 39,
+   "material": "icewater",
+   "name": "icewater_039",
+   "path": "animations/liquid/icewater_039.png",
+   "tile_id": 248,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    8
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 46,
+   "material": "icewater",
+   "name": "icewater_046",
+   "path": "animations/liquid/icewater_046.png",
+   "tile_id": 256,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    8
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 47,
+   "material": "icewater",
+   "name": "icewater_047",
+   "path": "animations/liquid/icewater_047.png",
+   "tile_id": 264,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    8
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 55,
+   "material": "icewater",
+   "name": "icewater_055",
+   "path": "animations/liquid/icewater_055.png",
+   "tile_id": 272,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    8
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 63,
+   "material": "icewater",
+   "name": "icewater_063",
+   "path": "animations/liquid/icewater_063.png",
+   "tile_id": 280,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    9
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 76,
+   "material": "icewater",
+   "name": "icewater_076",
+   "path": "animations/liquid/icewater_076.png",
+   "tile_id": 288,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    9
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 77,
+   "material": "icewater",
+   "name": "icewater_077",
+   "path": "animations/liquid/icewater_077.png",
+   "tile_id": 296,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    9
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 78,
+   "material": "icewater",
+   "name": "icewater_078",
+   "path": "animations/liquid/icewater_078.png",
+   "tile_id": 304,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    9
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 79,
+   "material": "icewater",
+   "name": "icewater_079",
+   "path": "animations/liquid/icewater_079.png",
+   "tile_id": 312,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    10
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 95,
+   "material": "icewater",
+   "name": "icewater_095",
+   "path": "animations/liquid/icewater_095.png",
+   "tile_id": 320,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    10
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 110,
+   "material": "icewater",
+   "name": "icewater_110",
+   "path": "animations/liquid/icewater_110.png",
+   "tile_id": 328,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    10
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 111,
+   "material": "icewater",
+   "name": "icewater_111",
+   "path": "animations/liquid/icewater_111.png",
+   "tile_id": 336,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    10
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 127,
+   "material": "icewater",
+   "name": "icewater_127",
+   "path": "animations/liquid/icewater_127.png",
+   "tile_id": 344,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    11
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 137,
+   "material": "icewater",
+   "name": "icewater_137",
+   "path": "animations/liquid/icewater_137.png",
+   "tile_id": 352,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    11
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 139,
+   "material": "icewater",
+   "name": "icewater_139",
+   "path": "animations/liquid/icewater_139.png",
+   "tile_id": 360,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    11
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 141,
+   "material": "icewater",
+   "name": "icewater_141",
+   "path": "animations/liquid/icewater_141.png",
+   "tile_id": 368,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    11
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 143,
+   "material": "icewater",
+   "name": "icewater_143",
+   "path": "animations/liquid/icewater_143.png",
+   "tile_id": 376,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    12
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 155,
+   "material": "icewater",
+   "name": "icewater_155",
+   "path": "animations/liquid/icewater_155.png",
+   "tile_id": 384,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    12
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 159,
+   "material": "icewater",
+   "name": "icewater_159",
+   "path": "animations/liquid/icewater_159.png",
+   "tile_id": 392,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    12
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 175,
+   "material": "icewater",
+   "name": "icewater_175",
+   "path": "animations/liquid/icewater_175.png",
+   "tile_id": 400,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    12
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 191,
+   "material": "icewater",
+   "name": "icewater_191",
+   "path": "animations/liquid/icewater_191.png",
+   "tile_id": 408,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    13
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 205,
+   "material": "icewater",
+   "name": "icewater_205",
+   "path": "animations/liquid/icewater_205.png",
+   "tile_id": 416,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    13
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 207,
+   "material": "icewater",
+   "name": "icewater_207",
+   "path": "animations/liquid/icewater_207.png",
+   "tile_id": 424,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    13
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 223,
+   "material": "icewater",
+   "name": "icewater_223",
+   "path": "animations/liquid/icewater_223.png",
+   "tile_id": 432,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    13
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 239,
+   "material": "icewater",
+   "name": "icewater_239",
+   "path": "animations/liquid/icewater_239.png",
+   "tile_id": 440,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    14
+   ],
+   "category": "terrain",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 255,
+   "material": "icewater",
+   "name": "icewater_255",
+   "path": "animations/liquid/icewater_255.png",
+   "tile_id": 448,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    14
+   ],
+   "category": "liquid_surface",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 255,
+   "material": "icewater",
+   "name": "icewater_surface_01",
+   "path": "animations/liquid/icewater_surface_01.png",
+   "tile_id": 456,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    14
+   ],
+   "category": "liquid_surface",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 255,
+   "material": "icewater",
+   "name": "icewater_surface_02",
+   "path": "animations/liquid/icewater_surface_02.png",
+   "tile_id": 464,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    14
+   ],
+   "category": "liquid_surface",
+   "duration_ms": 150,
+   "frames": 8,
+   "height": 16,
+   "mask": 255,
+   "material": "icewater",
+   "name": "icewater_surface_03",
+   "path": "animations/liquid/icewater_surface_03.png",
+   "tile_id": 472,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "ice_block",
+   "object_tile_id": 0,
+   "path": "props/ice_block.png",
+   "placement": "floor",
+   "tile_id": 480,
+   "width": 16
+  },
+  {
+   "atlas": [
+    1,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "frozen_adventurer",
+   "object_tile_id": 1,
+   "path": "props/frozen_adventurer.png",
+   "placement": "floor",
+   "tile_id": 481,
+   "width": 16
+  },
+  {
+   "atlas": [
+    2,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "ice_spikes",
+   "object_tile_id": 2,
+   "path": "props/ice_spikes.png",
+   "placement": "floor",
+   "tile_id": 482,
+   "width": 16
+  },
+  {
+   "atlas": [
+    3,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "ice_column",
+   "object_tile_id": 3,
+   "path": "props/ice_column.png",
+   "placement": "floor",
+   "tile_id": 483,
+   "width": 16
+  },
+  {
+   "atlas": [
+    4,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "snowdrift",
+   "object_tile_id": 4,
+   "path": "props/snowdrift.png",
+   "placement": "floor",
+   "tile_id": 484,
+   "width": 16
+  },
+  {
+   "atlas": [
+    5,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "snowdrift_large",
+   "object_tile_id": 5,
+   "path": "props/snowdrift_large.png",
+   "placement": "floor",
+   "tile_id": 485,
+   "width": 32
+  },
+  {
+   "atlas": [
+    7,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "frost_rune_circle",
+   "object_tile_id": 6,
+   "path": "props/frost_rune_circle.png",
+   "placement": "decal",
+   "tile_id": 487,
+   "width": 32
+  },
+  {
+   "atlas": [
+    9,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "bedroll",
+   "object_tile_id": 7,
+   "path": "props/bedroll.png",
+   "placement": "floor",
+   "tile_id": 489,
+   "width": 16
+  },
+  {
+   "atlas": [
+    10,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "supply_sled",
+   "object_tile_id": 8,
+   "path": "props/supply_sled.png",
+   "placement": "floor",
+   "tile_id": 490,
+   "width": 32
+  },
+  {
+   "atlas": [
+    12,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "pickaxe_in_ice",
+   "object_tile_id": 9,
+   "path": "props/pickaxe_in_ice.png",
+   "placement": "floor",
+   "tile_id": 492,
+   "width": 16
+  },
+  {
+   "atlas": [
+    13,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "frozen_shrub",
+   "object_tile_id": 10,
+   "path": "props/frozen_shrub.png",
+   "placement": "floor",
+   "tile_id": 493,
+   "width": 16
+  },
+  {
+   "atlas": [
+    14,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "ice_shards",
+   "object_tile_id": 11,
+   "path": "props/ice_shards.png",
+   "placement": "floor",
+   "tile_id": 494,
+   "width": 16
+  },
+  {
+   "atlas": [
+    15,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "mammoth_tusks",
+   "object_tile_id": 12,
+   "path": "props/mammoth_tusks.png",
+   "placement": "floor",
+   "tile_id": 495,
+   "width": 32
+  },
+  {
+   "atlas": [
+    17,
+    15
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "frozen_cascade",
+   "object_tile_id": 13,
+   "path": "props/frozen_cascade.png",
+   "placement": "wall",
+   "tile_id": 497,
+   "width": 16
+  },
+  {
+   "animation_kind": "ambient",
+   "atlas": [
+    18,
+    15
+   ],
+   "category": "animation",
+   "duration_ms": 120,
+   "frame_paths": [
+    "animations/frames/spirit_lantern_00.png",
+    "animations/frames/spirit_lantern_01.png",
+    "animations/frames/spirit_lantern_02.png",
+    "animations/frames/spirit_lantern_03.png",
+    "animations/frames/spirit_lantern_04.png",
+    "animations/frames/spirit_lantern_05.png",
+    "animations/frames/spirit_lantern_06.png",
+    "animations/frames/spirit_lantern_07.png"
+   ],
+   "frames": 8,
+   "height": 32,
+   "name": "spirit_lantern",
+   "object_tile_id": 14,
+   "path": "animations/spirit_lantern.png",
+   "placement": "floor",
+   "tile_id": 498,
+   "width": 16
+  },
+  {
+   "animation_kind": "ambient",
+   "atlas": [
+    0,
+    17
+   ],
+   "category": "animation",
+   "duration_ms": 140,
+   "frame_paths": [
+    "animations/frames/frost_obelisk_00.png",
+    "animations/frames/frost_obelisk_01.png",
+    "animations/frames/frost_obelisk_02.png",
+    "animations/frames/frost_obelisk_03.png",
+    "animations/frames/frost_obelisk_04.png",
+    "animations/frames/frost_obelisk_05.png",
+    "animations/frames/frost_obelisk_06.png",
+    "animations/frames/frost_obelisk_07.png"
+   ],
+   "frames": 8,
+   "height": 32,
+   "name": "frost_obelisk",
+   "object_tile_id": 22,
+   "path": "animations/frost_obelisk.png",
+   "placement": "floor",
+   "tile_id": 544,
+   "width": 16
+  },
+  {
+   "animation_kind": "interaction",
+   "atlas": [
+    8,
+    17
+   ],
+   "category": "animation",
+   "duration_ms": 120,
+   "frame_paths": [
+    "animations/frames/frozen_chest_opening_00.png",
+    "animations/frames/frozen_chest_opening_01.png",
+    "animations/frames/frozen_chest_opening_02.png",
+    "animations/frames/frozen_chest_opening_03.png",
+    "animations/frames/frozen_chest_opening_04.png",
+    "animations/frames/frozen_chest_opening_05.png"
+   ],
+   "frames": 6,
+   "height": 16,
+   "name": "frozen_chest_opening",
+   "object_tile_id": 30,
+   "path": "animations/frozen_chest_opening.png",
+   "placement": "floor",
+   "tile_id": 552,
+   "width": 16
+  },
+  {
+   "animation_kind": "interaction",
+   "atlas": [
+    14,
+    17
+   ],
+   "category": "animation",
+   "duration_ms": 110,
+   "frame_paths": [
+    "animations/frames/crypt_door_opening_00.png",
+    "animations/frames/crypt_door_opening_01.png",
+    "animations/frames/crypt_door_opening_02.png",
+    "animations/frames/crypt_door_opening_03.png",
+    "animations/frames/crypt_door_opening_04.png",
+    "animations/frames/crypt_door_opening_05.png",
+    "animations/frames/crypt_door_opening_06.png"
+   ],
+   "frames": 7,
+   "height": 32,
+   "name": "crypt_door_opening",
+   "object_tile_id": 36,
+   "path": "animations/crypt_door_opening.png",
+   "placement": "wall",
+   "tile_id": 558,
+   "width": 32
+  },
+  {
+   "animation_kind": "trap",
+   "atlas": [
+    0,
+    19
+   ],
+   "category": "animation",
+   "duration_ms": 100,
+   "frame_paths": [
+    "animations/frames/icicle_trap_00.png",
+    "animations/frames/icicle_trap_01.png",
+    "animations/frames/icicle_trap_02.png",
+    "animations/frames/icicle_trap_03.png",
+    "animations/frames/icicle_trap_04.png",
+    "animations/frames/icicle_trap_05.png",
+    "animations/frames/icicle_trap_06.png",
+    "animations/frames/icicle_trap_07.png"
+   ],
+   "frames": 8,
+   "height": 32,
+   "name": "icicle_trap",
+   "object_tile_id": 43,
+   "path": "animations/icicle_trap.png",
+   "placement": "floor",
+   "tile_id": 608,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    19
+   ],
+   "category": "floor",
+   "detail": "polished ice",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "glare_ice",
+   "name": "floor_ice_00",
+   "path": "tiles/floor_ice_00.png",
+   "tile_id": 616,
+   "variant": 0,
+   "width": 16
+  },
+  {
+   "atlas": [
+    9,
+    19
+   ],
+   "category": "floor",
+   "detail": "polished ice",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "glare_ice",
+   "name": "floor_ice_01",
+   "path": "tiles/floor_ice_01.png",
+   "tile_id": 617,
+   "variant": 1,
+   "width": 16
+  },
+  {
+   "atlas": [
+    10,
+    19
+   ],
+   "category": "floor",
+   "detail": "polished ice",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "glare_ice",
+   "name": "floor_ice_02",
+   "path": "tiles/floor_ice_02.png",
+   "tile_id": 618,
+   "variant": 2,
+   "width": 16
+  },
+  {
+   "atlas": [
+    11,
+    19
+   ],
+   "category": "floor",
+   "detail": "polished ice",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "glare_ice",
+   "name": "floor_ice_03",
+   "path": "tiles/floor_ice_03.png",
+   "tile_id": 619,
+   "variant": 3,
+   "width": 16
+  },
+  {
+   "atlas": [
+    12,
+    19
+   ],
+   "category": "floor",
+   "detail": "cracked ice",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "glare_ice",
+   "name": "floor_icecrack_00",
+   "path": "tiles/floor_icecrack_00.png",
+   "tile_id": 620,
+   "variant": 0,
+   "width": 16
+  },
+  {
+   "atlas": [
+    13,
+    19
+   ],
+   "category": "floor",
+   "detail": "cracked ice",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "glare_ice",
+   "name": "floor_icecrack_01",
+   "path": "tiles/floor_icecrack_01.png",
+   "tile_id": 621,
+   "variant": 1,
+   "width": 16
+  },
+  {
+   "atlas": [
+    14,
+    19
+   ],
+   "category": "floor",
+   "detail": "cracked ice",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "glare_ice",
+   "name": "floor_icecrack_02",
+   "path": "tiles/floor_icecrack_02.png",
+   "tile_id": 622,
+   "variant": 2,
+   "width": 16
+  },
+  {
+   "atlas": [
+    15,
+    19
+   ],
+   "category": "floor",
+   "detail": "cracked ice",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "glare_ice",
+   "name": "floor_icecrack_03",
+   "path": "tiles/floor_icecrack_03.png",
+   "tile_id": 623,
+   "variant": 3,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    19
+   ],
+   "category": "floor",
+   "detail": "packed snow",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "packed_snow",
+   "name": "floor_snow_00",
+   "path": "tiles/floor_snow_00.png",
+   "tile_id": 624,
+   "variant": 0,
+   "width": 16
+  },
+  {
+   "atlas": [
+    17,
+    19
+   ],
+   "category": "floor",
+   "detail": "packed snow",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "packed_snow",
+   "name": "floor_snow_01",
+   "path": "tiles/floor_snow_01.png",
+   "tile_id": 625,
+   "variant": 1,
+   "width": 16
+  },
+  {
+   "atlas": [
+    18,
+    19
+   ],
+   "category": "floor",
+   "detail": "packed snow",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "packed_snow",
+   "name": "floor_snow_02",
+   "path": "tiles/floor_snow_02.png",
+   "tile_id": 626,
+   "variant": 2,
+   "width": 16
+  },
+  {
+   "atlas": [
+    19,
+    19
+   ],
+   "category": "floor",
+   "detail": "packed snow",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "material": "packed_snow",
+   "name": "floor_snow_03",
+   "path": "tiles/floor_snow_03.png",
+   "tile_id": 627,
+   "variant": 3,
+   "width": 16
+  },
+  {
+   "atlas": [
+    20,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 0,
+   "material": "snow",
+   "name": "snow_000",
+   "overlay": true,
+   "path": "tiles/snow_000.png",
+   "tile_id": 628,
+   "width": 16
+  },
+  {
+   "atlas": [
+    21,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 1,
+   "material": "snow",
+   "name": "snow_001",
+   "overlay": true,
+   "path": "tiles/snow_001.png",
+   "tile_id": 629,
+   "width": 16
+  },
+  {
+   "atlas": [
+    22,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 2,
+   "material": "snow",
+   "name": "snow_002",
+   "overlay": true,
+   "path": "tiles/snow_002.png",
+   "tile_id": 630,
+   "width": 16
+  },
+  {
+   "atlas": [
+    23,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 3,
+   "material": "snow",
+   "name": "snow_003",
+   "overlay": true,
+   "path": "tiles/snow_003.png",
+   "tile_id": 631,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 4,
+   "material": "snow",
+   "name": "snow_004",
+   "overlay": true,
+   "path": "tiles/snow_004.png",
+   "tile_id": 632,
+   "width": 16
+  },
+  {
+   "atlas": [
+    25,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 5,
+   "material": "snow",
+   "name": "snow_005",
+   "overlay": true,
+   "path": "tiles/snow_005.png",
+   "tile_id": 633,
+   "width": 16
+  },
+  {
+   "atlas": [
+    26,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 6,
+   "material": "snow",
+   "name": "snow_006",
+   "overlay": true,
+   "path": "tiles/snow_006.png",
+   "tile_id": 634,
+   "width": 16
+  },
+  {
+   "atlas": [
+    27,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 7,
+   "material": "snow",
+   "name": "snow_007",
+   "overlay": true,
+   "path": "tiles/snow_007.png",
+   "tile_id": 635,
+   "width": 16
+  },
+  {
+   "atlas": [
+    28,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 8,
+   "material": "snow",
+   "name": "snow_008",
+   "overlay": true,
+   "path": "tiles/snow_008.png",
+   "tile_id": 636,
+   "width": 16
+  },
+  {
+   "atlas": [
+    29,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 9,
+   "material": "snow",
+   "name": "snow_009",
+   "overlay": true,
+   "path": "tiles/snow_009.png",
+   "tile_id": 637,
+   "width": 16
+  },
+  {
+   "atlas": [
+    30,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 10,
+   "material": "snow",
+   "name": "snow_010",
+   "overlay": true,
+   "path": "tiles/snow_010.png",
+   "tile_id": 638,
+   "width": 16
+  },
+  {
+   "atlas": [
+    31,
+    19
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 11,
+   "material": "snow",
+   "name": "snow_011",
+   "overlay": true,
+   "path": "tiles/snow_011.png",
+   "tile_id": 639,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 12,
+   "material": "snow",
+   "name": "snow_012",
+   "overlay": true,
+   "path": "tiles/snow_012.png",
+   "tile_id": 672,
+   "width": 16
+  },
+  {
+   "atlas": [
+    1,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 13,
+   "material": "snow",
+   "name": "snow_013",
+   "overlay": true,
+   "path": "tiles/snow_013.png",
+   "tile_id": 673,
+   "width": 16
+  },
+  {
+   "atlas": [
+    2,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 14,
+   "material": "snow",
+   "name": "snow_014",
+   "overlay": true,
+   "path": "tiles/snow_014.png",
+   "tile_id": 674,
+   "width": 16
+  },
+  {
+   "atlas": [
+    3,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 15,
+   "material": "snow",
+   "name": "snow_015",
+   "overlay": true,
+   "path": "tiles/snow_015.png",
+   "tile_id": 675,
+   "width": 16
+  },
+  {
+   "atlas": [
+    4,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 19,
+   "material": "snow",
+   "name": "snow_019",
+   "overlay": true,
+   "path": "tiles/snow_019.png",
+   "tile_id": 676,
+   "width": 16
+  },
+  {
+   "atlas": [
+    5,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 23,
+   "material": "snow",
+   "name": "snow_023",
+   "overlay": true,
+   "path": "tiles/snow_023.png",
+   "tile_id": 677,
+   "width": 16
+  },
+  {
+   "atlas": [
+    6,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 27,
+   "material": "snow",
+   "name": "snow_027",
+   "overlay": true,
+   "path": "tiles/snow_027.png",
+   "tile_id": 678,
+   "width": 16
+  },
+  {
+   "atlas": [
+    7,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 31,
+   "material": "snow",
+   "name": "snow_031",
+   "overlay": true,
+   "path": "tiles/snow_031.png",
+   "tile_id": 679,
+   "width": 16
+  },
+  {
+   "atlas": [
+    8,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 38,
+   "material": "snow",
+   "name": "snow_038",
+   "overlay": true,
+   "path": "tiles/snow_038.png",
+   "tile_id": 680,
+   "width": 16
+  },
+  {
+   "atlas": [
+    9,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 39,
+   "material": "snow",
+   "name": "snow_039",
+   "overlay": true,
+   "path": "tiles/snow_039.png",
+   "tile_id": 681,
+   "width": 16
+  },
+  {
+   "atlas": [
+    10,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 46,
+   "material": "snow",
+   "name": "snow_046",
+   "overlay": true,
+   "path": "tiles/snow_046.png",
+   "tile_id": 682,
+   "width": 16
+  },
+  {
+   "atlas": [
+    11,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 47,
+   "material": "snow",
+   "name": "snow_047",
+   "overlay": true,
+   "path": "tiles/snow_047.png",
+   "tile_id": 683,
+   "width": 16
+  },
+  {
+   "atlas": [
+    12,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 55,
+   "material": "snow",
+   "name": "snow_055",
+   "overlay": true,
+   "path": "tiles/snow_055.png",
+   "tile_id": 684,
+   "width": 16
+  },
+  {
+   "atlas": [
+    13,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 63,
+   "material": "snow",
+   "name": "snow_063",
+   "overlay": true,
+   "path": "tiles/snow_063.png",
+   "tile_id": 685,
+   "width": 16
+  },
+  {
+   "atlas": [
+    14,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 76,
+   "material": "snow",
+   "name": "snow_076",
+   "overlay": true,
+   "path": "tiles/snow_076.png",
+   "tile_id": 686,
+   "width": 16
+  },
+  {
+   "atlas": [
+    15,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 77,
+   "material": "snow",
+   "name": "snow_077",
+   "overlay": true,
+   "path": "tiles/snow_077.png",
+   "tile_id": 687,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 78,
+   "material": "snow",
+   "name": "snow_078",
+   "overlay": true,
+   "path": "tiles/snow_078.png",
+   "tile_id": 688,
+   "width": 16
+  },
+  {
+   "atlas": [
+    17,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 79,
+   "material": "snow",
+   "name": "snow_079",
+   "overlay": true,
+   "path": "tiles/snow_079.png",
+   "tile_id": 689,
+   "width": 16
+  },
+  {
+   "atlas": [
+    18,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 95,
+   "material": "snow",
+   "name": "snow_095",
+   "overlay": true,
+   "path": "tiles/snow_095.png",
+   "tile_id": 690,
+   "width": 16
+  },
+  {
+   "atlas": [
+    19,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 110,
+   "material": "snow",
+   "name": "snow_110",
+   "overlay": true,
+   "path": "tiles/snow_110.png",
+   "tile_id": 691,
+   "width": 16
+  },
+  {
+   "atlas": [
+    20,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 111,
+   "material": "snow",
+   "name": "snow_111",
+   "overlay": true,
+   "path": "tiles/snow_111.png",
+   "tile_id": 692,
+   "width": 16
+  },
+  {
+   "atlas": [
+    21,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 127,
+   "material": "snow",
+   "name": "snow_127",
+   "overlay": true,
+   "path": "tiles/snow_127.png",
+   "tile_id": 693,
+   "width": 16
+  },
+  {
+   "atlas": [
+    22,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 137,
+   "material": "snow",
+   "name": "snow_137",
+   "overlay": true,
+   "path": "tiles/snow_137.png",
+   "tile_id": 694,
+   "width": 16
+  },
+  {
+   "atlas": [
+    23,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 139,
+   "material": "snow",
+   "name": "snow_139",
+   "overlay": true,
+   "path": "tiles/snow_139.png",
+   "tile_id": 695,
+   "width": 16
+  },
+  {
+   "atlas": [
+    24,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 141,
+   "material": "snow",
+   "name": "snow_141",
+   "overlay": true,
+   "path": "tiles/snow_141.png",
+   "tile_id": 696,
+   "width": 16
+  },
+  {
+   "atlas": [
+    25,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 143,
+   "material": "snow",
+   "name": "snow_143",
+   "overlay": true,
+   "path": "tiles/snow_143.png",
+   "tile_id": 697,
+   "width": 16
+  },
+  {
+   "atlas": [
+    26,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 155,
+   "material": "snow",
+   "name": "snow_155",
+   "overlay": true,
+   "path": "tiles/snow_155.png",
+   "tile_id": 698,
+   "width": 16
+  },
+  {
+   "atlas": [
+    27,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 159,
+   "material": "snow",
+   "name": "snow_159",
+   "overlay": true,
+   "path": "tiles/snow_159.png",
+   "tile_id": 699,
+   "width": 16
+  },
+  {
+   "atlas": [
+    28,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 175,
+   "material": "snow",
+   "name": "snow_175",
+   "overlay": true,
+   "path": "tiles/snow_175.png",
+   "tile_id": 700,
+   "width": 16
+  },
+  {
+   "atlas": [
+    29,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 191,
+   "material": "snow",
+   "name": "snow_191",
+   "overlay": true,
+   "path": "tiles/snow_191.png",
+   "tile_id": 701,
+   "width": 16
+  },
+  {
+   "atlas": [
+    30,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 205,
+   "material": "snow",
+   "name": "snow_205",
+   "overlay": true,
+   "path": "tiles/snow_205.png",
+   "tile_id": 702,
+   "width": 16
+  },
+  {
+   "atlas": [
+    31,
+    21
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 207,
+   "material": "snow",
+   "name": "snow_207",
+   "overlay": true,
+   "path": "tiles/snow_207.png",
+   "tile_id": 703,
+   "width": 16
+  },
+  {
+   "atlas": [
+    0,
+    22
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 223,
+   "material": "snow",
+   "name": "snow_223",
+   "overlay": true,
+   "path": "tiles/snow_223.png",
+   "tile_id": 704,
+   "width": 16
+  },
+  {
+   "atlas": [
+    1,
+    22
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 239,
+   "material": "snow",
+   "name": "snow_239",
+   "overlay": true,
+   "path": "tiles/snow_239.png",
+   "tile_id": 705,
+   "width": 16
+  },
+  {
+   "atlas": [
+    2,
+    22
+   ],
+   "category": "terrain",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "mask": 255,
+   "material": "snow",
+   "name": "snow_255",
+   "overlay": true,
+   "path": "tiles/snow_255.png",
+   "tile_id": 706,
+   "width": 16
+  },
+  {
+   "atlas": [
+    3,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "broken_pillar",
+   "object_tile_id": 51,
+   "path": "props/broken_pillar.png",
+   "placement": "floor",
+   "tile_id": 707,
+   "width": 16
+  },
+  {
+   "atlas": [
+    4,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "rune_altar",
+   "object_tile_id": 52,
+   "path": "props/rune_altar.png",
+   "placement": "floor",
+   "tile_id": 708,
+   "width": 32
+  },
+  {
+   "atlas": [
+    6,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "skeleton_remains",
+   "object_tile_id": 53,
+   "path": "props/skeleton_remains.png",
+   "placement": "floor",
+   "tile_id": 710,
+   "width": 32
+  },
+  {
+   "atlas": [
+    8,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "ice_crystal_small",
+   "object_tile_id": 54,
+   "path": "props/ice_crystal_small.png",
+   "placement": "floor",
+   "tile_id": 712,
+   "width": 16
+  },
+  {
+   "atlas": [
+    9,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "explorer_tent",
+   "object_tile_id": 55,
+   "path": "props/explorer_tent.png",
+   "placement": "floor",
+   "tile_id": 713,
+   "width": 32
+  },
+  {
+   "atlas": [
+    11,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "frozen_barrel",
+   "object_tile_id": 56,
+   "path": "props/frozen_barrel.png",
+   "placement": "floor",
+   "tile_id": 715,
+   "width": 16
+  },
+  {
+   "atlas": [
+    12,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "iron_chest",
+   "object_tile_id": 57,
+   "path": "props/iron_chest.png",
+   "placement": "floor",
+   "tile_id": 716,
+   "width": 16
+  },
+  {
+   "atlas": [
+    13,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "candle_cluster",
+   "object_tile_id": 58,
+   "path": "props/candle_cluster.png",
+   "placement": "floor",
+   "tile_id": 717,
+   "width": 16
+  },
+  {
+   "atlas": [
+    14,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "tombstone",
+   "object_tile_id": 59,
+   "path": "props/tombstone.png",
+   "placement": "floor",
+   "tile_id": 718,
+   "width": 16
+  },
+  {
+   "atlas": [
+    15,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "sarcophagus",
+   "object_tile_id": 60,
+   "path": "props/sarcophagus.png",
+   "placement": "floor",
+   "tile_id": 719,
+   "width": 16
+  },
+  {
+   "atlas": [
+    16,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "bone_pile",
+   "object_tile_id": 61,
+   "path": "props/bone_pile.png",
+   "placement": "floor",
+   "tile_id": 720,
+   "width": 16
+  },
+  {
+   "atlas": [
+    17,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "frozen_crate",
+   "object_tile_id": 62,
+   "path": "props/frozen_crate.png",
+   "placement": "floor",
+   "tile_id": 721,
+   "width": 16
+  },
+  {
+   "atlas": [
+    18,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "crypt_urn",
+   "object_tile_id": 63,
+   "path": "props/crypt_urn.png",
+   "placement": "floor",
+   "tile_id": 722,
+   "width": 16
+  },
+  {
+   "atlas": [
+    19,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "ice_stalagmite",
+   "object_tile_id": 64,
+   "path": "props/ice_stalagmite.png",
+   "placement": "floor",
+   "tile_id": 723,
+   "width": 16
+  },
+  {
+   "atlas": [
+    20,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 32,
+   "name": "frozen_banner",
+   "object_tile_id": 65,
+   "path": "props/frozen_banner.png",
+   "placement": "wall",
+   "tile_id": 724,
+   "width": 16
+  },
+  {
+   "atlas": [
+    21,
+    22
+   ],
+   "category": "prop",
+   "duration_ms": 0,
+   "frames": 1,
+   "height": 16,
+   "name": "cold_campfire",
+   "object_tile_id": 66,
+   "path": "props/cold_campfire.png",
+   "placement": "floor",
+   "tile_id": 725,
+   "width": 16
+  },
+  {
+   "animation_kind": "ambient",
+   "atlas": [
+    22,
+    22
+   ],
+   "category": "animation",
+   "duration_ms": 110,
+   "frame_paths": [
+    "animations/frames/ice_crystal_glint_00.png",
+    "animations/frames/ice_crystal_glint_01.png",
+    "animations/frames/ice_crystal_glint_02.png",
+    "animations/frames/ice_crystal_glint_03.png",
+    "animations/frames/ice_crystal_glint_04.png",
+    "animations/frames/ice_crystal_glint_05.png",
+    "animations/frames/ice_crystal_glint_06.png",
+    "animations/frames/ice_crystal_glint_07.png"
+   ],
+   "frames": 8,
+   "height": 32,
+   "name": "ice_crystal_glint",
+   "object_tile_id": 67,
+   "path": "animations/ice_crystal_glint.png",
+   "placement": "floor",
+   "tile_id": 726,
+   "width": 16
+  },
+  {
+   "animation_kind": "ambient",
+   "atlas": [
+    0,
+    24
+   ],
+   "category": "animation",
+   "duration_ms": 120,
+   "frame_paths": [
+    "animations/frames/rune_circle_pulse_00.png",
+    "animations/frames/rune_circle_pulse_01.png",
+    "animations/frames/rune_circle_pulse_02.png",
+    "animations/frames/rune_circle_pulse_03.png",
+    "animations/frames/rune_circle_pulse_04.png",
+    "animations/frames/rune_circle_pulse_05.png",
+    "animations/frames/rune_circle_pulse_06.png",
+    "animations/frames/rune_circle_pulse_07.png"
+   ],
+   "frames": 8,
+   "height": 32,
+   "name": "rune_circle_pulse",
+   "object_tile_id": 75,
+   "path": "animations/rune_circle_pulse.png",
+   "placement": "decal",
+   "tile_id": 768,
+   "width": 32
+  },
+  {
+   "animation_kind": "ambient",
+   "atlas": [
+    16,
+    24
+   ],
+   "category": "animation",
+   "duration_ms": 100,
+   "frame_paths": [
+    "animations/frames/brazier_00.png",
+    "animations/frames/brazier_01.png",
+    "animations/frames/brazier_02.png",
+    "animations/frames/brazier_03.png",
+    "animations/frames/brazier_04.png",
+    "animations/frames/brazier_05.png",
+    "animations/frames/brazier_06.png",
+    "animations/frames/brazier_07.png"
+   ],
+   "frames": 8,
+   "height": 32,
+   "name": "brazier",
+   "object_tile_id": 83,
+   "path": "animations/brazier.png",
+   "placement": "floor",
+   "tile_id": 784,
+   "width": 16
+  },
+  {
+   "animation_kind": "ambient",
+   "atlas": [
+    0,
+    26
+   ],
+   "category": "animation",
+   "duration_ms": 120,
+   "frame_paths": [
+    "animations/frames/snowfall_00.png",
+    "animations/frames/snowfall_01.png",
+    "animations/frames/snowfall_02.png",
+    "animations/frames/snowfall_03.png",
+    "animations/frames/snowfall_04.png",
+    "animations/frames/snowfall_05.png",
+    "animations/frames/snowfall_06.png",
+    "animations/frames/snowfall_07.png"
+   ],
+   "frames": 8,
+   "height": 32,
+   "name": "snowfall",
+   "object_tile_id": 91,
+   "path": "animations/snowfall.png",
+   "placement": "overlay",
+   "tile_id": 832,
+   "width": 32
+  }
+ ],
+ "atlas": {
+  "capacity_cells": 896,
+  "columns": 32,
+  "height": 448,
+  "image": "sheets/tileset_16.png",
+  "image_2x": "sheets/tileset_32.png",
+  "rows": 28,
+  "used_cells": 766,
+  "width": 512
+ },
+ "extras": [
+  {
+   "kind": "shadow",
+   "path": "shadows/ice_block_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/frozen_adventurer_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/ice_spikes_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/ice_column_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/snowdrift_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/snowdrift_large_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/bedroll_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/supply_sled_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/pickaxe_in_ice_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/frozen_shrub_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/ice_shards_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/mammoth_tusks_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/spirit_lantern_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/frost_obelisk_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/frozen_chest_opening_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/icicle_trap_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/broken_pillar_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/rune_altar_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/skeleton_remains_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/ice_crystal_small_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/explorer_tent_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/frozen_barrel_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/iron_chest_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/candle_cluster_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/tombstone_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/sarcophagus_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/bone_pile_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/frozen_crate_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/crypt_urn_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/ice_stalagmite_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/cold_campfire_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/ice_crystal_glint_shadow.png"
+  },
+  {
+   "kind": "shadow",
+   "path": "shadows/brazier_shadow.png"
+  },
+  {
+   "kind": "light",
+   "path": "lights/light_pool_frost_32.png"
+  },
+  {
+   "kind": "light",
+   "path": "lights/light_pool_frost_64.png"
+  },
+  {
+   "kind": "light",
+   "path": "lights/light_pool_warm_32.png"
+  },
+  {
+   "kind": "light",
+   "path": "lights/light_pool_warm_64.png"
+  }
+ ],
+ "maps": [
+  {
+   "height": 15,
+   "name": "frozen_crypt",
+   "path": "examples/frozen_crypt.tmx",
+   "title": "Frozen Crypt",
+   "width": 20
+  },
+  {
+   "height": 16,
+   "name": "frozen_lake",
+   "path": "examples/frozen_lake.tmx",
+   "title": "Frozen Lake",
+   "width": 24
+  },
+  {
+   "height": 14,
+   "name": "sealed_vault",
+   "path": "examples/sealed_vault.tmx",
+   "title": "Sealed Vault",
+   "width": 20
+  },
+  {
+   "height": 16,
+   "name": "snow_camp",
+   "path": "examples/snow_camp.tmx",
+   "title": "Snow Camp",
+   "width": 22
+  },
+  {
+   "height": 15,
+   "name": "rune_sanctum",
+   "path": "examples/rune_sanctum.tmx",
+   "title": "Rune Sanctum",
+   "width": 20
+  }
+ ],
+ "name": "Frozen Crypt Tileset (Free)",
+ "palette": {
+  "abyss 1": [
+   10,
+   26,
+   40
+  ],
+  "abyss 2": [
+   18,
+   54,
+   74
+  ],
+  "blue 1": [
+   27,
+   42,
+   94
+  ],
+  "blue 2": [
+   41,
+   81,
+   166
+  ],
+  "brown 1": [
+   59,
+   33,
+   36
+  ],
+  "brown 2": [
+   94,
+   52,
+   41
+  ],
+  "brown 3": [
+   139,
+   84,
+   50
+  ],
+  "brown 4": [
+   185,
+   126,
+   69
+  ],
+  "cream": [
+   243,
+   220,
+   174
+  ],
+  "glow": [
+   253,
+   235,
+   140
+  ],
+  "gold 1": [
+   199,
+   128,
+   31
+  ],
+  "gold 2": [
+   242,
+   189,
+   63
+  ],
+  "green 1": [
+   18,
+   48,
+   31
+  ],
+  "green 2": [
+   34,
+   87,
+   46
+  ],
+  "green 3": [
+   61,
+   138,
+   55
+  ],
+  "green 4": [
+   121,
+   192,
+   67
+  ],
+  "ice 1": [
+   20,
+   44,
+   82
+  ],
+  "ice 2": [
+   34,
+   82,
+   128
+  ],
+  "ice 3": [
+   56,
+   128,
+   178
+  ],
+  "ice 4": [
+   104,
+   184,
+   224
+  ],
+  "ice 5": [
+   182,
+   232,
+   248
+  ],
+  "navy 1": [
+   30,
+   26,
+   49
+  ],
+  "navy 2": [
+   48,
+   43,
+   73
+  ],
+  "navy 3": [
+   71,
+   67,
+   99
+  ],
+  "outline": [
+   14,
+   11,
+   25
+  ],
+  "purple 1": [
+   53,
+   25,
+   79
+  ],
+  "purple 2": [
+   94,
+   44,
+   138
+  ],
+  "purple 3": [
+   146,
+   84,
+   196
+  ],
+  "purple 4": [
+   205,
+   151,
+   239
+  ],
+  "red 1": [
+   76,
+   14,
+   34
+  ],
+  "red 2": [
+   140,
+   26,
+   47
+  ],
+  "red 3": [
+   205,
+   52,
+   52
+  ],
+  "rime 1": [
+   34,
+   52,
+   86
+  ],
+  "rime 2": [
+   68,
+   98,
+   136
+  ],
+  "rime 3": [
+   104,
+   142,
+   180
+  ],
+  "rime 4": [
+   150,
+   186,
+   216
+  ],
+  "shade": [
+   84,
+   106,
+   154
+  ],
+  "sheen": [
+   126,
+   164,
+   200
+  ],
+  "skin 2": [
+   247,
+   198,
+   160
+  ],
+  "slate 1": [
+   99,
+   95,
+   128
+  ],
+  "slate 2": [
+   138,
+   136,
+   166
+  ],
+  "slate 3": [
+   183,
+   182,
+   204
+  ],
+  "slate 4": [
+   226,
+   226,
+   236
+  ],
+  "snow 1": [
+   184,
+   202,
+   224
+  ],
+  "snow 2": [
+   224,
+   234,
+   246
+  ],
+  "tan": [
+   224,
+   176,
+   116
+  ],
+  "teal 3": [
+   53,
+   171,
+   159
+  ],
+  "teal 4": [
+   141,
+   230,
+   207
+  ],
+  "white": [
+   253,
+   252,
+   245
+  ]
+ },
+ "schema": 1,
+ "stats": {
+  "added_colours": 15,
+  "ambient_animations": 6,
+  "animated_liquid_frames": 400,
+  "animated_liquid_tiles": 50,
+  "animation_frames": 69,
+  "animations": 9,
+  "autotile_combinations": 47,
+  "example_maps": 5,
+  "floor_materials": 3,
+  "floor_variants": 8,
+  "ice_floor_variants": 8,
+  "interaction_animations": 2,
+  "light_pool_sprites": 4,
+  "liquid_autotiles": 47,
+  "liquid_surface_fills": 3,
+  "multi_tile_objects": 22,
+  "original_pieces": 225,
+  "palette_colours": 49,
+  "props": 30,
+  "shadow_sprites": 33,
+  "snow_autotiles": 47,
+  "snow_floor_variants": 4,
+  "static_tiles": 136,
+  "terrain_families": 3,
+  "total_frames": 635,
+  "trap_animations": 1,
+  "used_colours": 40,
+  "wall_front_tiles": 22,
+  "wall_mounted_objects": 3,
+  "wall_top_autotiles": 47
+ },
+ "tile_size": 16
+}

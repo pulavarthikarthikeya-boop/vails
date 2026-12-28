@@ -1,0 +1,278 @@
+{
+ "palette_only_larchrow32": {
+  "passed": true,
+  "files_checked": 439,
+  "off_palette_colours": []
+ },
+ "no_semi_transparent_pixels": {
+  "passed": true,
+  "semi_pixels": 0
+ },
+ "sheet_and_tile_sizes": {
+  "passed": true,
+  "sheet_1x": [
+   256,
+   544
+  ],
+  "sheet_2x": [
+   512,
+   1088
+  ],
+  "two_x_is_exact_nearest_upscale": true,
+  "all_single_tiles_16x16": true
+ },
+ "tile_count_and_index_consistency": {
+  "passed": true,
+  "tiles": 428,
+  "json_tiles": 428,
+  "tile_pngs": 428,
+  "mismatching": [],
+  "unused_cells_transparent": true
+ },
+ "no_duplicate_tiles": {
+  "passed": true,
+  "duplicate_groups": []
+ },
+ "categories": {
+  "floor": 10,
+  "water": 67,
+  "terrain": 90,
+  "river": 60,
+  "road": 32,
+  "route": 16,
+  "mountain": 41,
+  "hill": 5,
+  "rock": 2,
+  "tree": 13,
+  "landmark": 50,
+  "marker": 17,
+  "sprite": 5,
+  "bridge": 4,
+  "ui": 16
+ },
+ "closed_1px_outline": {
+  "passed": true,
+  "tiles_without_closed_outline": [],
+  "exempt": "fully opaque ground tiles + road overlays (kerb instead of outline)",
+  "exempt_road_tiles": 32
+ },
+ "ground_tiles_opaque": {
+  "passed": true,
+  "non_opaque": [],
+  "checked": 227
+ },
+ "corner_autotiles_complete_and_seamless": {
+  "passed": true,
+  "sets": 8,
+  "tiles_per_set": 15,
+  "seam_errors": [],
+  "random_maps_per_set_and_frame": 40,
+  "coast_frames_tested": 3,
+  "empty_code_tile": "grass_0 (deep: coast_15)",
+  "pixel_diffs_vs_global_render": {
+   "plains": 0,
+   "sand": 0,
+   "snow": 0,
+   "swamp": 0,
+   "forest": 0,
+   "pines": 0,
+   "coast": 0,
+   "deep": 0
+  }
+ },
+ "side_autotiles_complete_and_seamless": {
+  "passed": true,
+  "sets": 4,
+  "tiles_per_set": 16,
+  "random_networks_per_set_and_frame": 40,
+  "river_frames_tested": 3,
+  "pixel_diffs_vs_global_render": {
+   "river": 0,
+   "road": 0,
+   "road_stone": 0,
+   "route": 0
+  }
+ },
+ "river_mouths_seamless": {
+  "passed": true,
+  "mouths": [
+   "n",
+   "s",
+   "e",
+   "w"
+  ],
+  "frames": 3,
+  "pixel_diffs_vs_global_render": {
+   "n": 0,
+   "s": 0,
+   "e": 0,
+   "w": 0
+  }
+ },
+ "water_animation_sync_and_variant_edges": {
+  "passed": true,
+  "water_animations": 36,
+  "frames": 3,
+  "ms_per_frame": 420,
+  "variants_with_changed_border": []
+ },
+ "bridges_cover_road_ends": {
+  "passed": true,
+  "bad": [],
+  "rule": "every road pixel arriving at the bridge border lands on an opaque bridge pixel"
+ },
+ "required_content": {
+  "passed": true,
+  "missing": [],
+  "landmarks": 20,
+  "terrain_corner_sets": [
+   "plains",
+   "sand",
+   "snow",
+   "swamp",
+   "forest",
+   "pines",
+   "coast",
+   "deep"
+  ],
+  "side_sets": [
+   "river",
+   "road",
+   "road_stone",
+   "route"
+  ]
+ },
+ "multi_tile_objects_and_animations": {
+  "passed": true,
+  "multi_tile_objects": 17,
+  "animations": 51,
+  "frames_total": 147,
+  "bad_groups": [],
+  "bad_anims": []
+ },
+ "collision_shapes": {
+  "passed": true,
+  "solid_tiles": 173,
+  "walkable_tiles": 255,
+  "water_and_rivers_solid": true,
+  "mountains_solid": true,
+  "ground_roads_markers_bridges_walkable": true,
+  "landmark_entrances_walkable": true
+ },
+ "tiled_tsx_tmx_valid": {
+  "passed": true,
+  "tsx_tilecount": 544,
+  "named_tiles": 428,
+  "tiles_with_collision": 173,
+  "animated": 51,
+  "tmx_size": [
+   64,
+   40
+  ],
+  "layers": {
+   "Ground": 2560,
+   "Paths": 101,
+   "Objects": 193,
+   "Markers": 9
+  },
+  "distinct_tiles_used": 243,
+  "pytmx": "pytmx loaded: 64x40, 4 layers"
+ },
+ "example_map_uses_share_of_tiles": 0.568,
+ "tiled_cli_crosscheck": {
+  "passed": true,
+  "tmxrasterizer_vs_preview_pixel_diff": 0,
+  "tiled_export_tilecount": 544,
+  "tiled_wangsets": [
+   [
+    "world ground",
+    "corner",
+    8,
+    120
+   ],
+   [
+    "rivers & roads",
+    "edge",
+    4,
+    60
+   ]
+  ],
+  "tiled_animated_tiles": 51
+ },
+ "godot4_tres_and_demo_scene_load": {
+  "passed": true,
+  "check": "CHECK tiles=332 animated=51 with_collision=95 named=332 physics_layers=1 terrain_sets=2 plains_full=4 plains_edges=12 river_middle=2 river_ends=2 tex=(256, 544) scene_layers_match=true Ground=2560 Paths=101 Objects=193 Markers=9",
+  "errors": [],
+  "godot": "4.3-stable",
+  "expected": {
+   "tiles": 332,
+   "anims": 51,
+   "coll": 95,
+   "layers": {
+    "Ground": 2560,
+    "Paths": 101,
+    "Objects": 193,
+    "Markers": 9
+   }
+  }
+ },
+ "package_files_covers_screenshots_page": {
+  "passed": true,
+  "missing": [],
+  "screenshots": [
+   "01_kingdom_1280x720.png",
+   "02_snowy_north_1280x720.png",
+   "03_desert_coast_1280x720.png",
+   "04_swamp_west_1280x720.png",
+   "05_world_map_1280x720.png",
+   "06_tilesheet_1280x720.png"
+  ],
+  "page_tags": [
+   "pixel-art",
+   "16x16",
+   "tileset",
+   "overworld",
+   "world-map",
+   "top-down",
+   "rpg",
+   "tiled",
+   "godot",
+   "game-assets"
+  ],
+  "page_links_and_counts_ok": true
+ },
+ "animated_preview_gifs": {
+  "passed": true,
+  "preview_size": [
+   704,
+   352
+  ],
+  "preview_frames": 33,
+  "all_animations_frames": 35
+ },
+ "zip_integrity": {
+  "passed": true,
+  "zip": "larchrow-16x16-overworld.zip",
+  "excluded_store_files": [
+   "page.md",
+   "upload-checklist.md",
+   "upload-notes.md",
+   "cover_630x500.png",
+   "cover_1280x720.png",
+   "screenshots/"
+  ],
+  "members": 453,
+  "crc_errors": null,
+  "size_bytes": 785149,
+  "missing": [],
+  "extra": [],
+  "note": "zip rebuilt with this report inside and re-tested with unzip -t"
+ },
+ "summary": {
+  "all_passed": true,
+  "checks": 21,
+  "passed": 21,
+  "tiles": 428,
+  "animations": 51
+ }
+}

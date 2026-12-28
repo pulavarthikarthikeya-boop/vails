@@ -1,0 +1,189 @@
+{
+ "heart_beat_strip_3f.png": {
+  "frames": 3,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 160,
+  "loop": true,
+  "tiles": [
+   "heart_beat",
+   "heart_beat_f1",
+   "heart_beat_f2"
+  ],
+  "scaled_3x": "heart_beat_strip_3f_3x.png"
+ },
+ "heart_blink_strip_2f.png": {
+  "frames": 2,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 300,
+  "loop": true,
+  "tiles": [
+   "heart_blink",
+   "heart_blink_f1"
+  ],
+  "scaled_3x": "heart_blink_strip_2f_3x.png"
+ },
+ "orb_mana_bubble_strip_4f.png": {
+  "frames": 4,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 180,
+  "loop": true,
+  "tiles": [
+   "orb_mana_bubble",
+   "orb_mana_bubble_f1",
+   "orb_mana_bubble_f2",
+   "orb_mana_bubble_f3"
+  ],
+  "scaled_3x": "orb_mana_bubble_strip_4f_3x.png"
+ },
+ "orb_health_pulse_strip_3f.png": {
+  "frames": 3,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 220,
+  "loop": true,
+  "tiles": [
+   "orb_health_pulse",
+   "orb_health_pulse_f1",
+   "orb_health_pulse_f2"
+  ],
+  "scaled_3x": "orb_health_pulse_strip_3f_3x.png"
+ },
+ "status_burn_flicker_strip_3f.png": {
+  "frames": 3,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 120,
+  "loop": true,
+  "tiles": [
+   "status_burn_flicker",
+   "status_burn_flicker_f1",
+   "status_burn_flicker_f2"
+  ],
+  "scaled_3x": "status_burn_flicker_strip_3f_3x.png"
+ },
+ "coin_spin_strip_6f.png": {
+  "frames": 6,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 90,
+  "loop": true,
+  "tiles": [
+   "coin_spin",
+   "coin_spin_f1",
+   "coin_spin_f2",
+   "coin_spin_f3",
+   "coin_spin_f4",
+   "coin_spin_f5"
+  ],
+  "scaled_3x": "coin_spin_strip_6f_3x.png"
+ },
+ "gem_sparkle_strip_4f.png": {
+  "frames": 4,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 140,
+  "loop": true,
+  "tiles": [
+   "gem_sparkle",
+   "gem_sparkle_f1",
+   "gem_sparkle_f2",
+   "gem_sparkle_f3"
+  ],
+  "scaled_3x": "gem_sparkle_strip_4f_3x.png"
+ },
+ "cursor_wait_anim_strip_4f.png": {
+  "frames": 4,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 200,
+  "loop": true,
+  "tiles": [
+   "cursor_wait_anim",
+   "cursor_wait_anim_f1",
+   "cursor_wait_anim_f2",
+   "cursor_wait_anim_f3"
+  ],
+  "scaled_3x": "cursor_wait_anim_strip_4f_3x.png"
+ },
+ "cursor_click_strip_2f.png": {
+  "frames": 2,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 250,
+  "loop": true,
+  "tiles": [
+   "cursor_click",
+   "cursor_click_f1"
+  ],
+  "scaled_3x": "cursor_click_strip_2f_3x.png"
+ },
+ "arrow_bounce_strip_4f.png": {
+  "frames": 4,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 120,
+  "loop": true,
+  "tiles": [
+   "arrow_bounce",
+   "arrow_bounce_f1",
+   "arrow_bounce_f2",
+   "arrow_bounce_f3"
+  ],
+  "scaled_3x": "arrow_bounce_strip_4f_3x.png"
+ },
+ "marker_pulse_strip_4f.png": {
+  "frames": 4,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 150,
+  "loop": true,
+  "tiles": [
+   "marker_pulse",
+   "marker_pulse_f1",
+   "marker_pulse_f2",
+   "marker_pulse_f3"
+  ],
+  "scaled_3x": "marker_pulse_strip_4f_3x.png"
+ },
+ "quest_bounce_strip_4f.png": {
+  "frames": 4,
+  "frame_size": [
+   16,
+   16
+  ],
+  "ms_per_frame": 140,
+  "loop": true,
+  "tiles": [
+   "quest_bounce",
+   "quest_bounce_f1",
+   "quest_bounce_f2",
+   "quest_bounce_f3"
+  ],
+  "scaled_3x": "quest_bounce_strip_4f_3x.png"
+ }
+}

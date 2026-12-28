@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://ck5870erj5b0c"
+
+[deps]
+
+files=["res://assets/larchrow-village-cave-tileset/larchrow-village-cave-tileset/tile_index.name.translation", "res://assets/larchrow-village-cave-tileset/larchrow-village-cave-tileset/tile_index.column.translation", "res://assets/larchrow-village-cave-tileset/larchrow-village-cave-tileset/tile_index.row.translation"]
+
+source_file="res://assets/larchrow-village-cave-tileset/larchrow-village-cave-tileset/tile_index.csv"
+dest_files=["res://assets/larchrow-village-cave-tileset/larchrow-village-cave-tileset/tile_index.name.translation", "res://assets/larchrow-village-cave-tileset/larchrow-village-cave-tileset/tile_index.column.translation", "res://assets/larchrow-village-cave-tileset/larchrow-village-cave-tileset/tile_index.row.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

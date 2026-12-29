@@ -40,15 +40,18 @@ func show_lines(speaker:String,lines:Array)->void:
 	visible=true
 	_update_text()
 	dialogue_opened.emit()
-		
+	
+func show_line(speaker:String,text:String)->void:
+	show_lines(speaker,[text])
+
 func advance_dialogue()->void:
 	if not _is_open or choices.visible:
 		return
-		if is_typing:
+	if is_typing:
 			_finish_typewritter()
 			return
-			_index +=1
-			if _index< _lines.size():
+	_index +=1
+	if _index< _lines.size():
 				_update_text()
 	elif _show_choices_at_end:
 		choices.visible=true
@@ -85,13 +88,14 @@ func _start_typewritter(text:String)->void:
 	type_tween=create_tween()
 	type_tween.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
 	type_tween.tween_property(text_label,"visible_ratio",1.0,dur)
+	
 	type_tween.finished.connect(_on_typewritter_done)
 	
 func _finish_typewritter()->void:
 	if type_tween!=null and type_tween.is_valid():
 		type_tween.kill()
 	if text_label!=null:
-		text_label.visible_ration==1.0
+		text_label.visible_ratio=1.0
 	is_typing=false
 	
 func _on_typewritter_done()->void:
@@ -116,16 +120,15 @@ func _on_completion_shrine_shrine_completed()->void:
 	])
 		
 func _on_leave_pressed()->void:
-	_show_choices_at_end=false
-	show_lines("ENDING 1 - THE KEEPER",[ 
-		"you step back and let the seal hold.",
-		"some truths are meant to stay buried forever..the archive sleeps on.",
-	])
+	close_dialogue()
+	SaveManager.set_flag("ending_break",false)
+	SaveManager.save_game("res://ending.tscn")
+	get_tree().call_deferred("change_scene_to_file","res://ending.tscn")
 	
 func _on_break_pressed()->void:
-	_show_choices_at_end=false
-	show_lines("ENDING 2 - THE UNBOUND",[
-		"YOU SHATTER THE SEAL!! LIGHTS FLOOD THE FORGOTTEN HALLS - THE WARRIOR HAS DECIDED",
-		"WHATEVER WAKES UP NEXT , THE WORLD MUST KNOW WHATS BEEN HIDING"
-	])
+	close_dialogue()
+	SaveManager.set_flag("ending_break",true)
+	SaveManager.save_game("res://ending.tscn")
+	get_tree().call_deferred("change_scene_to_file","res://ending.tscn")
+	
 	

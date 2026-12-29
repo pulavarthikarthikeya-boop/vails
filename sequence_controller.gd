@@ -17,11 +17,11 @@ func register_input(id:StringName)->void:
 		return
 	if id==required_sequence[current_step]:
 		current_step+=1
-	if current_step>=required_sequence.size():
-		completed=true
-		sequence_completed.emit()
-		if target_gate!=null and target_gate.has_method("open_gate"):
-			target_gate.open_gate()
+		if current_step>=required_sequence.size():
+			completed=true
+			sequence_completed.emit()
+			if target_gate!=null and target_gate.has_method("open_gate"):
+				target_gate.open_gate()
 	else:
 		sequence_failed.emit()
 		if reset_on_wrong_input:

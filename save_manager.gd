@@ -4,7 +4,7 @@ var data:Dictionary={"scene":"","max_hp_bonus":0,"attack_bonus":0,"flags":{}}
 func save_game(scene_path:String="")->void:
 	if scene_path!="":
 		data["scene"]=scene_path
-		data["clues"]=ClueRegistery.get_all_clues()
+	data["clues"]=ClueRegistery.get_all_clues()
 	var f:=FileAccess.open(PATH,FileAccess.WRITE)
 	if f:
 		f.store_string(JSON.stringify(data))
@@ -19,6 +19,7 @@ func load_game()->bool:
 	f.close()
 	if p is Dictionary:
 		data.merge(p,true)
+		ClueRegistery.import_state(data)
 		return true
 	return false
 func set_flag(k:String,v:bool=true)->void:

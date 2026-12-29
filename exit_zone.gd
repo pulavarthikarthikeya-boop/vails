@@ -5,15 +5,12 @@ extends Area2D
 @export var unlocked_message:String="entering the crypt..."
 var _teleporting:bool=false
 func _ready() -> void:
-	print("EXIT ZONE READY")
 	if not body_entered.is_connected(_on_body_entered):
 		body_entered.connect(_on_body_entered)
 func _on_body_entered(body:Node2D)->void:
-	print("touched:",body.name)
-	if _teleporting:
+	if _teleporting or not body.is_in_group("player"):
 		return
-	GameState.has_clue(required_clue_id)
-	if GameState.has_clue(required_clue_id):
+	if ClueRegistery.has_club(required_clue_id):
 		if not ResourceLoader.exists(target_scene):
 				push_error("scnene not found:"+target_scene)
 				return

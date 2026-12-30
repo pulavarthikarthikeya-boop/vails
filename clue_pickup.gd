@@ -28,6 +28,11 @@ func _on_body_entered(body:Node)->void:
 			return
 	if one_shot:
 		set_deferred("monitoring",false)
-		queue_free()
+	var spr:=get_node_or_null("Sprite2D")
+	if spr:
+		spr.visible=false
+	var ui=get_tree().current_scene.find_child("dialogueUI",true,false)
+	if ui and ui.has_method("show_line"):
+		ui.show_line(clue_title,"Clue logged.")
 	else:
 		_collected=false

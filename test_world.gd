@@ -41,13 +41,15 @@ func _ready()->void:
 		var node=get_node_or_null(node_name)
 		if node:
 			node.position=layout[node_name]
+			if "_start_pos"in node:
+				node._start_pos=node.global_position
 			for child in node.get_children():
 				if child is CollisionShape2D or child is Sprite2D:
 					child.position=Vector2.ZERO
 				elif child is ColorRect:
 					child.position =-child.size/2.0
-				if node_name in clue_nodes:
-					_spawn_clue_tree(node.position+Vector2(70,-2))
+			if node_name in clue_nodes:
+				_spawn_clue_tree(node.position+Vector2(70,-2))
 		else:
 			print("MISSING NODE: ",node_name)
 	if player==null:
@@ -71,7 +73,7 @@ func _spawn_clue_tree(pos:Vector2)->void:
 	var leaves=ColorRect.new()
 	leaves.size=Vector2(54,44)
 	leaves.position=Vector2(-26,-56)
-	leaves.color=Color(0.38,0.24,0.22)
+	leaves.color=Color(0.20,0.55,0.24)
 	tree.add_child(leaves)
 	var col=CollisionShape2D.new()
 	var shape=RectangleShape2D.new()

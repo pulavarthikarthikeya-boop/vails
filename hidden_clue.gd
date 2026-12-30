@@ -14,12 +14,15 @@ func _on_body_entered(body:Node)->void:
 	if ClueRegistery==null:
 		push_error("hidden_clue:ClueRegistery missing")
 		return
+	var ui:=get_tree().current_scene.find_child("dialogueUI",true,false)
 	if ClueRegistery.has_clue(required_clue):
 		_collected=true
 		if not ClueRegistery.has_clue(clue_id):
 			ClueRegistery.add_clue(clue_id)
-		print("hidden clue found:"+clue_id)
+			if ui and ui.has_method("show_line"):
+				ui.show_line("Hidden Clue","You uncovered a hidden clue.")
 		set_deferred("monitoring",false)
 		hide()
 	else:
-		print("something feels missing here")
+		if ui and ui.has_method("show_line"):
+			ui.show_line("Hidden Clue","Something feels missing here.")

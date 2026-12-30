@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ccled1m4hi6t1"]
 
 [ext_resource type="Script" uid="uid://dd43opm3oxl6g" path="res://veil_warden.gd" id="1_r1v76"]
+[ext_resource type="Texture2D" uid="uid://b3cxcxxggyn7" path="res://assets/larchrow-16x16-characters-monsters/larchrow-16x16-characters-monsters/PNG/heroes/rogue/rogue_idle_down.png" id="2_5figj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
 
@@ -14,6 +15,7 @@ bg_color = Color(0.26875386, 0.0049005076, 0.03967897, 1)
 script = ExtResource("1_r1v76")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1782932067]
+visible = false
 offset_left = -12.0
 offset_top = -12.0
 offset_right = 12.0
@@ -29,24 +31,32 @@ shape = SubResource("RectangleShape2D_7uslw")
 shape = SubResource("RectangleShape2D_pjvoj")
 
 [node name="SlashVisual" type="ColorRect" parent="SlashHitbox" unique_id=144508088]
+visible = false
 offset_left = 24.0
 offset_top = -5.0
 offset_right = 48.0
 offset_bottom = 5.0
 
-[node name="THE VEIL WARDEN" type="CanvasLayer" parent="." unique_id=895537934]
+[node name="BossHUD" type="CanvasLayer" parent="." unique_id=895537934]
 
-[node name="BossName" type="Label" parent="THE VEIL WARDEN" unique_id=1528936332]
+[node name="BossName" type="Label" parent="BossHUD" unique_id=1528936332]
 custom_maximum_size = Vector2(260, 12)
 offset_left = 190.0
 offset_top = 302.0
-offset_right = 230.0
+offset_right = 450.0
 offset_bottom = 314.0
+text = "THE VEIL WARDEN
+"
 horizontal_alignment = 1
 
-[node name="BossHPBar" type="ProgressBar" parent="THE VEIL WARDEN" unique_id=1214004658]
-offset_left = 450.0
+[node name="BossHPBar" type="ProgressBar" parent="BossHUD" unique_id=1214004658]
+offset_left = 190.0
 offset_top = 314.0
-offset_right = 454.0
+offset_right = 450.0
 offset_bottom = 341.0
 theme_override_styles/background = SubResource("StyleBoxFlat_7uslw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1468872299]
+scale = Vector2(2, 2)
+texture = ExtResource("2_5figj")
+hframes = 2

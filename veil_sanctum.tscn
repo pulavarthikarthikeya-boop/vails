@@ -2,10 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://biacgt15dgpf8" path="res://assets/frozen-crypt-free/frozen-crypt-free/sheets/tileset_16.png" id="1_cgjir"]
 [ext_resource type="PackedScene" uid="uid://vtb3l2fgqptp" path="res://player_(_mathew_).tscn" id="2_sy82s"]
-[ext_resource type="PackedScene" uid="uid://tvihcfy1vyef" path="res://mystery_reward.tscn" id="4_77sn7"]
 [ext_resource type="Script" uid="uid://bpwq642k1ptmu" path="res://multi_clue_lock.gd" id="5_cgjir"]
 [ext_resource type="PackedScene" uid="uid://csridjhgut17s" path="res://pause_menu.tscn" id="6_asx8u"]
 [ext_resource type="Script" uid="uid://dgaec45wahw1a" path="res://scene_portal.gd" id="6_cgjir"]
+[ext_resource type="PackedScene" uid="uid://ccled1m4hi6t1" path="res://veil_warden.tscn" id="6_sy82s"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0kq1m"]
 texture = ExtResource("1_cgjir")
@@ -2414,14 +2414,6 @@ position = Vector2(180, 480)
 
 [node name="PauseMenu" parent="." unique_id=1635254472 instance=ExtResource("6_asx8u")]
 
-[node name="MysteryReward" parent="." unique_id=553625576 instance=ExtResource("4_77sn7")]
-position = Vector2(-250, 150)
-clue_id = &"note_01"
-
-[node name="MysteryReward2" parent="." unique_id=1469598175 instance=ExtResource("4_77sn7")]
-position = Vector2(600, 150)
-clue_id = &"note_02"
-
 [node name="MultiClueLock" type="StaticBody2D" parent="." unique_id=1691677565]
 position = Vector2(180, -220)
 script = ExtResource("5_cgjir")
@@ -2440,3 +2432,6 @@ target_scene_path = "uid://dgaec45wahw1a"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ending portal" unique_id=356780439]
 shape = SubResource("RectangleShape2D_7uslw")
+
+[node name="VeilWarden" parent="." unique_id=43511860 instance=ExtResource("6_sy82s")]
+position = Vector2(180, -408)

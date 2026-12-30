@@ -1,7 +1,7 @@
 extends Area2D
 @export var clue_id:String="clue_02"
 @export var note_title:String="scrap of parchment"
-@export var note_body:String="only half the sequence is etched here. check the far cornor."
+@export var note_body:String="only half the sequence is etched here. check the far corner."
 @export var one_shot:bool=true
 var _collected:bool=false
 func _ready() -> void:
@@ -16,6 +16,9 @@ func _on_body_entered(body:Node)->void:
 	if not ClueRegistery.has_clue(clue_id):
 		_collected=true
 		ClueRegistery.add_clue(clue_id)
+		var ui:=get_tree().current_scene.find_child("dialogueUI",true,false)
+		if ui and ui.has_method("show_line"):
+			ui.show_line(note_title,note_body)
 		if one_shot:
 			set_deferred("monitoring",false)
 			queue_free()

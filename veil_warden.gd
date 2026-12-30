@@ -29,7 +29,7 @@ func _find_player()->void:
 	if players.size()>0:
 		player=players[0]
 	else:
-		player=get_parent().get_node_or_null("Player(mathew)")
+		player=get_tree().get_node_or_null("Player( mathew )")
 func _physics_process(delta: float) -> void:
 	if is_defeated:
 		return
@@ -72,29 +72,34 @@ func _fire_ring(count:int)->void:
 func _do_dash(dir:Vector2)->void:
 	is_dashing=true
 	dash_dir=dir
-	visual.color=Color("#ff4fd8")
+	modulate=Color("#ff4fd8")
 	await get_tree().create_timer(0.35).timeout
+	if not is_instance_valid(self):
+			return
 	is_dashing=false
 	if not is_defeated:
-		visual.color=Color("#9b30ff")
-func take_damage(amount:int,kb_dir:Vector2=Vector2.ZERO)->void:
+		modulate=Color("#9b30ff") if phase>=2 else Color.WHITE
+			
+func take_damage(amount:int,from_pos:Vector2=global_position)->void:
 	if is_defeated:
 		return
 	hp-=amount
-	knockback=kb_dir*120.0
+	knockback=(global_position-from_pos).normalized()*120.0
 	if boss_bar:
 		boss_bar.value=max(hp,0)
-	var prev_color=visual.color
-	visual.color=Color.WHITE
+	if hp<=0:
+		_die()
+		return
+	modulate=Color(1.0,0.35,0.35)
 	await get_tree().create_timer(0.08).timeout
-	if not is_defeated:
-		visual.color=prev_color
+	if not is_instance_valid(self) or is_defeated:
+			return
+	modulate=Color("#9b30ff")if phase>=2 else Color.WHITE
 	if phase==1 and hp<=max_hp/2:
 		phase=2
-		visual.color=Color("#9b30ff")
+		modulate=Color("#9b30ff")
 		_fire_ring(8)
-		if hp<=0:
-			_die()
+			
 func _die()->void:
 	is_defeated=true
 	boss_defeated.emit()

@@ -10,12 +10,13 @@ func _ready() -> void:
 func _on_body_entered(body:Node2D)->void:
 	if _teleporting or not body.is_in_group("player"):
 		return
-	if ClueRegistery.has_club(required_clue_id):
+	if ClueRegistery.has_clue(required_clue_id):
 		if not ResourceLoader.exists(target_scene):
 				push_error("scnene not found:"+target_scene)
 				return
 		_teleporting=true
 		print(unlocked_message)
+		SaveManager.save_game(target_scene)
 		get_tree().call_deferred("change_scene_to_file",target_scene)
 	else:
 		print(locked_message)

@@ -47,3 +47,12 @@ text = "PLAY AS THE FALLEN SOLDIER
 layout_mode = 2
 text = "QUIT AS A FALLEN SOLDIER
 "
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=983329386]
+layout_mode = 2
+text = "Move:Arrow Keys
+Attack:Left Click
+Interact:E
+Pause:Esc
+Dash:Shift"
+horizontal_alignment = 1

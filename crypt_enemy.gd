@@ -18,7 +18,7 @@ func _find_player()->void:
 	if players.size()>0:
 		player=players[0]
 	else:
-		player=get_parent().get_node_or_null("Player( mathew )")
+		player=get_parent().get_node_or_null("Player ( mathew )")
 func _physics_process(delta: float) -> void:
 	if not is_instance_valid(player):
 		_find_player()
@@ -37,14 +37,14 @@ func _attack()->void:
 			player.take_damage(damage)
 	await get_tree().create_timer(attack_cooldown).timeout
 	can_attack=true
-func take_damage(amount:int,kb_dir:Vector2=Vector2.ZERO)->void:
-	hp-=amount
-	knockback=kb_dir*150.0
-	if visual:
-		var prev=visual.color
-		visual.color=Color.WHITE
-		await get_tree().create_timer(0.08).timeout
-		if is_instance_valid(self):
-			visual.color=prev
-		if hp<=0:
-			queue_free()
+func take_damage(amount:int,from_pos:Vector2=global_position)->void:
+	hp=-amount
+	knockback=(global_position-from_pos).normalized()*150.0
+	if hp<=0:
+		queue_free()
+		return
+	modulate=Color(1.0,0.35,0.35)
+	await get_tree().create_timer(0.88).timeout
+	if is_instance_valid(self):
+		modulate=Color.WHITE
+		

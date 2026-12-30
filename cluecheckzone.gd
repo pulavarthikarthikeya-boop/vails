@@ -12,10 +12,10 @@ extends Area2D
 func _on_body_entered(body:Node2D)->void:
 	if not body.is_in_group("player"):
 		return
-		var found:=false
-		if required_clue_id!="":
-			found=ClueRegistery.has_clue(required_clue_id)
-		var title:=unlocked_title if found else locked_title
-		var text:=unlocked_text if found else locked_text
-		if dialogue_ui and dialogue_ui.has_method("show_line"):
-			dialogue_ui.show_line(title,text)
+	var found:=false
+	if required_clue_id!="":
+		found=ClueRegistery.has_clue(required_clue_id)
+	var title:=unlocked_title if found else locked_title
+	var text:=unlocked_text if found else locked_text
+	if dialogue_ui and dialogue_ui.has_method("show_line"):
+		dialogue_ui.show_line(title,text)

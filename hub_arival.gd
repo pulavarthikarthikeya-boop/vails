@@ -13,9 +13,9 @@ func _on_body_entered(body:Node2D)->void:
 	if arrived or not _is_player(body):
 		return
 		
-		arrived=true
-		hub_reached.emit()
-		print("hub arrival")
+	arrived=true
+	hub_reached.emit()
+	print("hub arrival")
 		
 func reset_state()->void:
 	arrived=false

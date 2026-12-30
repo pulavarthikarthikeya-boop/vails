@@ -65,7 +65,7 @@ func _start_slash(dir:Vector2)->void:
 	await get_tree().create_timer(windup_time).timeout
 	if not is_instance_valid(self):
 		return
-	modulate=Color.WHITE
+	modulate=base_modulate
 	var base_angle:float=dir.angle()
 	slash_hitbox.rotation=base_angle-0.9
 	slash_shape.set_deferred("disabled",false)
@@ -98,6 +98,7 @@ func take_damage(amount:int,from_pos:Vector2=global_position)->void:
 		boss_bar.value=hp
 	knockback=(global_position-from_pos).normalized()*80.0
 	_hit_flash()
+	_check_phase2()
 	if hp<=0:
 		is_defeated=true
 		print("boss defeated!")
@@ -105,8 +106,9 @@ func take_damage(amount:int,from_pos:Vector2=global_position)->void:
 		$CollisionShape2D.set_deferred("disabled",true)
 		$SlashHitbox.set_deferred("monitoring",false)
 		visible=false
+		if boss_bar and boss_bar.get_parent():
+			boss_bar.get_parent().visible=false
 		boss_defeated.emit()
-		_check_phase2()
 		
 func _hit_flash()->void:
 	modulate=Color(3,3,3,1)

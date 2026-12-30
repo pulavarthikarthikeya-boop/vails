@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d3m5mevfu1lpf"]
 
 [ext_resource type="Script" uid="uid://bauwel6yfg1gd" path="res://crypt_enemy.gd" id="1_woo1p"]
+[ext_resource type="Texture2D" uid="uid://begpwt4i2nxby" path="res://assets/larchrow-16x16-characters-monsters/larchrow-16x16-characters-monsters/PNG/monsters/goblin/goblin_idle_down.png" id="2_76fau"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
 size = Vector2(14, 14)
@@ -9,8 +10,14 @@ size = Vector2(14, 14)
 script = ExtResource("1_woo1p")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=168922337]
+visible = false
 offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1243053431]
 shape = SubResource("RectangleShape2D_7uslw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=816497513]
+scale = Vector2(2, 2)
+texture = ExtResource("2_76fau")
+hframes = 2

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bfhnh0rnjd6yg"]
 
-[ext_resource type="Script" uid="uid://bauwel6yfg1gd" path="res://crypt_enemy.gd" id="1_hohdf"]
+[ext_resource type="Script" uid="uid://dkaosyirvtqgq" path="res://crypt_boss.gd" id="1_hohdf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
 
@@ -12,6 +12,10 @@ bg_color = Color(0.26875386, 0.0049005076, 0.03967897, 1)
 
 [node name="CryptBoss" type="CharacterBody2D" unique_id=43511860]
 script = ExtResource("1_hohdf")
+speed = 60.0
+max_hp = 4
+attack_range = 28.0
+attack_cooldown = 1.0
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1782932067]
 offset_left = -12.0
@@ -45,8 +49,8 @@ offset_bottom = 314.0
 horizontal_alignment = 1
 
 [node name="BossHPBar" type="ProgressBar" parent="BossHUD" unique_id=1214004658]
-offset_left = 450.0
+offset_left = 190.0
 offset_top = 314.0
-offset_right = 454.0
+offset_right = 450.0
 offset_bottom = 341.0
 theme_override_styles/background = SubResource("StyleBoxFlat_7uslw")

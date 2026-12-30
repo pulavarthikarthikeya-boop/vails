@@ -24,9 +24,9 @@ func _trigger_trap()->void:
 	for body in get_overlapping_bodies():
 		if (body.is_in_group("player") or body.name.to_lower().contains("player"))and body.has_method("take_damage"):
 			body.take_damage(damage)
-			await get_tree().create_timer(active_time).timeout
-			spikes_up=false
-			visual.color=Color("#1a2639")
-			await get_tree().create_timer(cooldown_time).timeout
-			visual.color=Color("#2b4c7e")
-			is_triggered=false
+	await get_tree().create_timer(active_time).timeout
+	spikes_up=false
+	visual.color=Color("#1a2639")
+	await get_tree().create_timer(cooldown_time).timeout
+	visual.color=Color("#2b4c7e")
+	is_triggered=false

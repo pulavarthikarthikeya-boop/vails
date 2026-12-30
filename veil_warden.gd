@@ -23,7 +23,7 @@ func _ready()->void:
 	if boss_bar:
 		boss_bar.max_value=max_hp
 		boss_bar.value=hp
-		_find_player()
+	_find_player()
 func _find_player()->void:
 	var players=get_tree().get_nodes_in_group("player")
 	if players.size()>0:
@@ -54,17 +54,17 @@ func _physics_process(delta: float) -> void:
 		if ring_timer<=0.0:
 			_fire_ring(8)
 			ring_timer=4.0
-			dash_timer-=delta
-			if dash_timer<=0.0 and not is_dashing:
-				_do_dash(dir)
-				dash_timer=3.5
+	dash_timer-=delta
+	if dash_timer<=0.0 and not is_dashing:
+		_do_dash(dir)
+		dash_timer=3.5
 func _fire_bolt(dir:Vector2)->void:
 	if not bolt_scene:
 		return
-		var bolt=bolt_scene.instantiate()
-		bolt.global_position=global_position+dir*20.0
-		bolt.direction=dir
-		get_parent().add_child(bolt)
+	var bolt=bolt_scene.instantiate()
+	bolt.global_position=global_position+dir*20.0
+	bolt.direction=dir
+	get_parent().add_child(bolt)
 func _fire_ring(count:int)->void:
 	for i in range(count):
 		var angle=(TAU/count)*i
@@ -80,21 +80,21 @@ func _do_dash(dir:Vector2)->void:
 func take_damage(amount:int,kb_dir:Vector2=Vector2.ZERO)->void:
 	if is_defeated:
 		return
-		hp-=amount
-		knockback=kb_dir*120.0
-		if boss_bar:
-			boss_bar.value=max(hp,0)
-			var prev_color=visual.color
-			visual.color=Color.WHITE
-			await get_tree().create_timer(0.08).timeout
-			if not is_defeated:
-				visual.color=prev_color
-			if phase==1 and hp<=max_hp/2:
-				phase=2
-				visual.color=Color("#9b30ff")
-				_fire_ring(8)
-			if hp<=0:
-				_die()
+	hp-=amount
+	knockback=kb_dir*120.0
+	if boss_bar:
+		boss_bar.value=max(hp,0)
+	var prev_color=visual.color
+	visual.color=Color.WHITE
+	await get_tree().create_timer(0.08).timeout
+	if not is_defeated:
+		visual.color=prev_color
+	if phase==1 and hp<=max_hp/2:
+		phase=2
+		visual.color=Color("#9b30ff")
+		_fire_ring(8)
+		if hp<=0:
+			_die()
 func _die()->void:
 	is_defeated=true
 	boss_defeated.emit()

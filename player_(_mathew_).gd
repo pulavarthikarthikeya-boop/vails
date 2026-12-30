@@ -49,13 +49,18 @@ func _ready()->void:
 	slash_visual.visible=false
 	if not attack_hitbox.body_entered.is_connected(_on_attack_hitbox_body_entered):
 		attack_hitbox.body_entered.connect(_on_attack_hitbox_body_entered)
+	_setup_dash_bar()
 func _physics_process(delta:float)->void:
 	var direction:=Input.get_vector("ui_left","ui_right","ui_up","ui_down")
 	knockback=knockback.move_toward(Vector2.ZERO,600.0*delta)
-	velocity=direction*speed+knockback
+	if is_dashing:
+		velocity=dash_dir*dash_speed
+	else:
+		velocity=direction*speed+knockback
 	move_and_slide()
 	if direction!=Vector2.ZERO:
 		facing=direction.normalized()
+		last_move_dir=facing
 		walk_time+=delta*14.0
 		sprite.position.y=base_sprite_y-abs(sin(walk_time))*1.5
 	else:
@@ -107,7 +112,6 @@ func take_damage(amount:int,from_pos:Vector2=global_position)->void:
 		get_tree().call_deferred("reload_current_scene")
 		return
 	await get_tree().create_timer(invincible_time).timeout
-	_trigger_hit_fx(4.0,0.14,true)
 	if is_instance_valid(self):
 		is_invincible=false
 func _hurt_flash()->void:
@@ -152,7 +156,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if InputMap.has_action("dash")and event.is_action_pressed("dash"):
 		_start_dash()
 		return
-	if event is InputEventKey and event.pressed and not event.echo and event.keyboard==KEY_SHIFT:
+	if event is InputEventKey and event.pressed and not event.echo and event.keycode==KEY_SHIFT:
 		_start_dash()
 func _start_dash()->void:
 	if is_dashing or not can_dash or is_dead:

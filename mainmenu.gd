@@ -6,7 +6,7 @@ func _ready()->void:
 	var continue_btn:=get_node_or_null("VBoxContainer/continue_btn")as Button
 	if continue_btn!=null:
 		continue_btn.pressed.connect(_on_continue)
-		continue_btn.disabled=not FileAccess.file_exists(SaveManager.Path)
+		continue_btn.disabled=not FileAccess.file_exists(SaveManager.PATH)
 func _on_play()->void:
 	SaveManager.reset_save("res://test_world.tscn")
 	get_tree().change_scene_to_file("res://test_world.tscn")

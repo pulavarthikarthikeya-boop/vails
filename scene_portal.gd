@@ -12,15 +12,15 @@ func _ready()->void:
 func _on_body_entered(body:Node2D)->void:
 	if is_transitioning or not body.is_in_group("player"):
 		return
-		if required_flag!="":
-			var flags:Dictionary=SaveManager.data.get("flags",{})
-			if not bool(flags.get(required_flag,false)):
-				return
+	if required_flag!="":
+		var flags:Dictionary=SaveManager.data.get("flags",{})
+		if not bool(flags.get(required_flag,false)):
+			return
 	if target_scene_path ==""or not ResourceLoader.exists(target_scene_path):
 		push_warning("Invalid target scene path:"+target_scene_path)
 		return
-		is_transitioning=true
-		if save_on_enter:
-			SaveManager.save_game(target_scene_path)
-		get_tree().call_deferred("change_scene_to_file",target_scene_path)
+	is_transitioning=true
+	if save_on_enter:
+		SaveManager.save_game(target_scene_path)
+	get_tree().call_deferred("change_scene_to_file",target_scene_path)
 			 

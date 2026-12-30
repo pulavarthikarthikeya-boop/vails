@@ -18,6 +18,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+color = Color(0.050980393, 0.05882353, 0.101960786, 1)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1032944926]
 layout_mode = 1
@@ -42,6 +43,7 @@ layout_mode = 2
 
 [node name="MainMenu" type="Button" parent="VBoxContainer" unique_id=1826041757]
 layout_mode = 2
+text = "MAIN MENU"
 
 [node name="ReplayButton" type="Button" parent="VBoxContainer" unique_id=213236934]
 layout_mode = 2

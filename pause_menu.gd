@@ -13,6 +13,7 @@ var is_paused:bool=false
 
 func _ready()->void:
 	process_mode=Node.PROCESS_MODE_ALWAYS
+	visible=false
 	if menu_panel!=null:
 		menu_panel.visible=false
 	if resume_button!=null:
@@ -28,6 +29,9 @@ func _ready()->void:
 		
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_cancel"):
+		var d=get_tree().current_scene.get_node_or_null("dialogueUI")
+		if d and d._is_open:
+			return
 		toggle_pause()
 		get_viewport().set_input_as_handled()
 		
@@ -37,6 +41,7 @@ func toggle_pause()->void:
 func set_paused(pause_state:bool)->void:
 	is_paused=pause_state
 	get_tree().paused=is_paused
+	visible=is_paused
 	if menu_panel!=null:
 		menu_panel.visible=is_paused
 		
@@ -51,7 +56,7 @@ func _on_save_pressed()->void:
 		
 func _on_restart_pressed()->void:
 	set_paused(false)
-	get_tree().change_scene_to_file(menue_scene_path)
+	get_tree().reload_current_scene()
 	
 func _on_quit_pressed()->void:
 	get_tree().quit()

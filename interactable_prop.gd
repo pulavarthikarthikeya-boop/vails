@@ -4,10 +4,13 @@ extends StaticBody2D
 @onready var prompt_label:Label=$"prompt lable"
 
 var _player_in_range:bool=false
+var _inspected:bool=false
 
 @export var clue_id:String=""
 @export var clue_title:String="Clue"
 @export_multiline var clue_text:String="A strange marking."
+@export_multiline var after_text:String="you already noted this clue."
+
 @export var dialogue_ui_path:NodePath=NodePath("../dialogueUI")
 @export var highlight_color:Color=Color(1.25,1.25,1.1,1.0)
 @export var is_npc:bool=false
@@ -19,9 +22,15 @@ var _player_in_range:bool=false
 func _ready()->void:
 	if prompt_label:
 		prompt_label.visible=false
+	if interact_range:
+		interact_range.position=Vector2.ZERO
 		interact_range.body_entered.connect(_on_interact_range_body_entered)
 		interact_range.body_exited.connect(_on_interact_range_body_exited)
-func _input(event:InputEvent) -> void:
+func _unhandled_input(event: InputEvent) -> void:
+	if not _player_in_range:
+		return
+		if dialogue_ui and dialogue_ui._is_open:
+			return
 	if event.is_action_pressed("ui_accept"):
 		print("enter pressed",name,_player_in_range,dialogue_ui)
 		if _player_in_range and event.is_action_pressed("ui_accept"):
@@ -32,7 +41,11 @@ func _input(event:InputEvent) -> void:
 					var msg=line_0 if c==0 else(line_all if c>=3 else line_mid)
 					dialogue_ui.show_line(npc_name,msg)
 				else:
-					dialogue_ui.show_line(clue_title,clue_text)
+					if clue_id!="" and ClueRegistery.has_method("add_clue"):
+						ClueRegistery.add_clue(clue_id)
+					var text=after_text if _inspected else clue_text
+					_inspected=true
+					dialogue_ui.show_line(clue_title,text)
 				get_viewport().set_input_as_handled()
 				
 func _on_interact_range_body_exited(body:Node2D)->void:
@@ -47,5 +60,5 @@ func _on_interact_range_body_entered(body:Node2D)->void:
 		_player_in_range=true
 		if prompt_label!=null:
 			prompt_label.visible=true
-			modulate=highlight_color
+		modulate=highlight_color
 			

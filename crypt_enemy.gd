@@ -27,16 +27,16 @@ func _physics_process(delta: float) -> void:
 	var dist= to_player.length()
 	var dir = to_player.normalized()
 	velocity=dir*speed+knockback
-	knockback.move_toward(Vector2.ZERO,400.0*delta)
+	knockback=knockback.move_toward(Vector2.ZERO,400.0*delta)
 	move_and_slide()
 	if dist<=attack_range and can_attack:
 		_attack()
 func _attack()->void:
 	can_attack=false
 	if is_instance_valid(player)and player.has_method("take_damage"):
-		player.take_damage(damage)
-		await get_tree().create_timer(attack_cooldown).timeout
-		can_attack=true
+			player.take_damage(damage)
+	await get_tree().create_timer(attack_cooldown).timeout
+	can_attack=true
 func take_damage(amount:int,kb_dir:Vector2=Vector2.ZERO)->void:
 	hp-=amount
 	knockback=kb_dir*150.0

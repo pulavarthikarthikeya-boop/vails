@@ -8,32 +8,32 @@ func _ready()->void:
 	var layout={
 		"Player(mathew)":Vector2(0,0),
 		"hub arrival":Vector2 (0,150),
-		"ELIAS":Vector2(450,-450),
-		"MIRA":Vector2(450,450),
-		"lore sign":Vector2(-400,-350),
+		"ELIAS":Vector2(-40,-100),
+		"MIRA":Vector2(-40,40),
+		"lore sign":Vector2(-320,-100),
 		"hint zone":Vector2(-400,350), 
 		"clue status":Vector2(900,-250),
 		"cluecheckzone":Vector2(900,250),
 		"loop reset":Vector2(1110,750),
-		"interactable prop":Vector2(-1800,-900),
-		"clue note":Vector2(-1200,-850),
-		"hidden clue":Vector2(-1800,950),
+		"interactable prop":Vector2(-200,140),
+		"clue note":Vector2(-380,0),
+		"hidden clue":Vector2(-380,120),
 		"puzzle switch":Vector2(-2600,-650),
 		"reset switches":Vector2(-2600,650),
 		"static harzard":Vector2(-3400,0),
 		"hazard zone":Vector2(-3800,500),
 		"warden":Vector2(-4500,-400),
 		"sequence gate":Vector2(-4620,950),
-		"interactable prop2":Vector2(-4500,950),
-		"clue pickup":Vector2(-4800,-900),
+		"interactable prop2":Vector2(20,140),
+		"clue pickup":Vector2(-200,-140),
 		"mystery spot":Vector2(-6000,-650),
 		"mystery reward":Vector2(-6400,-650),
 		"reward gate":Vector2(-6000,700),
 		"room wrap": Vector2(1400,550),
-		"KeyPickup":Vector2(-6500,0),
+		"KeyPickup":Vector2(-100,-40),
 		"completion shrine":Vector2(-6400,700),
-		"cryptportal":Vector2(1400,-50),
-		"exit zone":Vector2(1400,250),
+		"cryptportal":Vector2(60,-60),
+		"exit zone":Vector2(60,60),
 	}
 	var clue_nodes=["lore sign","clue note","interactable prop","hidden clue","interactable prop2","clue pickup"]
 	
@@ -50,7 +50,7 @@ func _ready()->void:
 					child.position =-child.size/2.0
 			if node_name in clue_nodes:
 				_spawn_clue_tree(node.position+Vector2(70,-2))
-		else:
+		elif node_name not in ["Player(mathew)","static harzard","room wrap"]:
 			print("MISSING NODE: ",node_name)
 	if player==null:
 		return

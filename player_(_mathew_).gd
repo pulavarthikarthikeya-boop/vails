@@ -109,6 +109,10 @@ func take_damage(amount:int,from_pos:Vector2=global_position)->void:
 	_hurt_flash()
 	if hp<=0:
 		print("Mathew defeated!")
+		if get_tree().current_scene and get_tree().current_scene.scene_file_path.ends_with("veil_sanctum.tscn"):
+			SaveManager.set_flag("ending_fallen",true)
+			get_tree().call_deferred("change_scene_to_file","res://ending.tscn")
+			return
 		get_tree().call_deferred("reload_current_scene")
 		return
 	await get_tree().create_timer(invincible_time).timeout

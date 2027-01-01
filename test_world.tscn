@@ -662,13 +662,13 @@ size = Vector2(44, 9)
 script = ExtResource("1_cnaw2")
 
 [node name="interactable prop2" parent="." unique_id=437186907 instance=ExtResource("2_1lwx6")]
-position = Vector2(-895, 7)
+position = Vector2(20, 140)
 
 [node name="Sprite2D2" type="Sprite2D" parent="interactable prop2" unique_id=1294082501]
 texture = ExtResource("3_ilno5")
 
 [node name="interactable prop" parent="." unique_id=1349702373 instance=ExtResource("2_1lwx6")]
-position = Vector2(-32, -64)
+position = Vector2(-200, 140)
 
 [node name="Sprite2D2" type="Sprite2D" parent="interactable prop" unique_id=399210708]
 texture = ExtResource("4_2xy1v")
@@ -754,10 +754,10 @@ position = Vector2(14, -123)
 shape = SubResource("RectangleShape2D_pjvoj")
 
 [node name="clue pickup" type="Area2D" parent="." unique_id=867137820]
+position = Vector2(-200, -140)
 script = ExtResource("8_uu1iw")
 
 [node name="clue_pickup_shape" type="CollisionShape2D" parent="clue pickup" unique_id=385248331]
-position = Vector2(-416, -268)
 shape = SubResource("RectangleShape2D_l0kf5")
 
 [node name="cluedoor2d" type="StaticBody2D" parent="clue pickup" unique_id=1544687158]
@@ -768,15 +768,14 @@ script = ExtResource("9_4tg7h")
 required_clue_id = "note_02"
 
 [node name="Sprite2D" type="Sprite2D" parent="clue pickup" unique_id=335987700]
-position = Vector2(-166, -40)
 texture = ExtResource("12_ju81b")
 
 [node name="exit zone" type="Area2D" parent="." unique_id=1232852924]
+position = Vector2(60, 60)
 script = ExtResource("10_ud3vi")
 required_clue_id = "clue_03"
 
 [node name="exit_zone_shape" type="CollisionShape2D" parent="exit zone" unique_id=1380232132]
-position = Vector2(-601, -28)
 shape = SubResource("RectangleShape2D_c26xh")
 
 [node name="clue hud" type="CanvasLayer" parent="." unique_id=1961744088]
@@ -802,10 +801,10 @@ offset_right = 64.0
 offset_bottom = -7.0
 
 [node name="clue note" type="Area2D" parent="." unique_id=814359620]
+position = Vector2(-380, 0)
 script = ExtResource("14_urhrq")
 
 [node name="clue_note_shape" type="CollisionShape2D" parent="clue note" unique_id=367101303]
-position = Vector2(-426, -199)
 shape = SubResource("RectangleShape2D_026kk")
 
 [node name="clue__note_react" type="ColorRect" parent="clue note" unique_id=344479190]
@@ -862,10 +861,10 @@ offset_right = 40.0
 offset_bottom = -270.0
 
 [node name="lore sign" type="Area2D" parent="." unique_id=1646063907]
+position = Vector2(-320, -100)
 script = ExtResource("21_42nsl")
 
 [node name="lore_sign_shape" type="CollisionShape2D" parent="lore sign" unique_id=1904301347]
-position = Vector2(-136, -61)
 shape = SubResource("RectangleShape2D_mmj7p")
 
 [node name="lore_sign_rect" type="ColorRect" parent="lore sign/lore_sign_shape" unique_id=1410641456]
@@ -876,10 +875,10 @@ offset_right = -437.0
 offset_bottom = 86.0
 
 [node name="hidden clue" type="Area2D" parent="." unique_id=568472787]
+position = Vector2(-380, 120)
 script = ExtResource("22_8oxbk")
 
 [node name="hidden_clue_shape" type="CollisionShape2D" parent="hidden clue" unique_id=1011009487]
-position = Vector2(-417, -233)
 shape = SubResource("RectangleShape2D_xq6h6")
 
 [node name="hidden_clue_rect" type="ColorRect" parent="hidden clue/hidden_clue_shape" unique_id=847407844]
@@ -1085,7 +1084,7 @@ position = Vector2(-560, -334)
 texture = ExtResource("36_2d77h")
 
 [node name="ELIAS" parent="." unique_id=234355692 instance=ExtResource("2_1lwx6")]
-position = Vector2(250, -150)
+position = Vector2(-40, -100)
 is_npc = true
 npc_name = "ELIAS"
 line_0 = "Mathew..the greatest warrior you shoudnt have come here...
@@ -1099,7 +1098,7 @@ texture = ExtResource("37_rjevo")
 hframes = 2
 
 [node name="MIRA" parent="." unique_id=1560068010 instance=ExtResource("2_1lwx6")]
-position = Vector2(250, 150)
+position = Vector2(-40, 40)
 is_npc = true
 npc_name = "MIRA"
 line_0 = "I remember the night the doors closed.nobody ever came back ever...
@@ -1112,19 +1111,18 @@ texture = ExtResource("38_gpfg1")
 hframes = 2
 
 [node name="cryptportal" type="Area2D" parent="." unique_id=1301692447]
-position = Vector2(1406, -51)
+position = Vector2(60, -60)
 script = ExtResource("40_n8ocs")
 target_scene_path = "uid://d2sdrkal68t0j"
 required_flag = "crypt_key_taken"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="cryptportal" unique_id=945775589]
-position = Vector2(-66, -42)
 shape = SubResource("RectangleShape2D_ur5xf")
 
 [node name="PauseMenu" parent="." unique_id=1635254472 instance=ExtResource("40_i5tdv")]
 
 [node name="KeyPickup" parent="." unique_id=1834018103 instance=ExtResource("41_n8ocs")]
-position = Vector2(-6000, 0)
+position = Vector2(-100, -40)
 flag_name = "crypt_key_taken"
 pickup_label = "Crypt Key"
 

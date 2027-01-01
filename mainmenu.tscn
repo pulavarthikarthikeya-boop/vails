@@ -52,7 +52,7 @@ text = "QUIT AS A FALLEN SOLDIER
 layout_mode = 2
 text = "Move:Arrow Keys
 Attack:Left Click
-Interact:E
+Interact:Enter / Space
 Pause:Esc
 Dash:Shift"
 horizontal_alignment = 1

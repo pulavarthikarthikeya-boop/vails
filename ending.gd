@@ -5,12 +5,15 @@ extends Control
 @onready var sub_label:Label=$VBoxContainer/SubLabel
 
 func _ready() -> void:
-	if SaveManager.get_flag("ending_break"):
+	if SaveManager.get_flag("ending_fallen"):
+		title_label.text="THE VEIL STANDS"
+		sub_label.text="Mathew fell before the Veil Warden. The fight continues in Echo..."
+	elif SaveManager.get_flag("ending_break"):
 		title_label.text="THE VEIL IS BROKEN!"
 		sub_label.text="Mathew shattered the seal .the truth escapes into the world"
 	else:
 		title_label.text="THE ARCHIVE HOLDS"
-		sub_label.text="Mathew walked away and left the warning intanct"
+		sub_label.text="Mathew walked away and left the warning intact"
 	title_label.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
 	sub_label.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
 	

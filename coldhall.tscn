@@ -5,10 +5,12 @@
 [ext_resource type="PackedScene" uid="uid://vtb3l2fgqptp" path="res://player_(_mathew_).tscn" id="3_m61y6"]
 [ext_resource type="Script" uid="uid://da2ep352s42hu" path="res://coldhall_exit.gd" id="4_cq4sh"]
 [ext_resource type="PackedScene" uid="uid://csridjhgut17s" path="res://pause_menu.tscn" id="5_bnwv4"]
+[ext_resource type="Script" uid="uid://dgdter1brprsd" path="res://coldhall.gd" id="6_chgd1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7uslw"]
 
 [node name="coldhhall" type="Node2D" unique_id=1370556388]
+script = ExtResource("6_chgd1")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=413006282]
 position = Vector2(-18, 276)

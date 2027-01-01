@@ -61,6 +61,11 @@ I RECOMMEND YOU TO SKIP THE FIRST WORLD TIME CONSUMING AND NO USE DIRECTLY GO TO
 
         THANK YOU FOR READING THE WHOLE README SINCE THIS IS LONG BUT HOPE YOU HAD FUN WITH MY GAME AND JUST SO YOU KNOW I AM A BEGINNER SO GO EASY ON ME PLEASE :) NOTHING IS AI GENERATED IN THIS README BTW AND GAME I HAVE USED VERY LESS APROX IF CALCULATED BY HACKATIME 2 PERCENT BY ME APPROX ITS 13 PERCENT
         THANK YOU AGAIN GOODBYEEEEE
-        
+
+
+                                UPDATES
+                    1ST OF JAN - 1. got to know my game has more bugs so I used antigravity to solve them and test my game completely and also I tested now it works completely fine and runs very smoothy and everything works perfectly fixed the traps since and removed them since they bug a lot and fixed the ending scene.tsnc the traps in crypt like ice traps and ice turrents are removed and also reviewer told me that I had to do more work as my hours logged but I am a complete beginner to coding and stuff itself that was my best and I really need to continue everything for echo if you could please grant me my 75 hours for the taiyaki event and now newest update is that test.world tscn you don't have to skip at all for the reviewers time and effort I made the game more approachable with the clues and keys nearby the spawn so its easier to finish the first world test.world! so please I agree 75 hours for such a short game isn't valid but I hope hack club is generous towards the beginners and grants me 75 hours at least from my 79 hours where I used only 2 percent ai and not so much ai constructing my game so please give me your best dear reviewer thanks to you towards the effort and stuff I hope you liked my readme.md and also uh btw please review my project fast since I need to get my visa really fast or I can't come to taiyaki even tho I worked hard for the ticket or the flight tickets :(( so please reviewer lol :) or I am cooked my visa appointment is really close by
+                    sooo goodbyeee again <3 see ya :) love by kaki btw and also I just got 3rd place by 61 hours in huddlefm locked in hours happy asf btw (btw recording this also since this project will be saved and when I come back I will feel proud )
+                    
 
 
